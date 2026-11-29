@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=706d00d4b64b84f453636ec48642b902">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=fc80c10747d38f4c5fc4ee053bfb675a">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -1609,9 +1609,11 @@
 <section class="section-divider" data-state="is-section-divider" id="div-mixed-nash">
   <p style="font-size: 13pt; color: var(--accent-color); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 14px;">When no cell has two checks</p>
   <h1>Mixed-Strategy Nash Equilibrium</h1>
-  <p class="subtitle">When no pure profile is stable &mdash; randomize, and make your rival indifferent</p>
+  <p class="subtitle">When no pure profile is stable &mdash; randomize, and leave your rival nothing to exploit</p>
 </section>
 
+
+<section>
 
 <section id="penalty-kick">
   <h2><i class="fa-solid fa-futbol" style="color: var(--secondary-color);"></i> Penalty Kick</h2>
@@ -1623,11 +1625,35 @@
       <img class="figure" alt="Match result — Argentina 3-3 France, penalties 4-2 (2022 World Cup final)" src="figures/result.png" style="max-width:100%; max-height:340px; border-radius:10px; box-shadow:0 2px 12px rgba(0,0,0,0.10);">
     </div>
   </div>
-  <div class="key-result" style="margin-top:12px;"><p style="margin:0; font-size:12.5pt;">A penalty shootout is a <strong>mixed-strategy game</strong>: the kicker can&rsquo;t commit to one side (the goalie would learn it), and the goalie can&rsquo;t either. Each must keep the other <em>guessing</em>.</p></div>
+  <p style="margin:10px 0 0; font-size:12.5pt; text-align:center;"><i class="fa-solid fa-hand-scissors" style="color:var(--secondary-color);"></i> You already know this game: in <strong>rock-paper-scissors</strong>, always playing rock loses to a friend who notices.</p>
+  <div class="key-result" style="margin-top:8px;"><p style="margin:0; font-size:12.5pt;">A penalty shootout is a <strong>mixed-strategy game</strong>: the kicker can&rsquo;t commit to one side (the goalie would learn it), and the goalie can&rsquo;t either. Each must keep the other <em>guessing</em>.</p></div>
 </section>
+
+<section id="kick-poll">
+  <h2><i class="fa-solid fa-futbol" style="color: var(--secondary-color);"></i> Poll &mdash; You Take the Penalty</h2>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:center;">
+    <div>
+      <p style="font-size:15pt; line-height:1.45; margin:0 0 12px;"><strong>You take the penalty. Left or Right side of the goal?</strong></p>
+      <div class="poll-grid" data-poll-id="ch14-econ2316-poll-5" style="display: grid; grid-template-columns: 1fr; gap: 10px; font-size: 14pt;">
+        <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 12px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Left</div>
+        <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 12px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) Right</div>
+      </div>
+      <p style="text-align: center; margin-top: 12px;"><span class="timer-badge" style="display:inline-block; background:#f0f5f8; color:var(--secondary-color); padding:6px 14px; border-radius:16px; font-size:12pt; font-weight:600;"><i class="fa-solid fa-clock" style="margin-right:6px;"></i>30 sec to vote</span></p>
+    </div>
+    <div class="fragment fade-up" data-fragment-index="1">
+      <div class="poll-results-chart" data-poll-id="ch14-econ2316-poll-5" style="display: flex; align-items: flex-end; justify-content: space-around; height: 170px; margin: 0 0 16px 0; border-bottom: 2px solid #ddd; padding: 0 30px;"></div>
+      <div class="key-result" style="margin:0;"><p style="margin:0; font-size:12.5pt;">Now you are the <strong>goalie</strong> and you know this split. Dive to the bigger side <em>every time</em>: if the room kicked Left 7 times in 10, you save 7 in 10. A habit the other side can see gets <strong>exploited</strong>.</p></div>
+    </div>
+  </div>
+</section>
+
+</section>
+
+<section>
 
 <section id="mixed-matrix">
   <h2><i class="fa-solid fa-futbol" style="color: var(--accent-color);"></i> Some Games Have No Pure Equilibrium</h2>
+  <p style="font-size:11.5pt; color:var(--muted-color); margin:-4px 0 8px;"><strong>Pure</strong> = each player picks one side for sure.</p>
   <div style="display:grid; grid-template-columns:1.02fr 0.98fr; gap:24px; align-items:center;">
     <div style="text-align:center;">
       <img class="figure" alt="Four-panel penalty-kick diagram: kicker and goalie each choosing left or right" src="figures/mix_kick.png" style="max-width:100%; max-height:330px; object-fit:contain;">
@@ -1641,16 +1667,37 @@
       </table><p class="pay-unit" style="font-size:11.5pt; color:var(--muted-color); margin:5px 0 0; text-align:center;">Payoffs: <strong>1</strong> = you win the kick (goal for the kicker, save for the goalie), <strong>0</strong> = you lose it.</p>
       <p style="font-size:10.5pt; color:var(--muted-color); text-align:center; margin:0 0 11px;">Cell \(=\) (kicker, goalie) &middot; <span style="color:var(--success-color); font-weight:800;">&#10003;</span> marks that player&rsquo;s best response</p>
       <div class="fragment fade-up" data-fragment-index="1" style="background:#eef3f6; border-radius:9px; padding:10px 16px; border-left:4px solid var(--secondary-color); margin-bottom:9px;">
-       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Tick test.</strong> A pure-strategy equilibrium is a cell with <em>two</em> ticks: both players best-responding.</p>
+       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Check test.</strong> A pure-strategy equilibrium is a cell with <em>two</em> checks: both players best-responding.</p>
       </div>
       <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:9px; padding:10px 16px; border-left:4px solid var(--danger-color); margin-bottom:9px;">
-       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>There isn&rsquo;t one.</strong> Every cell has one tick; someone always wants to move. <strong>No pure-strategy Nash equilibrium.</strong></p>
+       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>There isn&rsquo;t one.</strong> Every cell has one check. Start top-left: the kicker switches to Right, the goalie follows Right, the kicker switches back to Left, the goalie follows. Back where we started. <strong>No pure-strategy Nash equilibrium.</strong></p>
       </div>
       <div class="fragment fade-up" data-fragment-index="3" style="background:#eef3f6; border-radius:9px; padding:10px 16px; border-left:4px solid #6B8BA4;">
-       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong style="color:#6B8BA4;">So enlarge the strategy set.</strong> A <strong>mixed strategy</strong> is a <em>probability distribution</em> over pure strategies: you choose the <strong>odds</strong>, not the action. Nash: an equilibrium then always exists.</p>
+       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong style="color:#6B8BA4;">So neither picks a side for sure.</strong> Each chooses the <strong>odds</strong>: Left some share of the time, Right the rest. Chosen on purpose: that is a <strong>mixed strategy</strong>.</p>
       </div>
     </div>
   </div>
+</section>
+
+<section id="serve-practice">
+  <h2><i class="fa-solid fa-pencil" style="color: var(--accent-color);"></i> Your Turn &mdash; Serve and Return</h2>
+  <p style="font-size:13pt; margin:0 0 10px;">A tennis server aims at the forehand or the backhand; the returner leans one way before the serve. Points won out of 100, <strong>(server, returner)</strong>.</p>
+  <div style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:24px; align-items:center;">
+    <div style="text-align:center;">
+      <table style="border-collapse:collapse; margin:0 auto;">
+        <tr><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;"></th><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Returner leans forehand</th><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Returner leans backhand</th></tr>
+        <tr><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Serve to forehand</th><td style="border:1.5px solid var(--line-color); padding:13px 18px; text-align:center; font-size:14pt;">40, 60 <span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span></td><td style="border:1.5px solid var(--line-color); padding:13px 18px; text-align:center; font-size:14pt;"><span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span> 80, 20</td></tr>
+        <tr><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Serve to backhand</th><td style="border:1.5px solid var(--line-color); padding:13px 18px; text-align:center; font-size:14pt;"><span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span> 70, 30</td><td style="border:1.5px solid var(--line-color); padding:13px 18px; text-align:center; font-size:14pt;">20, 80 <span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span></td></tr>
+      </table>
+      <p style="font-size:10.5pt; color:var(--muted-color); margin:8px 0 0;">Server&rsquo;s check on the left of a cell, returner&rsquo;s on the right</p>
+    </div>
+    <div>
+      <div style="background:#fef9f3; border-radius:10px; padding:11px 16px; border-left:4px solid var(--accent-color); margin-bottom:10px;"><p style="margin:0; font-size:13pt;"><strong>60 seconds:</strong> put a check on each player&rsquo;s best response. Is there a cell with two checks?</p></div>
+      <div class="fragment fade-up" data-fragment-index="2" style="background:#eef3f6; border-radius:10px; padding:11px 16px; border-left:4px solid var(--secondary-color);"><p style="margin:0; font-size:12.5pt; line-height:1.45;"><strong>One check in every cell.</strong> No pure equilibrium, so both mix. Here the right mix is <em>not</em> 50/50, because the payoffs are not mirror images. We do not compute it in this course.</p></div>
+    </div>
+  </div>
+</section>
+
 </section>
 
 <section id="mixed-two-questions">
@@ -1693,7 +1740,7 @@
 </section>
 
 <section id="mixed-fifty">
-  <h2><i class="fa-solid fa-calculator" style="color: var(--accent-color);"></i> Mixed Strategies &mdash; The Goalie&rsquo;s Best Response</h2>
+  <h2><i class="fa-solid fa-futbol" style="color: var(--accent-color);"></i> Mixed Strategies &mdash; Reading the Kicker&rsquo;s Habit</h2>
   <div style="display:grid; grid-template-columns:0.82fr 1.18fr; gap:18px; align-items:center; margin-bottom:10px;">
     <div style="text-align:center;">
       <p style="font-size: 10.5pt; font-weight: 700; color: var(--primary-color); margin: 0 0 5px; letter-spacing:0.04em;">PAYOFF MATRIX &mdash; (kicker, <span style="color:var(--secondary-color);">goalie</span>)</p>
@@ -1703,33 +1750,29 @@
         <tr><th style="border:1.5px solid var(--line-color); padding:6px 9px; background:#f0f5f8; color:var(--text-color); font-size:10.5pt; text-align:left;">Kicker: R</th><td style="border:1.5px solid var(--line-color); padding:8px 12px; text-align:center;">1, <strong style="color:var(--secondary-color);">0</strong></td><td style="border:1.5px solid var(--line-color); padding:8px 12px; text-align:center;">0, <strong style="color:var(--secondary-color);">1</strong></td></tr>
       </table>
     </div>
-    <div style="background:#eef3f6; border-radius:12px; padding:13px 20px; border-left:5px solid #6B8BA4;">
-      <p style="margin:0 0 6px; font-size:12pt; line-height:1.45;">The <span style="color:var(--secondary-color); font-weight:700;">goalie</span> earns <strong>1</strong> for a save, <strong>0</strong> otherwise. Her expected payoff is a <strong>weighted average</strong> over the kicker&rsquo;s mix (Left with prob \(p\)):</p>
-      <p style="margin:4px 0 0; font-size:13pt; text-align:center;">\(E[\text{dive Left}] = p(1) + (1-p)(0) = p\)</p>
-      <p style="margin:4px 0 0; font-size:13pt; text-align:center;">\(E[\text{dive Right}] = p(0) + (1-p)(1) = 1-p\)</p>
+    <div style="background:#eef3f6; border-radius:12px; padding:13px 20px; border-left:5px solid var(--secondary-color);">
+      <p style="margin:0; font-size:13pt; line-height:1.5;">A save is a win for the <span style="color:var(--secondary-color); font-weight:700;">goalie</span>. Suppose she knows the kicker&rsquo;s habit: how often he kicks Left, out of 10 kicks.</p>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; align-items: stretch;">
     <div class="fragment fade-up" data-fragment-index="1" style="background:#fef9f3; border-radius:12px; padding:12px 16px; border-left:5px solid var(--accent-color); display:flex; flex-direction:column;">
-      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Kicker: 80% Left</p>
-      <p style="margin:0; font-size:11.5pt; line-height:1.6;">Dive Left: 0.8(1)+0.2(0) = <strong style="color:var(--accent-color);">0.80</strong><br>Dive Right: 0.8(0)+0.2(1) = <strong>0.20</strong></p>
-      <p style="margin:8px 0 0; font-size:12pt;"><i class="fa-solid fa-arrow-right" style="color:var(--accent-color);"></i> Best response: <strong>dive LEFT</strong>.</p>
-      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--danger-color);"><i class="fa-solid fa-xmark"></i> Kicker should switch to Right</p>
+      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Left 8 kicks in 10</p>
+      <p style="margin:0; font-size:12pt; line-height:1.6;">Always dive Left: <strong style="color:var(--accent-color);">8 saves</strong><br>Always dive Right: 2 saves</p>
+      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--danger-color);"><i class="fa-solid fa-xmark"></i> She dives Left. He is being read.</p>
     </div>
     <div class="fragment fade-up" data-fragment-index="2" style="background:#fef9f3; border-radius:12px; padding:12px 16px; border-left:5px solid var(--accent-color); display:flex; flex-direction:column;">
-      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Kicker: 20% Left</p>
-      <p style="margin:0; font-size:11.5pt; line-height:1.6;">Dive Left: 0.2(1)+0.8(0) = <strong>0.20</strong><br>Dive Right: 0.2(0)+0.8(1) = <strong style="color:var(--accent-color);">0.80</strong></p>
-      <p style="margin:8px 0 0; font-size:12pt;"><i class="fa-solid fa-arrow-right" style="color:var(--accent-color);"></i> Best response: <strong>dive RIGHT</strong>.</p>
-      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--danger-color);"><i class="fa-solid fa-xmark"></i> Kicker should switch to Left</p>
+      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Left 2 kicks in 10</p>
+      <p style="margin:0; font-size:12pt; line-height:1.6;">Always dive Left: 2 saves<br>Always dive Right: <strong style="color:var(--accent-color);">8 saves</strong></p>
+      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--danger-color);"><i class="fa-solid fa-xmark"></i> She dives Right. Read again.</p>
     </div>
     <div class="fragment fade-up" data-fragment-index="3" style="background:#eef5ef; border-radius:12px; padding:12px 16px; border-left:5px solid var(--success-color); display:flex; flex-direction:column;">
-      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Kicker: 50% Left</p>
-      <p style="margin:0; font-size:11.5pt; line-height:1.6;">Dive Left: 0.5(1)+0.5(0) = <strong>0.50</strong><br>Dive Right: 0.5(0)+0.5(1) = <strong>0.50</strong></p>
-      <p style="margin:8px 0 0; font-size:12pt;"><i class="fa-solid fa-equals" style="color:var(--success-color);"></i> Goalie <strong>indifferent</strong>.</p>
-      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--success-color);"><i class="fa-solid fa-circle-check"></i> Nash equilibrium</p>
+      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Left 5 kicks in 10</p>
+      <p style="margin:0; font-size:12pt; line-height:1.6;">Always dive Left: 5 saves<br>Always dive Right: 5 saves</p>
+      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--success-color);"><i class="fa-solid fa-circle-check"></i> Her two dives pay the same: nothing to read.</p>
     </div>
   </div>
-  <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:12px;"><p style="margin:0; font-size:12.5pt;">Only at <strong style="color:#6B8BA4;">50/50</strong> is the goalie indifferent, so the kicker can&rsquo;t be exploited: the <strong>mixed-strategy Nash equilibrium</strong>. (<em>Asymmetric</em> payoffs move the mix off 50/50.)</p></div>
+  <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:12px;"><p style="margin:0; font-size:12.5pt;">Only at <strong style="color:var(--secondary-color);">5 in 10</strong> does knowing the kicker&rsquo;s habit gain the goalie nothing. The same holds for her dives. Each at 50/50: the <strong>mixed-strategy Nash equilibrium</strong> of this game. She still cannot dive Left every time: the kicker would read her.</p></div>
+  <p class="fragment fade-up" data-fragment-index="4" style="margin:6px 0 0; font-size:11pt; color:var(--muted-color); text-align:center;">50/50 here because Left and Right pay the same. What carries over: mix so that knowing your habit gains the other side nothing.</p>
 </section>
 
 <section id="td-penalty-kicks">
@@ -1737,15 +1780,15 @@
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div style="background: #eef2f0; border-left: 4px solid var(--secondary-color); border-radius: 6px; padding: 13px 18px;">
       <p style="margin: 0 0 5px; font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-database"></i> Theory and Data 14.1 &mdash; Chiappori-Levitt-Groseclose (2002, <em>AER</em>)</p>
-      <p style="margin: 0; font-size: 12pt; line-height: 1.5;">A penalty kick is matching pennies: same corner favors the goalie. Mixed-NE prediction: <strong>equal scoring rates on each side</strong> (else shift weight).</p>
-      <p style="margin: 8px 0 0; font-size: 12pt; line-height: 1.5;">French + Italian top divisions, 1995&ndash;2000: Left vs Right scoring <strong>76% vs 76%</strong> &mdash; the indifference condition. Replicated in tennis serves (Walker-Wooders 2001) and Spanish soccer (Palacios-Huerta 2003).</p>
+      <p style="margin: 0; font-size: 12pt; line-height: 1.5;">Same corner favors the goalie. Mixed play predicts <strong>equal scoring on each side</strong>, or kickers would shift toward the better side.</p>
+      <p style="margin: 8px 0 0; font-size: 12pt; line-height: 1.5;">French and Italian top divisions, 1995&ndash;2000: scoring <strong>76% Left, 76% Right</strong>. The equal-pay test, in real data.</p>
     </div>
     <div>
       <div class="misconception" style="margin: 0 0 10px;">
         <p style="margin: 0; font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-triangle-exclamation"></i> Heads Up 14.2 &mdash; a pure NE may not exist, but a mixed one always does</p>
-        <p style="margin: 6px 0 0; font-size: 12pt; line-height: 1.45;">Nash (1950): <em>every</em> finite game has at least one Nash equilibrium, possibly mixed. No pure NE? Look for a mixed one.</p>
+        <p style="margin: 6px 0 0; font-size: 12pt; line-height: 1.45;">Nash (1950): allow mixing and every game like this has an equilibrium. No two-check cell? Then both players mix.</p>
       </div>
-      <p style="font-size: 11.5pt; line-height: 1.45; margin: 0; color: var(--muted-color);"><strong>Counterpoint.</strong> Kovash-Levitt (2009): MLB pitchers and NFL play-callers <em>deviate</em> from minimax &mdash; too many fastballs, too few passes. Mixing holds in simple games, less in complex ones.</p>
+      
     </div>
   </div>
 </section>
@@ -3039,20 +3082,20 @@
   var VID="v_"+Math.random().toString(36).slice(2,10);
   var isLocal=window.location.protocol==="file:";
   function sf(m,p,b){var o={method:m,headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Content-Type":"application/json","Cache-Control":"no-cache, no-store","Pragma":"no-cache"}};if(b)o.body=JSON.stringify(b);return fetch(SU+"/rest/v1/"+p,o);}
-  var GGID="ch14-gradegame-"+(function(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");})();   /* one id per section: am = SEC 09, pm = SEC 12 (?sec= overrides) */
+  function ggid(){return "ch14-gradegame-"+(function(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");})();}   /* one id per section: am = SEC 09, pm = SEC 12 (?sec= overrides) */
   var ggSubs=[],ggIdx=0,ggVoted=false,ggTix=[];
   function ggGrade(a,b){if(a==='alpha'&&b==='alpha')return[1,1];if(a==='alpha'&&b==='beta')return[5,0];if(a==='beta'&&b==='alpha')return[0,5];return[3,3];}   /* marbles: alpha = Betray, beta = Trust (stored choice values unchanged) */
   function ggRatio(arr){var a=0,b=0;arr.forEach(function(s){if(s.letter==='alpha')a++;else if(s.letter==='beta')b++;});var tot=a+b,re=document.getElementById('gg-ratio');if(!re)return;if(!tot){re.style.display='none';return;}var pa=Math.round(a/tot*100),pb=100-pa;re.innerHTML='<div class="gg-ratio-row"><span class="gg-a">&#128298; Betray &middot; '+a+' ('+pa+'%)</span><span class="gg-b">Trust '+b+' ('+pb+'%) &#129309;</span></div><div class="gg-ratio-bar"><div class="gg-ratio-fa" style="width:'+pa+'%"></div><div class="gg-ratio-fb" style="width:'+pb+'%"></div></div>';re.style.display='block';}
   function ggShape(l){return l==='alpha'?'&#128298;':'&#129309;';}
   function ggCls(l){return l==='alpha'?'gg-a':'gg-b';}
-  window.ggLoad=function(){var cEl=document.getElementById('gg-count');if(cEl)cEl.textContent='loading…';sf("GET","poll_votes?poll_id=eq."+GGID+"&select=choice").then(function(r){return r.json();}).then(function(rows){ggSubs=rows.map(function(r){var p=(r.choice||'').split('|');return{letter:(p[0]||'').toLowerCase(),ini:(p[1]||'?')};}).filter(function(s){return s.letter==='alpha'||s.letter==='beta';});for(var i=ggSubs.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=ggSubs[i];ggSubs[i]=ggSubs[j];ggSubs[j]=t;}ggIdx=0;ggTix=[];var pe=document.getElementById('gg-pairs');if(pe)pe.innerHTML='';if(cEl)cEl.textContent=ggSubs.length+' picks in — ready to draw';ggRatio(ggSubs);}).catch(function(){if(cEl)cEl.textContent='(could not reach server)';});};
+  window.ggLoad=function(){var cEl=document.getElementById('gg-count');if(cEl)cEl.textContent='loading…';sf("GET","poll_votes?poll_id=eq."+ggid()+"&select=choice").then(function(r){return r.json();}).then(function(rows){ggSubs=rows.map(function(r){var p=(r.choice||'').split('|');return{letter:(p[0]||'').toLowerCase(),ini:(p[1]||'?')};}).filter(function(s){return s.letter==='alpha'||s.letter==='beta';});for(var i=ggSubs.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=ggSubs[i];ggSubs[i]=ggSubs[j];ggSubs[j]=t;}ggIdx=0;ggTix=[];var pe=document.getElementById('gg-pairs');if(pe)pe.innerHTML='';if(cEl)cEl.textContent=ggSubs.length+' picks in — ready to draw';ggRatio(ggSubs);}).catch(function(){if(cEl)cEl.textContent='(could not reach server)';});};
   window.ggDraw=function(){var pe=document.getElementById('gg-pairs');if(!pe)return;if(!ggSubs.length){ggLoad();return;}if(ggIdx+1<ggSubs.length){var p1=ggSubs[ggIdx],p2=ggSubs[ggIdx+1];ggIdx+=2;var g=ggGrade(p1.letter,p2.letter);var st1=g[0]<g[1]?'out':'in',st2=g[1]<g[0]?'out':'in';ggTix.push({ini:p1.ini,n:g[0],s:st1},{ini:p2.ini,n:g[1],s:st2});var badge=function(x){return '';};   /* 18 Nov: no elimination; marbles are raffle tickets */pe.insertAdjacentHTML('beforeend','<div class="gg-pair"><span class="gg-p '+ggCls(p1.letter)+'"><b>'+p1.ini+'</b> '+ggShape(p1.letter)+' <span class="gg-grade">'+g[0]+(g[0]===1?' marble':' marbles')+'</span>'+badge(st1)+'</span><span class="gg-vs">&harr;</span><span class="gg-p '+ggCls(p2.letter)+'">'+badge(st2)+' <span class="gg-grade">'+g[1]+(g[1]===1?' marble':' marbles')+'</span> '+ggShape(p2.letter)+' <b>'+p2.ini+'</b></span></div>');ggRaffle();pe.scrollTop=pe.scrollHeight;}else if(ggIdx<ggSubs.length){var p=ggSubs[ggIdx];ggIdx++;pe.insertAdjacentHTML('beforeend','<div class="gg-pair gg-solo"><b>'+p.ini+'</b> '+ggShape(p.letter)+' &mdash; odd one out (no pair)</div>');}};
   window.ggRaffle=function(){var w=document.getElementById('gg-raffle');if(!w)return;var tot=0;ggTix.forEach(function(t){tot+=t.n;});w.innerHTML=ggTix.length?'&#127915; <b>'+tot+'</b> tickets in the hat from '+ggTix.length+' players':'';};
   window.ggRaffleDraw=function(){var w=document.getElementById('gg-raffle'),tot=0;ggTix.forEach(function(t){tot+=t.n;});if(!w)return;if(!tot){w.textContent='No tickets yet: draw some pairs first.';return;}var k=Math.random()*tot,win=null;for(var i=0;i<ggTix.length;i++){k-=ggTix[i].n;if(k<0){win=ggTix[i];break;}}if(!win)win=ggTix[ggTix.length-1];w.innerHTML='&#127915; '+tot+' tickets in the hat &rarr; winner: <b>'+win.ini+'</b> ('+win.n+' ticket'+(win.n!==1?'s':'')+')';};   /* one ticket per marble */
   window.ggReset=function(){ggIdx=0;ggTix=[];var rw=document.getElementById('gg-raffle');if(rw)rw.textContent='';var pe=document.getElementById('gg-pairs');if(pe)pe.innerHTML='';};
-  window.ggClearBids=function(){if(!confirm('Clear TODAY\'s Squid Game picks? Earlier meetings are not touched.'))return;sf("DELETE","poll_votes?poll_id=eq."+GGID+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})());ggSubs=[];ggIdx=0;var pe=document.getElementById('gg-pairs');if(pe)pe.innerHTML='';var c=document.getElementById('gg-count');if(c)c.textContent='0 picks in';var bc=document.getElementById('gg-bid-counter');if(bc)bc.innerHTML='<i class="fa-solid fa-users" style="color:var(--secondary-color);"></i> 0 picks in';};
-  window.ggBid=function(letter){if(ggVoted)return;var inp=document.getElementById('gg-initials');var ini=((inp&&inp.value)||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);if(!ini){if(inp){inp.style.borderColor='#A85C5C';inp.focus();}return;}ggVoted=true;if(!isLocal&&window.Poll&&Poll.cast)Poll.cast('ch14-econ2316-squid','played');   /* attendance: a stamped row under its own id; the game rows are unchanged */document.querySelectorAll('.gg-bid-btn').forEach(function(bt){bt.disabled=true;bt.style.opacity=(bt.getAttribute('data-choice')===letter?'1':'0.32');bt.style.cursor='default';});if(inp)inp.disabled=true;var st=document.getElementById('gg-bid-status');if(st)st.innerHTML='&#9989; <b>'+ini+'</b> &mdash; your '+(letter==='alpha'?'<span style="color:#d1106a;">BETRAY &#128298;</span>':'<span style="color:#11a890;">TRUST &#129309;</span>')+' pick is locked in.';if(!isLocal)sf("POST","poll_votes",{poll_id:GGID,choice:letter+'|'+ini,voter_id:VID}).then(function(){ggCount();}).catch(function(){});};
-  function ggCount(){if(isLocal)return;sf("GET","poll_votes?poll_id=eq."+GGID+"&select=choice").then(function(r){return r.json();}).then(function(rows){var n=rows.length,bc=document.getElementById('gg-bid-counter');if(bc)bc.innerHTML='<i class="fa-solid fa-users" style="color:var(--secondary-color);"></i> '+n+' pick'+(n!==1?'s':'')+' in';}).catch(function(){});}
+  window.ggClearBids=function(){if(!confirm('Clear TODAY\'s Squid Game picks? Earlier meetings are not touched.'))return;sf("DELETE","poll_votes?poll_id=eq."+ggid()+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})());ggSubs=[];ggIdx=0;var pe=document.getElementById('gg-pairs');if(pe)pe.innerHTML='';var c=document.getElementById('gg-count');if(c)c.textContent='0 picks in';var bc=document.getElementById('gg-bid-counter');if(bc)bc.innerHTML='<i class="fa-solid fa-users" style="color:var(--secondary-color);"></i> 0 picks in';};
+  window.ggBid=function(letter){if(ggVoted)return;var inp=document.getElementById('gg-initials');var ini=((inp&&inp.value)||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);if(!ini){if(inp){inp.style.borderColor='#A85C5C';inp.focus();}return;}ggVoted=true;if(!isLocal&&window.Poll&&Poll.cast)Poll.cast('ch14-econ2316-squid','played');   /* attendance: a stamped row under its own id; the game rows are unchanged */document.querySelectorAll('.gg-bid-btn').forEach(function(bt){bt.disabled=true;bt.style.opacity=(bt.getAttribute('data-choice')===letter?'1':'0.32');bt.style.cursor='default';});if(inp)inp.disabled=true;var st=document.getElementById('gg-bid-status');if(st)st.innerHTML='&#9989; <b>'+ini+'</b> &mdash; your '+(letter==='alpha'?'<span style="color:#d1106a;">BETRAY &#128298;</span>':'<span style="color:#11a890;">TRUST &#129309;</span>')+' pick is locked in.';if(!isLocal)sf("POST","poll_votes",{poll_id:ggid(),choice:letter+'|'+ini,voter_id:VID}).then(function(){ggCount();}).catch(function(){});};
+  function ggCount(){if(isLocal)return;sf("GET","poll_votes?poll_id=eq."+ggid()+"&select=choice").then(function(r){return r.json();}).then(function(rows){var n=rows.length,bc=document.getElementById('gg-bid-counter');if(bc)bc.innerHTML='<i class="fa-solid fa-users" style="color:var(--secondary-color);"></i> '+n+' pick'+(n!==1?'s':'')+' in';}).catch(function(){});}
   ggCount();if(!isLocal)setInterval(ggCount,3000);
  })();
 </script>
@@ -3094,8 +3137,8 @@
  var isLocal=window.location.protocol==="file:";
  var RATIO=2/3;
  function sf(m,p,b){var o={method:m,headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Content-Type":"application/json","Cache-Control":"no-cache, no-store","Pragma":"no-cache"}};if(b)o.body=JSON.stringify(b);return fetch(SU+"/rest/v1/"+p,o);}
- var BGSEC=(function(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");})();   /* one id per section: am = SEC 09, pm = SEC 12 (?sec= overrides); Monday compares the same section */
- function pid(r){return "ch14-beauty-r"+r+"-"+BGSEC;}
+ function bgsec(){return (function(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");})();}   /* one id per section: am = SEC 09, pm = SEC 12 (?sec= overrides); Monday compares the same section */
+ function pid(r){return "ch14-beauty-r"+r+"-"+bgsec();}
  var voted={1:false,2:false};
 
  /* ---------- bidding ---------- */
@@ -3289,12 +3332,13 @@
 (function(){
  if(!document.getElementById('cb-initials') && !document.getElementById('cb-p1bars')) return;
  var SU="https://dpntbrsorgbivmntwmod.supabase.co",SK="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRwbnRicnNvcmdiaXZtbnR3bW9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4NjY5NzksImV4cCI6MjA5MTQ0Mjk3OX0.7__ja5Sq2AB__iFXhj-CKZJ0l7SjUerf8mpGQlo2bxI";
- var PID="ch14-cashbox-"+(function(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");})(), isLocal=window.location.protocol==="file:";
+ var isLocal=window.location.protocol==="file:";
+ function cbpid(){return "ch14-cashbox-"+(function(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");})();}
  var VID; try{VID=localStorage.getItem('cbVid'); if(!VID){VID="v_"+Math.random().toString(36).slice(2,10); localStorage.setItem('cbVid',VID);} }catch(e){VID="v_"+Math.random().toString(36).slice(2,10);}
  var joined=false, role=null, partner=null, sel=null, moved=false, deadline=null, seenStart=false;
  function sf(m,p,b){var o={method:m,headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Content-Type":"application/json","Cache-Control":"no-cache, no-store","Pragma":"no-cache"}};if(b)o.body=JSON.stringify(b);return fetch(SU+"/rest/v1/"+p,o);}
- function rows(){return sf("GET","poll_votes?poll_id=eq."+PID+"&select=choice,voter_id").then(function(r){return r.json();});}
- function post(c){return sf("POST","poll_votes",{poll_id:PID,choice:c,voter_id:VID});}
+ function rows(){return sf("GET","poll_votes?poll_id=eq."+cbpid()+"&select=choice,voter_id").then(function(r){return r.json();});}
+ function post(c){return sf("POST","poll_votes",{poll_id:cbpid(),choice:c,voter_id:VID});}
  function $(i){return document.getElementById(i);}
 
  document.querySelectorAll('.cb-btn').forEach(function(b){
@@ -3343,7 +3387,7 @@
  };
  window.cbClear=function(){
   if(!confirm('Clear TODAY\'s Cash-in-a-Box records and reset the game? Earlier meetings are not touched.'))return;
-  sf("DELETE","poll_votes?poll_id=eq."+PID+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})()).then(function(){location.reload();});
+  sf("DELETE","poll_votes?poll_id=eq."+cbpid()+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})()).then(function(){location.reload();});
  };
 
  var PAY={'0':{'M':[0,0],'T':[0,0]},'1':{'M':[1,1.5],'T':[-1,1]},'3':{'M':[3,2],'T':[-3,3]}};

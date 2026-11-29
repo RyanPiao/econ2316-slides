@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=fc80c10747d38f4c5fc4ee053bfb675a">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=bb96ac141c27cea05691852b59b9cc9b">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -1578,6 +1578,7 @@
  <div class="key-result" style="margin-top:12px; padding:9px 16px;"><p style="margin:0; font-size:12pt;">Nobody at that crossing solved a game. They read a <strong>convention</strong> &mdash; and it resolved in about two seconds, for free. That is what the next slide is about.</p></div>
 </section>
 
+<section>
 <section id="social-institutions">
  <h2><i class="fa-solid fa-gavel" style="color:var(--secondary-color);"></i> Institutions Select the Equilibrium</h2>
  <div style="display:grid; grid-template-columns:1.25fr 0.75fr; gap:24px; align-items:center;">
@@ -1601,6 +1602,29 @@
   </div>
  </div>
  <div class="key-result" style="margin-top:11px; padding:9px 16px;"><p style="margin:0; font-size:13pt;">The law picked <strong>the pedestrian equilibrium</strong> &mdash; fairer and safer, not the larger total. Selecting an equilibrium decides who bears the cost.</p></div>
+</section>
+<section id="drive-side">
+ <h2><i class="fa-solid fa-car-side" style="color:var(--secondary-color);"></i> Which Side of the Road?</h2>
+ <div style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:22px; align-items:start;">
+  <div>
+   <p style="font-size:12.5pt; margin:0 0 8px; line-height:1.4;">The US and its neighbors, Canada and Mexico, each pick a side. Payoffs <strong>(US, neighbors)</strong>.</p>
+   <table style="border-collapse:collapse; margin:0 auto 6px;">
+    <tr><th style="border:1.5px solid var(--line-color); padding:8px 12px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;"></th><th style="border:1.5px solid var(--line-color); padding:8px 12px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Neighbors drive Right</th><th style="border:1.5px solid var(--line-color); padding:8px 12px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Neighbors drive Left</th></tr>
+    <tr><th style="border:1.5px solid var(--line-color); padding:8px 12px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">US drives Right</th><td style="border:1.5px solid var(--line-color); padding:11px 16px; text-align:center; font-size:14pt;"><span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span> 10, 10 <span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span></td><td style="border:1.5px solid var(--line-color); padding:11px 16px; text-align:center; font-size:14pt;"> 0, 0 </td></tr>
+    <tr><th style="border:1.5px solid var(--line-color); padding:8px 12px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">US drives Left</th><td style="border:1.5px solid var(--line-color); padding:11px 16px; text-align:center; font-size:14pt;"> 0, 0 </td><td style="border:1.5px solid var(--line-color); padding:11px 16px; text-align:center; font-size:14pt;"><span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span> 6, 6 <span class="fragment" data-fragment-index="1"><span style="color:var(--success-color); font-weight:800;">&#10003;</span></span></td></tr>
+   </table>
+   <p style="font-size:10.5pt; color:var(--muted-color); margin:0 0 8px; text-align:center;">Illustrative payoffs &middot; a mismatch at the border is chaos</p>
+   <div class="fragment fade-up" data-fragment-index="1" style="background:#eef3f6; border-radius:9px; padding:7px 14px; border-left:4px solid var(--secondary-color); margin-bottom:7px;"><p style="margin:0; font-size:12pt; line-height:1.4;"><strong>Two cells with two checks:</strong> two Nash equilibria. Once everyone is on one side, nobody gains by switching alone.</p></div>
+   <div class="fragment fade-up" data-fragment-index="2" style="background:#eef6ef; border-radius:9px; padding:7px 14px; border-left:4px solid var(--success-color); margin-bottom:7px;"><p style="margin:0; font-size:12pt; line-height:1.4;"><strong>The US picks Right:</strong> matching Canada and Mexico keeps trucks, rental cars and border crossings simple, and every car and sign is already built for it.</p></div>
+   <div class="fragment fade-up" data-fragment-index="3" style="background:#fef9f3; border-radius:9px; padding:7px 14px; border-left:4px solid var(--accent-color);"><p style="margin:0; font-size:12pt; line-height:1.4;"><strong>The UK, Japan and Australia drive Left.</strong> No neighbor across a road border to match (Britain&rsquo;s one, Ireland, drives left too), so (Left, Left) is just as stable for them.</p></div>
+  </div>
+  <div class="fragment fade-up" data-fragment-index="4" style="text-align:center;">
+   <img src="figures/drive_side_campus.webp" alt="Students walking on a Northeastern campus walkway in winter" style="max-width:100%; max-height:300px; border-radius:10px; box-shadow:0 3px 14px rgba(0,0,0,0.18);">
+   <p style="font-size:11.5pt; color:var(--muted-color); font-style:italic; margin:7px 0 0; line-height:1.4;">Northeastern campus: walkers keep right, the same side as the cars.</p>
+   <div class="key-result" style="margin-top:8px; padding:8px 14px; text-align:left;"><p style="margin:0; font-size:12.5pt;">A <strong>social norm is a Nash equilibrium</strong>: everyone follows it because everyone else does.</p></div>
+  </div>
+ </div>
+</section>
 </section>
 
 

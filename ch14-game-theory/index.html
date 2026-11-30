@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=4bc01f09945644f0a61ad8b9b1111722">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=9e62d70f4121a8bc7eca0b6523424f63">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -1514,11 +1514,11 @@
  <h2><i class="fa-solid fa-car-burst" style="color: var(--danger-color);"></i> Chicken: The Anti-Coordination Game</h2>
  <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:start;">
   <div>
-   <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:16px 20px;">
+   <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:14px 18px; display:grid; grid-template-columns:1fr 170px; gap:12px; align-items:center;"><div>
     <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">THE 1950s DARE</p>
     <p style="font-size:13.5pt; line-height:1.5; margin:0 0 8px;">Two drivers speed straight at each other. The first to swerve is the <strong>&ldquo;chicken.&rdquo;</strong> If neither swerves, they <strong>crash</strong>.</p>
     <p style="font-size:11pt; line-height:1.4; color:var(--muted-color); margin:0;">The name comes from the 1950s &ldquo;chickie run&rdquo; in <em>Rebel Without a Cause</em> (1955): two cars race toward a cliff, and the first to jump out is the chicken.</p>
-   </div>
+   </div><img src="figures/chiken.webp" alt="Two chickens riding bicycles straight at each other: the game of Chicken" style="width:170px; max-height:130px; object-fit:contain;"></div>
    <div class="fragment fade-up" data-fragment-index="4" style="background:#f7f1ea; border-radius:10px; padding:10px 16px; border-left:4px solid var(--secondary-color); margin-top:10px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;">Coordination games reward matching; Chicken rewards <strong style="color:var(--accent-color);">mis-matching</strong>. No dominant strategy: your best move is whatever your rival is <em>not</em> doing.</p></div>
    <div class="fragment fade-up" data-fragment-index="5" style="background:#fdf2f0; border-radius:10px; padding:10px 16px; border-left:4px solid var(--danger-color); margin-top:10px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Two equilibria, both off the diagonal.</strong> Theory can&rsquo;t say which. If both hold out, they crash (pink).</p></div>
    <div class="fragment fade-up" data-fragment-index="6" style="background:#eef6ef; border-radius:10px; padding:10px 16px; border-left:4px solid var(--success-color); margin-top:10px;">
@@ -1527,18 +1527,17 @@
    </div>
   </div>
   <div>
-   <img src="figures/chiken.webp" alt="Two chickens riding bicycles straight at each other &mdash; the game of Chicken" style="max-width:85%; max-height:150px; object-fit:contain; display:block; margin:0 auto;">
-   <div style="margin-top:8px;"><div class="fragment fade-in" data-fragment-index="1">
-    <table class="ytm" style="border-spacing:5px;">
+   <div style="margin-top:0;"><div class="fragment fade-in" data-fragment-index="1">
+    <table class="ytm" style="border-spacing:5px; width:100%;">
      <tr><td class="corner"></td><td class="corner"></td><th colspan="2" style="background:transparent; border:none; color:var(--accent-color); font-size:12.5pt; padding-bottom:2px;">Column</th></tr>
      <tr><td class="corner"></td><td class="corner"></td><th class="colh">Swerve</th><th class="colh">Straight</th></tr>
      <tr><th rowspan="2" style="background:transparent; border:none; color:#0d8a74; font-size:12.5pt; writing-mode:vertical-rl; transform:rotate(180deg); padding:0 2px;">Row</th>
-      <th class="rowh">Swerve</th>
-      <td class="cell"><span class="you">0</span>, <span class="them">0</span></td>
-      <td class="cell"><span class="you fragment br-u" data-fragment-index="2">&minus;1</span>, <span class="them fragment br-u" data-fragment-index="3">1</span><span class="nash-step fragment" data-fragment-index="4"></span><span class="ne-badge fragment" data-fragment-index="4" style="top:5px; right:5px;">NE</span></td></tr>
-     <tr><th class="rowh">Straight</th>
-      <td class="cell"><span class="you fragment br-u" data-fragment-index="2">1</span>, <span class="them fragment br-u" data-fragment-index="3">&minus;1</span><span class="nash-step fragment" data-fragment-index="4"></span><span class="ne-badge fragment" data-fragment-index="4" style="top:5px; right:5px;">NE</span></td>
-      <td class="cell" style="background:#fdeaea;"><span class="you">&minus;2</span>, <span class="them">&minus;2</span></td></tr>
+      <th class="rowh" style="vertical-align:middle;">Swerve</th>
+      <td class="cell" style="height:166px; font-size:21pt; vertical-align:middle;"><span class="you">0</span>, <span class="them">0</span></td>
+      <td class="cell" style="height:166px; font-size:21pt; vertical-align:middle;"><span class="you fragment br-u" data-fragment-index="2">&minus;1</span>, <span class="them fragment br-u" data-fragment-index="3">1</span><span class="nash-step fragment" data-fragment-index="4"></span><span class="ne-badge fragment" data-fragment-index="4" style="top:5px; right:5px;">NE</span></td></tr>
+     <tr><th class="rowh" style="vertical-align:middle;">Straight</th>
+      <td class="cell" style="height:166px; font-size:21pt; vertical-align:middle;"><span class="you fragment br-u" data-fragment-index="2">1</span>, <span class="them fragment br-u" data-fragment-index="3">&minus;1</span><span class="nash-step fragment" data-fragment-index="4"></span><span class="ne-badge fragment" data-fragment-index="4" style="top:5px; right:5px;">NE</span></td>
+      <td class="cell" style="background:#fdeaea; height:166px; font-size:21pt; vertical-align:middle;"><span class="you">&minus;2</span>, <span class="them">&minus;2</span></td></tr>
     </table>
     <p style="font-size:10.5pt; color:var(--muted-color); text-align:center; margin:6px 0 0;">Payoffs = bragging rights: +1 win, &minus;1 &ldquo;chicken&rdquo;, <span style="color:#B03A3A; font-weight:700;">&minus;2 crash</span>.</p>
    </div></div>
@@ -1549,18 +1548,18 @@
 <section id="chicken-real">
  <h2><i class="fa-solid fa-scale-unbalanced" style="color: var(--danger-color);"></i> Real Chicken: Two Standoffs</h2>
  <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:stretch;">
-  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:16px 20px; border-left:5px solid var(--success-color);">
-   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">SAG-AFTRA vs. VIDEO-GAME STUDIOS, 2024&ndash;25</p>
-   <p style="font-size:13.5pt; line-height:1.5; margin:0 0 10px;">Video-game actors demanded AI-consent protections; the game studios held out.</p>
-   <p style="font-size:13.5pt; line-height:1.5; margin:0;">The strike ran <strong>11 months</strong>. In July 2025 the studios swerved: a <strong>15.17% raise + AI guardrails</strong>.</p>
+  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 16px; border-left:5px solid var(--success-color);">
+   <img src="figures/sag_picket.webp" alt="A SAG-AFTRA picket line with an On Strike sign, New York, 2023" style="width:100%; aspect-ratio:2.7; height:auto; object-fit:cover; border-radius:8px; display:block;"><p style="font-size:7.5pt; color:var(--muted-color); margin:3px 0 8px; text-align:right;">A SAG-AFTRA picket, New York, 2023. Photo: Phil Roeder, CC BY 2.0, via Wikimedia Commons</p><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">SAG-AFTRA vs. VIDEO-GAME STUDIOS, 2024&ndash;25</p>
+   <p style="font-size:12.5pt; line-height:1.45; margin:0 0 8px;">Video-game actors demanded AI-consent protections; the game studios held out.</p>
+   <p style="font-size:12.5pt; line-height:1.45; margin:0;">The strike ran <strong>11 months</strong>. In July 2025 the studios swerved: a <strong>15.17% raise + AI guardrails</strong>.</p>
   </div>
-  <div class="fragment fade-up" data-fragment-index="2" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:16px 20px; border-left:5px solid var(--danger-color);">
-   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">US vs. CHINA TARIFFS, 2025</p>
-   <p style="font-size:13.5pt; line-height:1.5; margin:0 0 10px;">April: the US at <strong>145%</strong>, China at <strong>125%</strong>. Both went straight, and trade between them nearly stopped: the crash cell.</p>
-   <p style="font-size:13.5pt; line-height:1.5; margin:0;">12 May, Geneva: both cut at the same time, to <strong>30%</strong> and <strong>10%</strong> for 90 days. Neither would swerve alone, so they needed talks to swerve together.</p>
+  <div class="fragment fade-up" data-fragment-index="2" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 16px; border-left:5px solid var(--danger-color);">
+   <img src="figures/geneva_talks.webp" alt="US Treasury Secretary Scott Bessent and Chinese Vice Premier He Lifeng shake hands in Geneva, May 2025" style="width:100%; aspect-ratio:2.7; height:auto; object-fit:cover; border-radius:8px; display:block;"><p style="font-size:7.5pt; color:var(--muted-color); margin:3px 0 8px; text-align:right;">Bessent and He Lifeng, Geneva, May 2025. Photo: US Treasury, public domain</p><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">US vs. CHINA TARIFFS, 2025</p>
+   <p style="font-size:12.5pt; line-height:1.45; margin:0 0 8px;">April: the US at <strong>145%</strong>, China at <strong>125%</strong>. Both went straight, and trade between them nearly stopped: the crash cell.</p>
+   <p style="font-size:12.5pt; line-height:1.45; margin:0;">12 May, Geneva: both cut at the same time, to <strong>30%</strong> and <strong>10%</strong> for 90 days. Neither would swerve alone, so they needed talks to swerve together.</p>
   </div>
  </div>
- <div class="key-result fragment fade-up" data-fragment-index="3" style="margin-top:18px; padding:11px 18px;"><p style="margin:0; font-size:13.5pt;">Holding out cost <strong>both</strong> sides. In the strike, one side swerved. In the tariff war, neither would swerve alone, so talks let them swerve together.</p></div>
+ <div class="key-result fragment fade-up" data-fragment-index="3" style="margin-top:12px; padding:9px 16px;"><p style="margin:0; font-size:13.5pt;">Holding out cost <strong>both</strong> sides. In the strike, one side swerved. In the tariff war, neither would swerve alone, so talks let them swerve together.</p></div>
 </section>
 
 </section>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=762d896dc2d2ff6a750b5f5b49cac8d9">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=034ac37ac0b40658a4b39f75d879473b">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -1756,7 +1756,7 @@
   <div class="key-result fragment fade-up" data-fragment-index="2" style="margin-top:8px;"><p style="margin:0; font-size:12.5pt;">A penalty shootout is a <strong>mixed-strategy game</strong>: the kicker can&rsquo;t commit to one side (the goalie would learn it), and the goalie can&rsquo;t either. Each must keep the other <em>guessing</em>.</p></div>
 </section>
 
-<section id="kick-poll">
+<section id="kick-poll" data-visibility="hidden">
   <h2><i class="fa-solid fa-futbol" style="color: var(--secondary-color);"></i> Poll &mdash; You Take the Penalty</h2>
   <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:center;">
     <div>
@@ -1781,32 +1781,43 @@
 <section id="mixed-matrix">
   <h2><i class="fa-solid fa-futbol" style="color: var(--accent-color);"></i> Some Games Have No Pure Equilibrium</h2>
   <p style="font-size:11.5pt; color:var(--muted-color); margin:-4px 0 8px;"><strong>Pure</strong> = each player picks one side for sure.</p>
-  <div style="display:grid; grid-template-columns:1.02fr 0.98fr; gap:24px; align-items:center;">
-    <div style="text-align:center;">
-      <img class="figure" alt="Four-panel penalty-kick diagram: kicker and goalie each choosing left or right" src="figures/mix_kick.png" style="max-width:100%; max-height:330px; object-fit:contain;">
-      <p style="font-size:10.5pt; color:var(--muted-color); font-style:italic; margin-top:8px;">Kicker picks a side; goalie picks a side. <strong>Same side &rarr; saved. Different &rarr; goal.</strong></p>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start;">
+   <div style="text-align:center;">
+    <div style="position:relative; display:inline-block; max-width:100%;">
+     <img class="figure" alt="Four-panel penalty-kick diagram: the kicker and the goalie keep switching sides" src="figures/mix_kick.png" style="display:block; max-width:100%; max-height:430px; object-fit:contain; margin:0;">
+     <div class="fragment fade-in-then-out" data-fragment-index="1" style="position:absolute; left:53.1%; top:1.3%; width:45.699999999999996%; height:45.5%; border:4px solid var(--accent-color); border-radius:10px; background:rgba(196,123,90,0.10); box-sizing:border-box; pointer-events:none;"></div>
+     <div class="fragment fade-in-then-out" data-fragment-index="2" style="position:absolute; left:53.1%; top:51.8%; width:45.699999999999996%; height:45.400000000000006%; border:4px solid var(--accent-color); border-radius:10px; background:rgba(196,123,90,0.10); box-sizing:border-box; pointer-events:none;"></div>
+     <div class="fragment fade-in-then-out" data-fragment-index="3" style="position:absolute; left:2.0%; top:51.8%; width:45.7%; height:45.400000000000006%; border:4px solid var(--accent-color); border-radius:10px; background:rgba(196,123,90,0.10); box-sizing:border-box; pointer-events:none;"></div>
+     <div class="fragment fade-in-then-out" data-fragment-index="4" style="position:absolute; left:2.0%; top:1.3%; width:45.7%; height:45.5%; border:4px solid var(--accent-color); border-radius:10px; background:rgba(196,123,90,0.10); box-sizing:border-box; pointer-events:none;"></div>
     </div>
-    <div>
-      <table style="border-collapse:collapse; margin:0 auto 9px;">
-        <tr><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;"></th><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Goalie: Left</th><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;">Goalie: Right</th></tr>
-        <tr><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;" style="text-align:left;">Kicker: Left</th><td style="border:1.5px solid var(--line-color); padding:13px 16px; text-align:center; font-size:13pt;">0, 1 <span style="color:var(--success-color); font-weight:800;">&#10003;</span></td><td style="border:1.5px solid var(--line-color); padding:13px 16px; text-align:center; font-size:13pt;"><span style="color:var(--success-color); font-weight:800;">&#10003;</span> 1, 0</td></tr>
-        <tr><th style="border:1.5px solid var(--line-color); padding:9px 13px; background:#f0f5f8; color:var(--text-color); font-size:11.5pt;" style="text-align:left;">Kicker: Right</th><td style="border:1.5px solid var(--line-color); padding:13px 16px; text-align:center; font-size:13pt;"><span style="color:var(--success-color); font-weight:800;">&#10003;</span> 1, 0</td><td style="border:1.5px solid var(--line-color); padding:13px 16px; text-align:center; font-size:13pt;">0, 1 <span style="color:var(--success-color); font-weight:800;">&#10003;</span></td></tr>
-      </table><p class="pay-unit" style="font-size:11.5pt; color:var(--muted-color); margin:5px 0 0; text-align:center;">Payoffs: <strong>1</strong> = you win the kick (goal for the kicker, save for the goalie), <strong>0</strong> = you lose it.</p>
-      <p style="font-size:10.5pt; color:var(--muted-color); text-align:center; margin:0 0 11px;">Cell \(=\) (kicker, goalie) &middot; <span style="color:var(--success-color); font-weight:800;">&#10003;</span> marks that player&rsquo;s best response</p>
-      <div class="fragment fade-up" data-fragment-index="1" style="background:#eef3f6; border-radius:9px; padding:10px 16px; border-left:4px solid var(--secondary-color); margin-bottom:9px;">
-       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Check test.</strong> A pure-strategy equilibrium is a cell with <em>two</em> checks: both players best-responding.</p>
-      </div>
-      <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:9px; padding:10px 16px; border-left:4px solid var(--danger-color); margin-bottom:9px;">
-       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>There isn&rsquo;t one.</strong> Every cell has one check. Start top-left: the kicker switches to Right, the goalie follows Right, the kicker switches back to Left, the goalie follows. Back where we started. <strong>No pure-strategy Nash equilibrium.</strong></p>
-      </div>
-      <div class="fragment fade-up" data-fragment-index="3" style="background:#eef3f6; border-radius:9px; padding:10px 16px; border-left:4px solid #6B8BA4;">
-       <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong style="color:#6B8BA4;">So neither picks a side for sure.</strong> Each chooses the <strong>odds</strong>: Left some share of the time, Right the rest. Chosen on purpose: that is a <strong>mixed strategy</strong>.</p>
-      </div>
+    <p style="font-size:10.5pt; color:var(--muted-color); font-style:italic; margin:6px 0 0;">Kicker picks a side; goalie picks a side. <strong>Same side &rarr; saved. Different &rarr; goal.</strong></p>
+   </div>
+   <div>
+    <table class="ytm" style="border-spacing:5px; width:100%;">
+     <tr><td class="corner"></td><td class="corner"></td><th colspan="2" style="background:transparent; border:none; color:var(--accent-color); font-size:12.5pt; padding-bottom:2px;">Goalie</th></tr>
+     <tr><td class="corner"></td><td class="corner"></td><th class="colh">Left</th><th class="colh">Right</th></tr>
+     <tr><th rowspan="2" style="background:transparent; border:none; color:#0d8a74; font-size:12.5pt; writing-mode:vertical-rl; transform:rotate(180deg); padding:0 2px;">Kicker</th>
+      <th class="rowh" style="vertical-align:middle;">Left</th>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you">0</span>, <span class="them fragment br-u" data-fragment-index="6">1</span><span class="fragment fade-in-then-out" data-fragment-index="1" style="position:absolute; inset:-2px; border:3px solid var(--accent-color); border-radius:9px; background:rgba(196,123,90,0.16); pointer-events:none;"></span></td>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you fragment br-u" data-fragment-index="5">1</span>, <span class="them">0</span><span class="fragment fade-in-then-out" data-fragment-index="4" style="position:absolute; inset:-2px; border:3px solid var(--accent-color); border-radius:9px; background:rgba(196,123,90,0.16); pointer-events:none;"></span></td></tr>
+     <tr><th class="rowh" style="vertical-align:middle;">Right</th>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you fragment br-u" data-fragment-index="5">1</span>, <span class="them">0</span><span class="fragment fade-in-then-out" data-fragment-index="2" style="position:absolute; inset:-2px; border:3px solid var(--accent-color); border-radius:9px; background:rgba(196,123,90,0.16); pointer-events:none;"></span></td>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you">0</span>, <span class="them fragment br-u" data-fragment-index="6">1</span><span class="fragment fade-in-then-out" data-fragment-index="3" style="position:absolute; inset:-2px; border:3px solid var(--accent-color); border-radius:9px; background:rgba(196,123,90,0.16); pointer-events:none;"></span></td></tr>
+    </table>
+    <p style="font-size:10.5pt; color:var(--muted-color); text-align:center; margin:5px 0 0;"><strong>1</strong> = you win the kick (goal for the <span style="color:#0d8a74; font-weight:700;">kicker</span>, save for the <span style="color:var(--accent-color); font-weight:700;">goalie</span>) &middot; <strong>0</strong> = you lose it</p>
+    <div style="display:grid; margin-top:8px; min-height:56px;">
+     <p class="fragment fade-in-then-out" data-fragment-index="1" style="grid-area:1/1; margin:0; font-size:12.5pt; line-height:1.4; background:#fef9f3; border-radius:9px; padding:7px 14px; border-left:4px solid var(--accent-color);"><strong>Kicker Left, goalie dives Left:</strong> saved, (0, 1). The kicker wants to switch.</p>
+     <p class="fragment fade-in-then-out" data-fragment-index="2" style="grid-area:1/1; margin:0; font-size:12.5pt; line-height:1.4; background:#fef9f3; border-radius:9px; padding:7px 14px; border-left:4px solid var(--accent-color);"><strong>The kicker switches Right:</strong> goal, (1, 0). Now the goalie wants to switch.</p>
+     <p class="fragment fade-in-then-out" data-fragment-index="3" style="grid-area:1/1; margin:0; font-size:12.5pt; line-height:1.4; background:#fef9f3; border-radius:9px; padding:7px 14px; border-left:4px solid var(--accent-color);"><strong>The goalie follows Right:</strong> saved, (0, 1). The kicker wants to switch again.</p>
+     <p class="fragment fade-in" data-fragment-index="4" style="grid-area:1/1; margin:0; font-size:12.5pt; line-height:1.4; background:#fef9f3; border-radius:9px; padding:7px 14px; border-left:4px solid var(--accent-color);"><strong>The kicker switches back Left:</strong> goal, (1, 0). The goalie follows, and the chase starts over.</p>
     </div>
+    <div class="fragment fade-up" data-fragment-index="6" style="background:#fdeceb; border-radius:9px; padding:7px 14px; border-left:4px solid var(--danger-color); margin-top:8px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><strong>One underline in every cell:</strong> no cell where both are best-responding. <strong>No pure-strategy Nash equilibrium.</strong></p></div>
+    <div class="fragment fade-up" data-fragment-index="7" style="background:#eef3f6; border-radius:9px; padding:7px 14px; border-left:4px solid #6B8BA4; margin-top:8px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><strong style="color:#6B8BA4;">So neither picks a side for sure.</strong> Each chooses the <strong>odds</strong>: Left some share of the time, Right the rest. That is a <strong>mixed strategy</strong>.</p></div>
+   </div>
   </div>
 </section>
 
-<section id="serve-practice">
+<section id="serve-practice" data-visibility="hidden">
   <h2><i class="fa-solid fa-pencil" style="color: var(--accent-color);"></i> Your Turn &mdash; Serve and Return</h2>
   <p style="font-size:13pt; margin:0 0 10px;">A tennis server aims at the forehand or the backhand; the returner leans one way before the serve. Points won out of 100, <strong>(server, returner)</strong>.</p>
   <div style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:24px; align-items:center;">
@@ -1867,56 +1878,58 @@
 </section>
 
 <section id="mixed-fifty">
-  <h2><i class="fa-solid fa-futbol" style="color: var(--accent-color);"></i> Mixed Strategies &mdash; Reading the Kicker&rsquo;s Habit</h2>
-  <div style="display:grid; grid-template-columns:0.82fr 1.18fr; gap:18px; align-items:center; margin-bottom:10px;">
-    <div style="text-align:center;">
-      <p style="font-size: 10.5pt; font-weight: 700; color: var(--primary-color); margin: 0 0 5px; letter-spacing:0.04em;">PAYOFF MATRIX &mdash; (kicker, <span style="color:var(--secondary-color);">goalie</span>)</p>
-      <table style="border-collapse:collapse; margin:0 auto; font-size:11.5pt;">
-        <tr><th style="border:1.5px solid var(--line-color); padding:6px 9px; background:#f0f5f8;"></th><th style="border:1.5px solid var(--line-color); padding:6px 9px; background:#f0f5f8; color:var(--text-color); font-size:10.5pt;">Goalie: L</th><th style="border:1.5px solid var(--line-color); padding:6px 9px; background:#f0f5f8; color:var(--text-color); font-size:10.5pt;">Goalie: R</th></tr>
-        <tr><th style="border:1.5px solid var(--line-color); padding:6px 9px; background:#f0f5f8; color:var(--text-color); font-size:10.5pt; text-align:left;">Kicker: L</th><td style="border:1.5px solid var(--line-color); padding:8px 12px; text-align:center;">0, <strong style="color:var(--secondary-color);">1</strong></td><td style="border:1.5px solid var(--line-color); padding:8px 12px; text-align:center;">1, <strong style="color:var(--secondary-color);">0</strong></td></tr>
-        <tr><th style="border:1.5px solid var(--line-color); padding:6px 9px; background:#f0f5f8; color:var(--text-color); font-size:10.5pt; text-align:left;">Kicker: R</th><td style="border:1.5px solid var(--line-color); padding:8px 12px; text-align:center;">1, <strong style="color:var(--secondary-color);">0</strong></td><td style="border:1.5px solid var(--line-color); padding:8px 12px; text-align:center;">0, <strong style="color:var(--secondary-color);">1</strong></td></tr>
-      </table>
-    </div>
-    <div style="background:#eef3f6; border-radius:12px; padding:13px 20px; border-left:5px solid var(--secondary-color);">
-      <p style="margin:0; font-size:13pt; line-height:1.5;">A save is a win for the <span style="color:var(--secondary-color); font-weight:700;">goalie</span>. Suppose she knows the kicker&rsquo;s habit: how often he kicks Left, out of 10 kicks.</p>
-    </div>
+  <h2><i class="fa-solid fa-futbol" style="color: var(--accent-color);"></i> Mixed Strategy &mdash; Half and Half, at Random</h2>
+  <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:13px 20px; margin-bottom:14px;">
+   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">THE ANSWER FIRST</p>
+   <p style="font-size:13.5pt; line-height:1.5; margin:0;">Like rock, paper, scissors: <strong>don&rsquo;t let the goalie guess.</strong> Out of 10 kicks, kick Left <strong>5 times, in a random order</strong>. The goalie mixes the same way: dive Left half the time.</p>
   </div>
-  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; align-items: stretch;">
-    <div class="fragment fade-up" data-fragment-index="1" style="background:#fef9f3; border-radius:12px; padding:12px 16px; border-left:5px solid var(--accent-color); display:flex; flex-direction:column;">
-      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Left 8 kicks in 10</p>
-      <p style="margin:0; font-size:12pt; line-height:1.6;">Always dive Left: <strong style="color:var(--accent-color);">8 saves</strong><br>Always dive Right: 2 saves</p>
-      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--danger-color);"><i class="fa-solid fa-xmark"></i> She dives Left. He is being read.</p>
-    </div>
-    <div class="fragment fade-up" data-fragment-index="2" style="background:#fef9f3; border-radius:12px; padding:12px 16px; border-left:5px solid var(--accent-color); display:flex; flex-direction:column;">
-      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Left 2 kicks in 10</p>
-      <p style="margin:0; font-size:12pt; line-height:1.6;">Always dive Left: 2 saves<br>Always dive Right: <strong style="color:var(--accent-color);">8 saves</strong></p>
-      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--danger-color);"><i class="fa-solid fa-xmark"></i> She dives Right. Read again.</p>
-    </div>
-    <div class="fragment fade-up" data-fragment-index="3" style="background:#eef5ef; border-radius:12px; padding:12px 16px; border-left:5px solid var(--success-color); display:flex; flex-direction:column;">
-      <p style="margin:0 0 6px; font-size:12.5pt; font-weight:800; color:var(--primary-color);">Left 5 kicks in 10</p>
-      <p style="margin:0; font-size:12pt; line-height:1.6;">Always dive Left: 5 saves<br>Always dive Right: 5 saves</p>
-      <p style="margin:auto 0 0; padding-top:8px; font-size:11.5pt; font-weight:800; color:var(--success-color);"><i class="fa-solid fa-circle-check"></i> Her two dives pay the same: nothing to read.</p>
-    </div>
+  <div style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:24px; align-items:start;">
+   <div>
+    <p style="font-size:12pt; color:var(--muted-color); margin:0 0 8px;"><strong style="color:var(--text-color);">Check it: lean one way and see.</strong> Your payoff = goals out of 10.</p>
+    <div class="fragment fade-up" data-fragment-index="1" style="background:#fef9f3; border-radius:10px; padding:9px 14px; border-left:5px solid var(--accent-color); margin-bottom:9px; display:grid; grid-template-columns:1fr auto; gap:10px; align-items:center;"><p style="margin:0; font-size:12.5pt; line-height:1.4;"><strong>Left 8 of 10.</strong> The goalie reads it and always dives Left.</p><p style="margin:0; font-size:13pt; font-weight:800; color:var(--danger-color); white-space:nowrap;"><i class="fa-solid fa-xmark"></i> 2 goals</p></div>
+    <div class="fragment fade-up" data-fragment-index="2" style="background:#fef9f3; border-radius:10px; padding:9px 14px; border-left:5px solid var(--accent-color); margin-bottom:9px; display:grid; grid-template-columns:1fr auto; gap:10px; align-items:center;"><p style="margin:0; font-size:12.5pt; line-height:1.4;"><strong>Left 2 of 10.</strong> The goalie reads it and always dives Right.</p><p style="margin:0; font-size:13pt; font-weight:800; color:var(--danger-color); white-space:nowrap;"><i class="fa-solid fa-xmark"></i> 2 goals</p></div>
+    <div class="fragment fade-up" data-fragment-index="3" style="background:#eef5ef; border-radius:10px; padding:9px 14px; border-left:5px solid var(--success-color); margin-bottom:9px; display:grid; grid-template-columns:1fr auto; gap:10px; align-items:center;"><p style="margin:0; font-size:12.5pt; line-height:1.4;"><strong>Left 5 of 10, at random.</strong> Dive Left or dive Right: it makes no difference.</p><p style="margin:0; font-size:13pt; font-weight:800; color:var(--success-color); white-space:nowrap;"><i class="fa-solid fa-circle-check"></i> 5 goals</p></div>
+   </div>
+   <div>
+    <table class="ytm" style="border-spacing:5px; width:100%;">
+     <tr><td class="corner"></td><td class="corner"></td><th colspan="2" style="background:transparent; border:none; color:var(--accent-color); font-size:12.5pt; padding-bottom:2px;">Goalie</th></tr>
+     <tr><td class="corner"></td><td class="corner"></td><th class="colh">Left</th><th class="colh">Right</th></tr>
+     <tr><th rowspan="2" style="background:transparent; border:none; color:#0d8a74; font-size:12.5pt; writing-mode:vertical-rl; transform:rotate(180deg); padding:0 2px;">Kicker</th>
+      <th class="rowh" style="vertical-align:middle;">Left</th>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you">0</span>, <span class="them">1</span></td>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you">1</span>, <span class="them">0</span></td></tr>
+     <tr><th class="rowh" style="vertical-align:middle;">Right</th>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you">1</span>, <span class="them">0</span></td>
+      <td class="cell" style="height:52px; font-size:20pt; vertical-align:middle;"><span class="you">0</span>, <span class="them">1</span></td></tr>
+    </table>
+    <p style="font-size:10.5pt; color:var(--muted-color); text-align:center; margin:5px 0 0;"><strong>1</strong> = you win the kick (goal for the <span style="color:#0d8a74; font-weight:700;">kicker</span>, save for the <span style="color:var(--accent-color); font-weight:700;">goalie</span>) &middot; <strong>0</strong> = you lose it</p>
+   </div>
   </div>
-  <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:12px;"><p style="margin:0; font-size:12.5pt;">Only at <strong style="color:var(--secondary-color);">5 in 10</strong> does knowing the kicker&rsquo;s habit gain the goalie nothing. The same holds for her dives. Each at 50/50: the <strong>mixed-strategy Nash equilibrium</strong> of this game. She still cannot dive Left every time: the kicker would read her.</p></div>
-  <p class="fragment fade-up" data-fragment-index="4" style="margin:6px 0 0; font-size:11pt; color:var(--muted-color); text-align:center;">50/50 here because Left and Right pay the same. What carries over: mix so that knowing your habit gains the other side nothing.</p>
+  <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:4px; padding:9px 16px;"><p style="margin:0; font-size:12.5pt;">Any lean gets read and costs you goals: <strong>5 &rarr; 2</strong>. At <strong>50/50, at random</strong>, the goalie has nothing to read, and the same goes for the goalie&rsquo;s dives: the <strong>mixed-strategy Nash equilibrium</strong>. Random, not alternating: Left, Right, Left, Right is a pattern too.</p></div>
 </section>
 
 <section id="td-penalty-kicks">
-  <h2><i class="fa-solid fa-futbol" style="color: var(--secondary-color);"></i> Does Anyone Actually Mix? &mdash; Penalty Kicks</h2>
-  <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
-    <div class="fragment fade-up" data-fragment-index="1" style="background: #eef2f0; border-left: 4px solid var(--secondary-color); border-radius: 6px; padding: 13px 18px;">
-      <p style="margin: 0 0 5px; font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-database"></i> Theory and Data 14.1 &mdash; Chiappori-Levitt-Groseclose (2002, <em>AER</em>)</p>
-      <p style="margin: 0; font-size: 12pt; line-height: 1.5;">Same corner favors the goalie. Mixed play predicts <strong>equal scoring on each side</strong>, or kickers would shift toward the better side.</p>
-      <p style="margin: 8px 0 0; font-size: 12pt; line-height: 1.5;">French and Italian top divisions, 1995&ndash;2000: scoring <strong>76% Left, 76% Right</strong>. The equal-pay test, in real data.</p>
+  <h2><i class="fa-solid fa-futbol" style="color: var(--secondary-color);"></i> Do Real Players Mix? &mdash; Penalty Kicks</h2>
+  <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:13px 20px; margin-bottom:14px;">
+   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">THE TEST, FROM SLIDE 54</p>
+   <p style="font-size:13.5pt; line-height:1.5; margin:0;">If kickers really mix, the goalie can&rsquo;t gain by leaning: diving Left or diving Right should let in <strong>about the same share of goals</strong> (our 5 and 5). Real data: <strong>459 penalty kicks</strong> in the French and Italian top leagues, 1997&ndash;2000.</p>
+  </div>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:start;">
+   <div>
+    <div class="fragment fade-up" data-fragment-index="1" style="background:#eef3f6; border-radius:10px; padding:10px 16px; border-left:4px solid var(--secondary-color); margin-bottom:10px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Kickers mix.</strong> Of the kickers with 4 or more kicks in the data, <strong>not one</strong> always kicked the same way.</p></div>
+    <div class="fragment fade-up" data-fragment-index="3" style="background:#eef6ef; border-radius:10px; padding:10px 16px; border-left:4px solid var(--success-color); margin-bottom:10px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>About the same, as the theory predicts.</strong> A goalie who leaned one way would gain almost nothing, so goalies mix too.</p></div>
+    <div class="misconception fragment fade-up" data-fragment-index="4" style="margin:0;">
+     <p style="margin:0; font-size:11pt; color:var(--danger-color); font-weight:700; letter-spacing:0.04em;"><i class="fa-solid fa-triangle-exclamation"></i> HEADS UP 14.2</p>
+     <p style="margin:5px 0 0; font-size:12.5pt; line-height:1.45;">No cell with two underlines? A <strong>mixed</strong> equilibrium still exists (Nash, 1950). Both players mix.</p>
     </div>
-    <div>
-      <div class="misconception fragment fade-up" data-fragment-index="2" style="margin: 0 0 10px;">
-        <p style="margin: 0; font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-triangle-exclamation"></i> Heads Up 14.2 &mdash; a pure NE may not exist, but a mixed one always does</p>
-        <p style="margin: 6px 0 0; font-size: 12pt; line-height: 1.45;">Nash (1950): allow mixing and every game like this has an equilibrium. No two-check cell? Then both players mix.</p>
-      </div>
-      
-    </div>
+   </div>
+   <div class="fragment fade-in" data-fragment-index="2">
+    <p style="font-size:12.5pt; font-weight:800; margin:0 0 4px;">Share of kicks that scored</p>
+    <p style="font-size:11pt; color:var(--muted-color); margin:0 0 12px;">by the way the goalie dove</p>
+    <div style="display:grid; grid-template-columns:120px 1fr; gap:10px; align-items:center; margin:0 0 12px;"><p style="margin:0; font-size:12.5pt; font-weight:700; text-align:right;">Dives Left</p><div style="background:#efece7; border-radius:6px; height:38px; position:relative;"><div style="width:76.2%; height:100%; background:#6B8BA4; border-radius:6px;"></div><span style="position:absolute; left:calc(76.2% - 62px); top:50%; transform:translateY(-50%); color:#fff; font-weight:800; font-size:15pt;">76%</span></div></div>
+    <div style="display:grid; grid-template-columns:120px 1fr; gap:10px; align-items:center; margin:0 0 12px;"><p style="margin:0; font-size:12.5pt; font-weight:700; text-align:right;">Dives Right</p><div style="background:#efece7; border-radius:6px; height:38px; position:relative;"><div style="width:73.4%; height:100%; background:#C47B5A; border-radius:6px;"></div><span style="position:absolute; left:calc(73.4% - 62px); top:50%; transform:translateY(-50%); color:#fff; font-weight:800; font-size:15pt;">73%</span></div></div>
+    <p style="font-size:10pt; color:var(--muted-color); margin:4px 0 0; line-height:1.4;">Chiappori, Levitt and Groseclose (2002), <em>American Economic Review</em>, Table 4. &ldquo;Left&rdquo; = the kicker&rsquo;s natural side.</p>
+   </div>
   </div>
 </section>
 
@@ -2090,42 +2103,40 @@
     <img src="figures/d02.png" alt="A dollar next round is worth only about $0.20 today (impatient, delta = 0.2)" style="max-width:100%; max-height:74px; width:auto; display:block; margin:7px auto 0;">
   </div>
  </div>
- <div class="key-result fragment fade-up" data-fragment-index="3" style="margin-top:13px;"><p style="margin:0; font-size:12pt;">The higher \(\delta\), the more a forever-punishment outweighs a one-time gain.</p></div>
+ <div class="fragment fade-up" data-fragment-index="3" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:10px; padding:9px 16px; margin-top:12px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 4px;">\(\delta\) IN REAL LIFE: WILL YOU DEAL WITH THEM AGAIN?</p><p style="font-size:12pt; margin:0; line-height:1.45;"><strong style="color:var(--success-color);">High \(\delta\):</strong> the caf&eacute; you visit every week; two gas stations on the same corner for years. <strong style="color:var(--danger-color);">Low \(\delta\):</strong> an airport souvenir shop (you won&rsquo;t be back); a firm about to go bankrupt.</p></div>
+ <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:12px;"><p style="margin:0; font-size:12pt;">The higher \(\delta\), the more a forever-punishment outweighs a one-time gain.</p></div>
 </section>
 
 <section id="irpd-grim">
  <h2><i class="fa-solid fa-skull" style="color: var(--danger-color);"></i> The Strategy We Will Test: Grim Trigger</h2>
- <div style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:22px; align-items:center;">
+ <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:13px 20px; margin-bottom:14px;">
+  <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">THE RULE</p>
+  <p style="font-size:13.5pt; line-height:1.5; margin:0;"><strong>Grim trigger:</strong> cooperate every round, but if the rival <strong>ever</strong> defects, defect <strong>forever</strong> after. No second chances; that is what makes the threat worth fearing.</p>
+  <p style="font-size:11.5pt; color:var(--accent-color); font-style:italic; margin:5px 0 0;"><i class="fa-solid fa-heart-crack"></i> Also known as the dating strategy: cheat once, and it&rsquo;s over.</p>
+ </div>
+ <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:start;">
   <div>
-   <div style="background:#eef6ef; border-radius:10px; padding:12px 18px; border-left:4px solid var(--success-color); margin-bottom:11px;">
-    <p style="font-size:13pt; margin:0; line-height:1.45;"><strong>Grim trigger:</strong> <em>cooperate every round, but if the rival <strong>ever</strong> defects, defect forever after.</em></p>
-    <p style="font-size:11pt; color:var(--muted-color); margin:6px 0 0; line-height:1.4;">No second chances; that is what makes the threat worth fearing.</p>
-   </div>
-   <p style="font-size:12pt; margin:0 0 8px;">If your rival plays it, you have two options:</p>
-   <div style="display:grid; grid-template-columns:1fr 1fr; gap:11px;">
-    <div class="fragment fade-up" data-fragment-index="1" style="background:#eef6ef; border-radius:9px; padding:10px 14px; border-left:4px solid var(--success-color);">
-     <p style="font-size:11.5pt; font-weight:800; color:var(--success-color); margin:0 0 3px;">Hold the truce</p>
-     <p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>3</strong> every round.</p>
-    </div>
-    <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:9px; padding:10px 14px; border-left:4px solid var(--danger-color);">
-     <p style="font-size:11.5pt; font-weight:800; color:var(--danger-color); margin:0 0 3px;">Break it once</p>
-     <p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>5</strong> today, then <strong>1</strong> every round after.</p>
-    </div>
-   </div>
+   <p style="font-size:12pt; margin:0 0 8px;">Your rival plays grim trigger. You have two options:</p>
+   <div class="fragment fade-up" data-fragment-index="1" style="background:#eef6ef; border-radius:10px; padding:9px 16px; border-left:4px solid var(--success-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><strong style="color:var(--success-color);">Hold the truce:</strong> <strong>3</strong> every round.</p></div>
+   <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:10px; padding:9px 16px; border-left:4px solid var(--danger-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><strong style="color:var(--danger-color);">Break it once:</strong> <strong>5</strong> today, then <strong>1</strong> every round after.</p></div>
+   <div class="fragment fade-up" data-fragment-index="3" style="background:#f7f1ea; border-radius:10px; padding:9px 16px; border-left:4px solid var(--accent-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>The trade:</strong> cheating gains \(5-3=2\), <em>once</em>. It costs \(3-1=2\), <em>every round after</em>.</p><p style="font-size:10.5pt; color:var(--muted-color); margin:5px 0 0; line-height:1.4;"><strong>T</strong> = cheating pays, once (5) &middot; <strong>R</strong> = the truce, each round (3) &middot; <strong>P</strong> = the punishment, each round (1)</p></div>
   </div>
-  <div style="text-align:center;">
-   <table class="pm" style="font-size:14pt; margin:0 auto;">
-     <tr><th></th><th>Coop</th><th>Defect</th></tr>
-     <tr><th>Coop</th><td class="par">3, 3</td><td>0, 5</td></tr>
-     <tr><th>Defect</th><td>5, 0</td><td class="ne">1, 1</td></tr>
-    </table><p class="pay-unit" style="font-size:11.5pt; color:var(--muted-color); margin:5px 0 0; text-align:center;">Payoffs per round: <strong>weekly profit, $ millions</strong>, the Walkthrough 14.1 numbers.</p>
-   <div class="fragment fade-up" data-fragment-index="3" style="background:#f7f1ea; border-radius:9px; padding:10px 15px; border-left:4px solid var(--accent-color); margin-top:12px; text-align:left;">
-    <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>The trade:</strong><br>Cheating gains <strong>\(5-3=2\)</strong>, <em>once</em>.<br>It costs <strong>\(3-1=2\)</strong>, <em>every round after</em>.</p>
-    <p style="font-size:10.5pt; color:var(--muted-color); margin:6px 0 0; line-height:1.4;"><strong>T</strong> = what cheating pays, once (5) &middot; <strong>R</strong> = what the truce pays each round (3) &middot; <strong>P</strong> = what the punishment pays each round (1)</p>
-   </div>
+  <div>
+   <table class="ytm" style="border-spacing:5px; width:100%;">
+    <tr><td class="corner"></td><td class="corner"></td><th colspan="2" style="background:transparent; border:none; color:var(--accent-color); font-size:12.5pt; padding-bottom:2px;">Rival</th></tr>
+    <tr><td class="corner"></td><td class="corner"></td><th class="colh">Cooperate</th><th class="colh">Defect</th></tr>
+    <tr><th rowspan="2" style="background:transparent; border:none; color:#0d8a74; font-size:12.5pt; writing-mode:vertical-rl; transform:rotate(180deg); padding:0 2px;">You</th>
+     <th class="rowh" style="vertical-align:middle;">Cooperate</th>
+     <td class="cell" style="background:#eef6ef; height:64px; font-size:20pt; vertical-align:middle;"><span class="you">3</span>, <span class="them">3</span><span class="ne-badge" style="top:5px; right:5px; background:var(--success-color);">truce</span></td>
+     <td class="cell" style="height:64px; font-size:20pt; vertical-align:middle;"><span class="you">0</span>, <span class="them">5</span></td></tr>
+    <tr><th class="rowh" style="vertical-align:middle;">Defect</th>
+     <td class="cell" style="height:64px; font-size:20pt; vertical-align:middle;"><span class="you">5</span>, <span class="them">0</span></td>
+     <td class="cell" style="background:#fdeaea; height:64px; font-size:20pt; vertical-align:middle;"><span class="you">1</span>, <span class="them">1</span><span class="ne-badge" style="top:5px; right:5px; background:var(--danger-color);">punish</span></td></tr>
+   </table>
+   <p class="pay-unit" style="font-size:10.5pt; color:var(--muted-color); margin:5px 0 0; text-align:center;">Payoffs per round: <strong>weekly profit, $ millions</strong>, the Walkthrough 14.1 numbers. <span style="color:#0d8a74; font-weight:700;">You</span> first.</p>
   </div>
  </div>
- <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:11px; padding:9px 16px;"><p style="margin:0; font-size:12pt;">The question: do those future 2s, <strong>discounted back to today</strong>, add up to more than 2? That depends on \(\delta\).</p></div>
+ <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:6px; padding:9px 16px;"><p style="margin:0; font-size:12.5pt;">The question: do those future 2s, <strong>discounted back to today</strong>, add up to more than 2? That depends on \(\delta\).</p></div>
 </section>
 
 

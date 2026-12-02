@@ -359,9 +359,12 @@
   // origin-wide as "cc.pass". So unlocking any instructor page in this
   // browser makes this silent forever after.
   //
-  // Silent-only on the PROJECTOR: mounting CCGate's full-screen gate there
-  // would cover the slide in front of the room. The gate is only ever shown
-  // in speaker view.
+  // Silent in class: mounting CCGate's gate on the projector would cover the
+  // slide in front of the room, and in speaker view it covered the preview
+  // twice (5200 T17 23 Nov, 2316 Cash in a Box 2 Dec) for something class never
+  // needs -- with no secret, voting is simply open. The gate is only shown on an
+  // explicit ?instructor URL: open any deck with ?instructor once to unlock a
+  // browser.
 
   var secretPromise = null;
 
@@ -430,9 +433,9 @@
     return secretPromise;
   }
 
-  // Only reachable from speaker view / ?instructor, never from the projector.
+  // Only on ?instructor: never on the projector, and since 2 Dec never in speaker view either.
   function gate(payload, resolve) {
-    if (!SPEAKER && !qs.has("instructor")) return resolve(null);
+    if (!qs.has("instructor")) return resolve(null);
     loadScript(base() + "auth.js")
       .then(function () {
         if (!window.CCGate) return resolve(null);
@@ -451,7 +454,7 @@
       // Only speaker view is allowed to say a word about it, and the fallback
       // is always "windows unused" -> voting open, never a dead room.
       var say = SPEAKER ? toast : function () {};
-      if (!secret) { say("No instructor secret on this device."); return false; }
+      if (!secret) { say("Voting is open: nothing to press (no instructor key on this browser)."); return false; }
       return rpc(fn, { p_poll_id: pollId, p_session_key: sessionKey(), p_pass: secret })
         .then(function (r) {
           if (!r.ok) { secretPromise = null; say("Server rejected the instructor secret."); return false; }

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=7ce4dc62da3c49cdee14ca1dec95c4ca">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=de01755b325689c847cb3d5908486313">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -2856,21 +2856,19 @@
    <section id="cashbox-play">
  <span data-poll-voting data-poll-id="ch14-econ2316-cashbox" style="display:none"></span>
   <h2><i class="fa-solid fa-box-open" onclick="cbAdmin()" title="Instructor panel" style="color:#6B8BA4; cursor:pointer;"></i> Cash in a Box</h2>
-  <div style="display:grid; grid-template-columns:1.12fr 0.88fr; gap:22px; align-items:center;">
+  <div style="display:grid; grid-template-columns:1.12fr 0.88fr; gap:22px; align-items:start;">
    <div>
-    <div style="background:#eef3f6; border-radius:10px; padding:10px 16px; border-left:4px solid #6B8BA4; margin-bottom:9px;">
-     <p style="font-size:12pt; margin:0; line-height:1.45;"><strong>Player 1</strong> puts <strong>\($0\)</strong>, <strong>\($1\)</strong> or <strong>\($3\)</strong> in a box. <strong>Player 2</strong> <em>sees it</em>, then <strong>matches</strong> (adds the same) or <strong>takes</strong> it all.</p>
+    <div style="display:grid; grid-template-columns:1fr 18px 1fr 18px 1fr; gap:4px; margin-bottom:9px;">
+     <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:10px; padding:7px 10px; text-align:center;"><p style="font-size:9.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 3px;">STEP 1</p><p style="font-size:11.5pt; margin:0; line-height:1.35;"><span style="color:#C47B5A; font-weight:800;">Player 1</span> puts <b>$0, $1 or $3</b> in a box.</p></div><div style="font-size:18pt; color:#8C8580; align-self:center;">&rarr;</div><div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:10px; padding:7px 10px; text-align:center;"><p style="font-size:9.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 3px;">STEP 2</p><p style="font-size:11.5pt; margin:0; line-height:1.35;"><span style="color:#6B8BA4; font-weight:800;">Player 2</span> <b>sees</b> the box.</p></div><div style="font-size:18pt; color:#8C8580; align-self:center;">&rarr;</div><div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:10px; padding:7px 10px; text-align:center;"><p style="font-size:9.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 3px;">STEP 3</p><p style="font-size:11.5pt; margin:0; line-height:1.35;"><span style="color:#6B8BA4; font-weight:800;">Player 2</span> <b style="color:#2e8b57;">matches</b> (adds the same) or <b style="color:#B03A3A;">takes</b> it all.</p></div>
     </div>
-    <table class="pm" style="font-size:11.5pt; margin:0 auto 7px; width:100%;">
-     <tr><th>P1 puts in</th><th>P2 matches</th><th>P2 takes</th></tr>
-     <tr><th>\($0\)</th><td colspan="2" style="color:var(--muted-color);">nothing happens &mdash; \((\$0,\ \$0)\)</td></tr>
-     <tr><th>\($1\)</th><td style="background:#eef6ef;">\((+\$1,\ +\$1.50)\)</td><td style="background:#fdeceb;">\((-\$1,\ +\$1)\)</td></tr>
-     <tr><th>\($3\)</th><td style="background:#eef6ef;">\((+\$3,\ +\$2)\)</td><td style="background:#fdeceb;">\((-\$3,\ +\$3)\)</td></tr>
-    </table>
-    <p style="font-size:10.5pt; color:var(--muted-color); margin:0 0 9px; line-height:1.4;">Cell \(=\) (Player 1&rsquo;s net, Player 2&rsquo;s net). Matching grows the pot.</p>
-    <div style="background:#eef3f6; border-radius:9px; padding:9px 15px; border-left:4px solid var(--secondary-color);">
-     <p style="font-size:11pt; margin:0 0 4px; font-weight:800; color:var(--secondary-color); text-transform:uppercase; letter-spacing:1px;">How this will run</p>
-     <p style="font-size:11pt; margin:0; line-height:1.5;"><strong>1.</strong> Join below. &nbsp;<strong>2.</strong> Paired: Player 1 or 2. &nbsp;<strong>3.</strong> Player 1s: <strong>60 seconds</strong>. &nbsp;<strong>4.</strong> Player 2s see their partner&rsquo;s box and answer.</p>
+    <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:4px 0 5px;">WHAT EACH OF YOU GAINS OR LOSES</p>
+    <div style="display:grid; grid-template-columns:64px 1fr 1fr; gap:6px; margin-bottom:4px; font-size:11pt; font-weight:800; text-align:center;"><div>in the box</div><div style="color:#2e8b57;">P2 matches</div><div style="color:#B03A3A;">P2 takes</div></div>
+    <div style="display:grid; grid-template-columns:64px 1fr 1fr; gap:6px; align-items:center; margin-bottom:5px;"><div style="font-size:15pt; font-weight:800; text-align:center;">$1</div><div style="background:#eef6ef; border-radius:8px; padding:6px 8px; display:flex; justify-content:center; align-items:center; gap:4px;"><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#C47B5A; font-weight:800;">P1</span> <b>+$1</b></span><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#6B8BA4; font-weight:800;">P2</span> <b>+$1.50</b></span></div><div style="background:#fdeceb; border-radius:8px; padding:6px 8px; display:flex; justify-content:center; align-items:center; gap:4px;"><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#C47B5A; font-weight:800;">P1</span> <b>&minus;$1</b></span><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#6B8BA4; font-weight:800;">P2</span> <b>+$1</b></span></div></div>
+    <div style="display:grid; grid-template-columns:64px 1fr 1fr; gap:6px; align-items:center; margin-bottom:5px;"><div style="font-size:15pt; font-weight:800; text-align:center;">$3</div><div style="background:#eef6ef; border-radius:8px; padding:6px 8px; display:flex; justify-content:center; align-items:center; gap:4px;"><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#C47B5A; font-weight:800;">P1</span> <b>+$3</b></span><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#6B8BA4; font-weight:800;">P2</span> <b>+$2</b></span></div><div style="background:#fdeceb; border-radius:8px; padding:6px 8px; display:flex; justify-content:center; align-items:center; gap:4px;"><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#C47B5A; font-weight:800;">P1</span> <b>&minus;$3</b></span><span style="display:inline-block; background:#fff; border-radius:6px; padding:2px 7px; margin:1px 2px; font-size:11pt;"><span style="color:#6B8BA4; font-weight:800;">P2</span> <b>+$3</b></span></div></div>
+    <p style="font-size:10.5pt; color:var(--muted-color); margin:2px 0 9px; line-height:1.4;">Put in $0 and nothing happens: $0 each. Matching grows the pot.</p>
+    <div style="background:#eef3f6; border-radius:9px; padding:8px 14px; border-left:4px solid var(--secondary-color);">
+     <p style="font-size:10.5pt; margin:0 0 3px; font-weight:800; color:var(--secondary-color); letter-spacing:.06em;">HOW TO PLAY ON YOUR PHONE</p>
+     <p style="font-size:11pt; margin:0; line-height:1.45;"><strong>1.</strong> Type your initials, tap <em>I&rsquo;m in</em>. &nbsp;<strong>2.</strong> Swipe to the next slide: it says if you are Player 1 or 2. &nbsp;<strong>3.</strong> Player 1s: 60 seconds to choose. &nbsp;<strong>4.</strong> Player 2s: wait for your partner&rsquo;s box, then match or take.</p>
     </div>
    </div>
    <div style="text-align:center;">
@@ -2976,10 +2974,10 @@
     <div id="cb-r3bar" style="margin-top:8px;"></div>
    </div>
    <div>
-    <div style="background:#eef3f6; border-radius:10px; padding:10px 16px; border-left:4px solid var(--secondary-color); margin-bottom:9px;">
-     <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Every pair, and what it paid.</strong> Each Player 2 saw the real box first.</p>
-    </div>
-    <div id="cb-ev"></div>
+    <p style="font-size:11pt; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted-color); font-weight:700; margin:0 0 7px;">Did each pair play the SPNE?</p>
+    <div id="cb-spne"></div>
+    <p style="font-size:10pt; color:var(--muted-color); margin:4px 0 8px; line-height:1.35;">SPNE: Player 1 puts in <b>$1</b>; Player 2 <b>matches $1</b> (+$1.50 beats +$1) and <b>takes $3</b> (+$3 beats +$2).</p>
+    <div id="cb-ev" style="display:none;"></div>
    </div>
   </div>
   <div class="key-result" style="margin-top:11px; padding:9px 16px;"><p style="margin:0; font-size:12pt;">Fewer matches at \($3\) than \($1\)? Then \($3\) was a bet on trust. <strong>Backward induction: reason from the <em>other</em> seat first.</strong></p></div>
@@ -2989,29 +2987,17 @@
 
 <section id="seq-vs-sim">
  <h2><i class="fa-solid fa-arrow-right-long" style="color: var(--secondary-color);"></i> What Was Different About That Game?</h2>
- <div style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:22px; align-items:center;">
-  <div>
-   <div class="fragment fade-up" data-fragment-index="1" style="background:#eef3f6; border-radius:10px; padding:11px 17px; border-left:4px solid var(--secondary-color); margin-bottom:10px;">
-    <p style="font-size:12.5pt; margin:0; line-height:1.45;">A <strong>sequential-move game</strong>: Player 1 chooses, <em>then</em> Player 2. Every game so far was simultaneous.</p>
-   </div>
-   <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:10px; padding:11px 17px; border-left:4px solid var(--danger-color); margin-bottom:10px;">
-    <p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Timing is not the key.</strong> Player 2 <strong>observes</strong> Player 1&rsquo;s choice, and Player 1 <strong>knows</strong> it.</p>
-   </div>
-   <div class="fragment fade-up" data-fragment-index="3" style="background:#eef6ef; border-radius:10px; padding:11px 17px; border-left:4px solid var(--success-color);">
-    <p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Simultaneous</strong> = moving <strong>without seeing</strong> the other&rsquo;s move, whatever the clock says.</p>
-   </div>
-  </div>
-  <div class="fragment fade-up" data-fragment-index="4">
-   <div style="background:#f8f6f3; border-radius:10px; padding:11px 16px; border-left:4px solid var(--accent-color); margin-bottom:9px;">
-    <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Penalty kick: simultaneous.</strong> The goalie commits before she sees the kick.</p>
-   </div>
-   <div style="background:#f8f6f3; border-radius:10px; padding:11px 16px; border-left:4px solid var(--secondary-color);">
-    <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Cash in a Box: sequential.</strong> Player 2 sees what is in the box.</p>
-   </div>
-  </div>
+ <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:11px 20px; margin-bottom:12px;">
+  <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 5px;">THE QUESTION</p>
+  <p style="font-size:13.5pt; line-height:1.45; margin:0;">Every game before Cash in a Box was played <strong>at the same time</strong>. What changed when Player 2 got to open the box first?</p>
  </div>
- <div class="key-result fragment fade-up" data-fragment-index="5" style="margin-top:11px; padding:9px 16px;"><p style="margin:0; font-size:12pt;">A matrix cannot show who knew what. We need a <strong>tree</strong>, solved from where the game <em>ends</em>.</p></div>
- 
+ <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:10px;">
+  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-left:5px solid var(--accent-color); border-radius:12px; padding:11px 16px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 4px;">SIMULTANEOUS</p><p style="font-size:14pt; font-weight:800; margin:0 0 4px;"><span style="font-size:20pt; margin-right:6px;">&#9917;</span>Penalty kick</p><p style="font-size:12pt; margin:0; line-height:1.4;">The goalie dives <strong>before seeing</strong> the kick.</p></div>
+  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-left:5px solid #6B8BA4; border-radius:12px; padding:11px 16px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 4px;">SEQUENTIAL</p><p style="font-size:14pt; font-weight:800; margin:0 0 4px;"><span style="font-size:20pt; margin-right:6px;">&#128230;</span>Cash in a Box</p><p style="font-size:12pt; margin:0; line-height:1.4;">Player 2 <strong>sees the box</strong>, then decides, and Player 1 knows it.</p></div>
+ </div>
+ <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:10px; padding:9px 16px; border-left:4px solid var(--danger-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Timing is not the key; seeing is.</strong> The kick comes before the dive on the clock, yet it is simultaneous: the goalie never sees it.</p></div>
+ <div class="fragment fade-up" data-fragment-index="3" style="background:#eef6ef; border-radius:10px; padding:9px 16px; border-left:4px solid var(--success-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Simultaneous</strong> = moving without seeing the other&rsquo;s move, whatever the clock says.</p></div>
+ <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:4px; padding:9px 16px;"><p style="margin:0; font-size:12.5pt;">A matrix cannot show who knew what. We need a <strong>tree</strong>, solved from where the game <em>ends</em> (backward induction), to find the <strong>subgame-perfect equilibrium</strong>.</p></div>
 </section>
 
 <section id="spne-def">
@@ -3941,6 +3927,19 @@
       +'<span style="text-align:right;"><b style="color:#6B8BA4;">'+p.n2+'</b> '+(p.resp?(p.resp==='M'?'matched':'took'):'&hellip;')
       +' <b style="color:'+col+';">'+v+'</b></span></div>';}).join('');
    $('cb-ev').innerHTML = out || '<em style="color:var(--muted-color);">no completed pairs yet</em>';
+   var cls={sp:[],br:[],off:[]};
+   pairs.forEach(function(p){if(p.amt===null)return; if(p.amt==='0'){cls.br.push(p);return;} if(!p.resp)return;
+     if(p.amt==='1'&&p.resp==='M')cls.sp.push(p); else if(p.amt==='3'&&p.resp==='T')cls.br.push(p); else cls.off.push(p);});
+   var tot=cls.sp.length+cls.br.length+cls.off.length;
+   function row(lab,arr,col,bg,note){return '<div style="display:grid; grid-template-columns:1fr 46px; gap:8px; align-items:center; background:'+bg+'; border-left:4px solid '+col+'; border-radius:8px; padding:5px 10px; margin-bottom:5px;">'
+     +'<div style="font-size:11pt; line-height:1.3;"><b style="color:'+col+';">'+lab+'</b> <span style="color:var(--muted-color);">'+note+'</span>'
+     +(arr.length?'<br><span style="font-size:10pt;">'+arr.slice(0,12).map(function(p){return p.n1+'&rarr;'+p.n2;}).join(', ')+(arr.length>12?' &hellip;':'')+'</span>':'')+'</div>'
+     +'<div style="font-size:17pt; font-weight:800; text-align:right; color:'+col+';">'+arr.length+'</div></div>';}
+   var sp=document.getElementById('cb-spne');
+   if(sp) sp.innerHTML= tot ? row('Played the SPNE',cls.sp,'#2e8b57','#eef6ef','$1, matched')
+       + row('Player 2 best-responded, Player 1 didn&rsquo;t',cls.br,'#6B8BA4','#eef3f6','$0, or $3 taken')
+       + row('Player 2 did not best-respond',cls.off,'#B03A3A','#fdeceb','$1 taken, or $3 matched')
+     : '<em style="color:var(--muted-color);">no completed pairs yet</em>';
   }).catch(function(){if(msg)msg.textContent='(could not reach server)';});
  };
  poll(); if(!isLocal){setInterval(poll,2500); setInterval(tick,1000);}

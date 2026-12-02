@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=223b945de477e72649898f30dd71d475">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=731e795532a759868f686936cff041e8">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -2302,7 +2302,7 @@
  <div style="background: #eef3f6; border-radius: 10px; padding: 11px 18px; border-left: 4px solid var(--secondary-color); margin-bottom: 10px;">
   <p style="font-size: 12.5pt; margin:0; line-height:1.45;"><strong>Tacit collusion:</strong> cartel prices with <em>no</em> explicit agreement, through signalling or the expectation that rivals will match. No meeting, no criminal exposure, but also no way to discuss cheating.</p>
  </div>
- <p style="font-size:11.5pt; color:var(--muted-color); margin:0 0 8px;">Two classics, each pulling a lever from the threshold condition:</p>
+ <p style="font-size:11.5pt; color:var(--muted-color); margin:0 0 8px;">Two classics, each pulling a lever from the threshold condition. A third: <strong style="color:var(--text-color);">divide the market</strong> by territory or product line, so any poaching is easy to spot.</p>
  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
   <div style="background:#eef3f6; border-radius:10px; padding:12px 17px; border-left:4px solid var(--secondary-color);">
    <p style="font-size:12.5pt; margin:0 0 5px;"><span style="display:inline-block; background:#C47B5A; color:#fff; font-size:9pt; font-weight:800; border-radius:4px; padding:1px 6px; margin-right:5px; vertical-align:1px;">temptation &darr;</span><strong>Most-favored-customer clause</strong></p>
@@ -2313,7 +2313,7 @@
    <p style="font-size:11.5pt; margin:0; line-height:1.45;">&ldquo;Find it cheaper and we&rsquo;ll match it.&rdquo; <em>Customers</em> report every rival cut; retaliation is automatic.</p>
   </div>
  </div>
- <div class="key-result" style="margin-top:11px; padding:9px 16px;"><p style="margin:0; font-size:12pt;"><strong>Both look pro-consumer. Both make collusion easier.</strong> Antitrust calls them <em>facilitating practices</em>; the FTC challenged MFC clauses in <em>Ethyl Corp. v. FTC</em> (1984).</p></div>
+ <div class="key-result" style="margin-top:11px; padding:9px 16px;"><p style="margin:0; font-size:12pt;"><strong>Both look pro-consumer. Both make collusion easier.</strong> Antitrust calls them <em>facilitating practices</em>. The FTC challenged MFC clauses (Ethyl, Du Pont); in 1984 an appeals court set its order aside.</p></div>
 </section>
 
 
@@ -2503,6 +2503,28 @@
 </section>
 
 
+<section id="algo-rl">
+ <h2><i class="fa-solid fa-robot" style="color:var(--secondary-color);"></i> How Two Pricing Bots Learn to Collude</h2>
+ <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 20px; margin-bottom:12px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">CALVANO, CALZOLARI, DENICOL&Ograve; &amp; PASTORELLO, <em>AER</em> 2020</p><p style="font-size:13.5pt; line-height:1.5; margin:0;">Two learning programs set prices against each other, round after round, until their strategies stop changing. Nobody tells them to collude, and they never talk. Each just repeats what earned more profit.</p></div>
+ <div style="display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:start;">
+  <div>
+   <div class="fragment fade-up" data-fragment-index="1" style="background:#f8f6f3; border-radius:10px; padding:9px 15px; border-left:4px solid #A85C5C; margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><span style="display:inline-block; background:#A85C5C; color:#fff; font-size:9pt; font-weight:800; border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:1px;">one-shot</span><strong>No memory of past rounds:</strong> they price competitively. Nothing to punish with.</p></div>
+   <div class="fragment fade-up" data-fragment-index="2" style="background:#f8f6f3; border-radius:10px; padding:9px 15px; border-left:4px solid #B7791F; margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><span style="display:inline-block; background:#B7791F; color:#fff; font-size:9pt; font-weight:800; border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:1px;">&delta; low</span><strong>Short-sighted:</strong> prices stay near competitive.</p></div>
+   <div class="fragment fade-up" data-fragment-index="3" style="background:#f8f6f3; border-radius:10px; padding:9px 15px; border-left:4px solid #1F7A5A; margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.4;"><span style="display:inline-block; background:#1F7A5A; color:#fff; font-size:9pt; font-weight:800; border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:1px;">&delta; high</span><strong>Memory and patience:</strong> prices settle well above competitive.</p></div>
+   <div class="key-result fragment fade-up" data-fragment-index="5" style="margin-top:4px; margin-bottom:8px; padding:9px 16px;"><p style="margin:0; font-size:12.5pt; line-height:1.45;">Both cut for a few rounds, then climb back <strong>gradually</strong>: hit back, then forgive. Tit for Tat&rsquo;s logic, not Grim&rsquo;s war forever.</p></div>
+   <p class="fragment fade-up" data-fragment-index="6" style="font-size:11.5pt; color:var(--muted-color); margin:4px 0 0; line-height:1.4;">More rivals, less collusion, but it stays: the profit gain is 64% of the way from competitive to monopoly profit with 3 firms, 56% with 4.</p>
+  </div>
+  <div>
+   <div class="fragment fade-in" data-fragment-index="4" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 20px; padding:10px 14px;">
+    <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">FORCE ONE BOT TO CUT, ONCE</p>
+    <svg viewBox="0 0 520 230" style="width:100%; height:auto; display:block;"><line x1="40" y1="200" x2="490" y2="200" stroke="#bbb" stroke-width="1.5"/><line x1="40" y1="20" x2="40" y2="200" stroke="#bbb" stroke-width="1.5"/><text x="34" y="45" text-anchor="end" font-size="12" fill="#888">high</text><text x="34" y="155" text-anchor="end" font-size="12" fill="#888">low</text><text x="265" y="220" text-anchor="middle" font-size="12" fill="#888">rounds &rarr;</text><polyline points="40,44 170,44 170,154 222,154 274,116 326,82 378,56 430,44 482,44" fill="none" stroke="#6B8BA4" stroke-width="4" stroke-linejoin="round"/><polyline points="40,40 144,40 144,175 170,175 170,150 222,150 274,112 326,78 378,52 430,40 482,40" fill="none" stroke="#C47B5A" stroke-width="4" stroke-linejoin="round"/><text x="140" y="192" text-anchor="end" font-size="12" font-weight="700" fill="#C47B5A">forced cut</text><text x="196" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#A85C5C">price war</text><text x="334" y="125" font-size="12" font-weight="700" fill="#1F7A5A">gradual return</text><text x="482" y="32" text-anchor="end" font-size="12" fill="#C47B5A">bot A</text><text x="482" y="62" text-anchor="end" font-size="12" fill="#6B8BA4">bot B</text></svg>
+    <p style="font-size:10pt; color:var(--muted-color); margin:2px 0 0;">Sketch of the pattern the paper reports, not its data.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+
 <section id="td-algo-folk">
   <h2><i class="fa-solid fa-robot" style="color: var(--secondary-color);"></i> Algorithmic Collusion &amp; the Folk Theorem</h2>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start;">
@@ -2593,8 +2615,8 @@
  </div>
  <div id="eoc-mboard" style="min-height:236px;"></div>
  <div class="fragment fade-up" data-fragment-index="7" style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:8px;">
-  <div style="background:#fdf2f0; border-radius:10px; padding:8px 14px; border-left:4px solid var(--danger-color);"><p style="font-size:12pt; margin:0; line-height:1.4;"><strong>Tit for Tat never wins a match:</strong> it loses to Always Defect by 5 and ties the rest.</p></div>
-  <div style="background:#eef6ef; border-radius:10px; padding:8px 14px; border-left:4px solid var(--success-color);"><p style="font-size:12pt; margin:0; line-height:1.4;"><strong>But it piles up points:</strong> 30 with a nice program, and Always Defect gets just 1 a round off it after round 1. Next: the whole room.</p></div>
+  <div style="background:#fdf2f0; border-radius:10px; padding:8px 14px; border-left:4px solid var(--danger-color);"><p style="font-size:12pt; margin:0; line-height:1.4;"><strong>Tit for Tat never wins a match:</strong> it loses to Always Defect by 5 and ties Grim.</p></div>
+  <div style="background:#eef6ef; border-radius:10px; padding:8px 14px; border-left:4px solid var(--success-color);"><p style="font-size:12pt; margin:0; line-height:1.4;"><strong>But it piles up points:</strong> 30 with a nice program. Always Defect scores big only by eating Always Cooperate. Next: the whole room.</p></div>
  </div>
  <span class="fragment eoc-st" data-fragment-index="1" style="display:none;"></span><span class="fragment eoc-st" data-fragment-index="2" style="display:none;"></span><span class="fragment eoc-st" data-fragment-index="3" style="display:none;"></span><span class="fragment eoc-st" data-fragment-index="4" style="display:none;"></span><span class="fragment eoc-st" data-fragment-index="5" style="display:none;"></span><span class="fragment eoc-st" data-fragment-index="6" style="display:none;"></span>
 </section>
@@ -2614,41 +2636,34 @@
    <p id="eoc-cap2" style="font-size:12.5pt; margin:6px 0 0; line-height:1.4;">&nbsp;</p>
   </div>
  </div>
- <div class="key-result fragment fade-up" data-fragment-index="3" style="margin-top:12px; padding:9px 18px;"><p style="margin:0; font-size:13pt;">Tit for Tat never outscores the program it is playing. It does well by <strong>never starting a fight</strong> and <strong>never being a meal</strong>.</p></div>
+ <div class="key-result fragment fade-up" data-fragment-index="3" style="margin-top:12px; padding:9px 18px;"><p style="margin:0; font-size:13pt;">Tit for Tat never outscores the program it plays, yet this shortest entry <strong>won both of Axelrod&rsquo;s contests</strong>: it never starts a fight and is never a meal.</p></div>
 </section>
 
 <section id="eoc-noise">
  <h2><i class="fa-solid fa-bolt" style="color: var(--danger-color);"></i> One Mistake in 100 Moves</h2>
- <p style="font-size:13.5pt; line-height:1.45; margin:0 0 14px;">Real players slip: a misread price, a late shipment. Let every move go wrong <strong>1 time in 100</strong>. Two copies of each program play 200 rounds. Points per round; the grey track is <strong>3.00</strong>, what they get with no mistakes.</p>
- <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; padding:16px 20px;">
-   <div class="fragment fade-up" data-fragment-index="1" style="display:grid; grid-template-columns:210px 1fr 70px; gap:14px; align-items:center; margin:0 0 14px;">
-    <p style="font-size:14pt; margin:0; line-height:1.25;"><strong>Two Tit for Tats</strong></p>
-    <div style="position:relative; height:34px; background:#ece8e1; border-radius:6px;"><div style="position:absolute; left:0; top:0; bottom:0; width:82.0%; background:#0d8a74; border-radius:6px;"></div></div>
-    <p style="font-size:16pt; font-weight:800; margin:0; color:#0d8a74;">2.46</p>
-   </div>
-   <div class="fragment fade-up" data-fragment-index="1" style="display:grid; grid-template-columns:210px 1fr 70px; gap:14px; align-items:center; margin:0 0 14px;">
-    <p style="font-size:14pt; margin:0; line-height:1.25;"><strong>Two Grims</strong></p>
-    <div style="position:relative; height:34px; background:#ece8e1; border-radius:6px;"><div style="position:absolute; left:0; top:0; bottom:0; width:50.7%; background:#8a6a3b; border-radius:6px;"></div></div>
-    <p style="font-size:16pt; font-weight:800; margin:0; color:#8a6a3b;">1.52</p>
-   </div>
-   <div class="fragment fade-up" data-fragment-index="2" style="display:grid; grid-template-columns:210px 1fr 70px; gap:14px; align-items:center; margin:0 0 14px;">
-    <p style="font-size:14pt; margin:0; line-height:1.25;"><strong>Two Generous Tit for Tats</strong><br><span style="font-size:10.5pt; color:var(--muted-color);">forgive about 1 defection in 10</span></p>
-    <div style="position:relative; height:34px; background:#ece8e1; border-radius:6px;"><div style="position:absolute; left:0; top:0; bottom:0; width:97.0%; background:#6A8E6B; border-radius:6px;"></div></div>
-    <p style="font-size:16pt; font-weight:800; margin:0; color:#6A8E6B;">2.91</p>
-   </div>
-   <p class="fragment fade-up" data-fragment-index="2" style="font-size:11.5pt; color:var(--muted-color); margin:2px 0 0;">For comparison: two Always Cooperates get 2.99; two Always Defects get 1.03 (1.00 with no mistakes).</p>
-  </div>
- <div style="display:grid; grid-template-columns:1.3fr 0.7fr; gap:18px; margin-top:12px;">
-  <div class="key-result fragment fade-up" data-fragment-index="3" style="margin:0; padding:9px 16px;"><p style="margin:0 0 6px; font-size:13pt; line-height:1.45;"><strong>Grim</strong> never forgives: one slip starts a war that never ends. <strong>Tit for Tat</strong> echoes the slip back and forth. <strong>A little forgiveness</strong> lets it die out.</p><p style="margin:0; font-size:11.5pt; font-family:ui-monospace,Menlo,monospace; color:#4A4F57;">Tit for Tat pair, one slip: C C <b style="color:#A85C5C">D</b> C D C D &hellip; / C C C D C D C &hellip;</p></div>
-  <div class="fragment fade-up" data-fragment-index="4" style="background:#f7f1ea; border-radius:10px; padding:10px 16px; border-left:4px solid var(--secondary-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>Real noise, 1983:</strong> a Soviet satellite &ldquo;saw&rdquo; US missiles; it was sunlight on clouds. Stanislav Petrov called it a false alarm.</p></div>
+ <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:11px 20px; margin-bottom:12px;">
+  <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 5px;">ONE SLIP</p>
+  <p style="font-size:13pt; line-height:1.45; margin:0;">Real players slip: a misread price, a late shipment. Here the first program <strong>means to play C in round 4 but plays D</strong>. Watch what one slip does to each pair.</p>
  </div>
+ <div id="eoc-nboard" style="min-height:236px;"></div>
+ <div style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:18px; margin-top:6px;">
+  <div class="fragment fade-up" data-fragment-index="5" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:10px; padding:8px 14px;">
+   <p style="font-size:10.5pt; letter-spacing:.05em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">OVER 200 ROUNDS, 1 SLIP IN 100 MOVES: POINTS PER ROUND</p>
+   <div style="display:grid; grid-template-columns:150px 1fr 48px; gap:10px; align-items:center; margin:0 0 6px;"><p style="font-size:12pt; margin:0; font-weight:700;">Tit for Tat pair</p><div style="height:16px; background:#ece8e1; border-radius:5px;"><div style="height:16px; width:82.0%; background:#0d8a74; border-radius:5px;"></div></div><p style="font-size:13pt; font-weight:800; margin:0; color:#0d8a74;">2.46</p></div><div style="display:grid; grid-template-columns:150px 1fr 48px; gap:10px; align-items:center; margin:0 0 6px;"><p style="font-size:12pt; margin:0; font-weight:700;">Grim pair</p><div style="height:16px; background:#ece8e1; border-radius:5px;"><div style="height:16px; width:50.7%; background:#8a6a3b; border-radius:5px;"></div></div><p style="font-size:13pt; font-weight:800; margin:0; color:#8a6a3b;">1.52</p></div><div style="display:grid; grid-template-columns:150px 1fr 48px; gap:10px; align-items:center; margin:0 0 6px;"><p style="font-size:12pt; margin:0; font-weight:700;">Generous pair</p><div style="height:16px; background:#ece8e1; border-radius:5px;"><div style="height:16px; width:97.0%; background:#6A8E6B; border-radius:5px;"></div></div><p style="font-size:13pt; font-weight:800; margin:0; color:#6A8E6B;">2.91</p></div>
+  </div>
+  <div class="fragment fade-up" data-fragment-index="6">
+   <div class="key-result" style="margin:0 0 8px; padding:8px 14px;"><p style="margin:0; font-size:12.5pt; line-height:1.4;"><strong>Grim</strong> never forgives: war. <strong>Tit for Tat</strong> echoes the slip. <strong>A little forgiveness</strong> ends it.</p></div>
+   <div style="background:#f7f1ea; border-radius:10px; padding:8px 14px; border-left:4px solid var(--secondary-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>Real noise, 1983:</strong> a Soviet satellite &ldquo;saw&rdquo; US missiles; it was sunlight on clouds. Stanislav Petrov called it a false alarm, and forgave a signal that looked like a defection.</p></div>
+  </div>
+ </div>
+ <span class="fragment eoc-nst" data-fragment-index="1" style="display:none;"></span><span class="fragment eoc-nst" data-fragment-index="2" style="display:none;"></span><span class="fragment eoc-nst" data-fragment-index="3" style="display:none;"></span><span class="fragment eoc-nst" data-fragment-index="4" style="display:none;"></span>
 </section>
 
 
 
 
 
- <section id="strat-tft">
+ <section id="strat-tft" data-visibility="hidden">
   <h2><i class="fa-solid fa-trophy" style="color:var(--accent-color);"></i> The Winner: Tit for Tat</h2>
   <div style="font-size:12pt; line-height:1.4; margin-bottom:6px;">
    <p style="margin-bottom:6px;">&bull; By <strong>Anatol Rapoport</strong> (Toronto), the <strong>shortest entry</strong>. Won round 1 (average score <strong>504</strong>) and the rematch against 62 rivals.</p>
@@ -2668,7 +2683,7 @@
  </div>
  </section>
 
- <section id="strat-joss">
+ <section id="strat-joss" data-visibility="hidden">
   <h2><i class="fa-solid fa-user-ninja" style="color:var(--danger-color);"></i> Joss <span style="font-size:15pt; color:var(--muted-color); font-weight:400;">&mdash; the sneak</span></h2>
   <div style="font-size:12.5pt; line-height:1.5; margin-bottom:12px;">
    <p style="margin-bottom:6px;">&bull; Tit for Tat, plus <strong>occasional defection</strong>: <strong style="color:var(--danger-color);">10% of the time it defects even after the opponent cooperated</strong>.</p>
@@ -2707,7 +2722,7 @@
   <div class="fragment fade-up" data-fragment-index="3" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; border-left:5px solid var(--secondary-color);">
    <p style="font-size:15pt; font-weight:800; margin:0 0 4px; color:var(--secondary-color);">3. Forgive</p>
    <p style="font-size:12.5pt; margin:0; line-height:1.45; margin-bottom:6px;">Go back to cooperating when they do.</p>
-   <p style="font-size:12.5pt; margin:0; line-height:1.45; color:var(--muted-color);">After Joss&rsquo;s sneak, Tit for Tat still ends on <strong>26</strong>. A Grim in its seat ends on <strong>17</strong>: it never forgives.</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; color:var(--muted-color);">With 1 mistake in 100, two Grims fall to <strong>1.52</strong> a round; two Tit for Tats keep <strong>2.46</strong>.</p>
   </div>
   <div class="fragment fade-up" data-fragment-index="4" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; border-left:5px solid var(--accent-color);">
    <p style="font-size:15pt; font-weight:800; margin:0 0 4px; color:var(--accent-color);">4. Be clear</p>
@@ -2716,7 +2731,7 @@
   </div>
  </div>
 </section>
-<section id="eoc-ecology">
+<section id="eoc-ecology" data-visibility="hidden">
  <h2><i class="fa-solid fa-seedling" style="color:var(--success-color);"></i> No Single Best Strategy</h2>
  <p style="font-size:12.5pt; color:var(--muted-color); margin:0 0 8px; text-align:center;">How well a rule scores depends on who else is playing.</p>
  <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:6px;">
@@ -2740,18 +2755,38 @@
 
 
 <section id="ipd-start">
- <h2><i class="fa-solid fa-dove" style="color:var(--secondary-color);"></i> Iterated Prisoner&rsquo;s Dilemma: Ending the Arms Race</h2>
- <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center;">
-  <div>
-   <p style="font-size:13pt; font-weight:800; color:var(--primary-color); margin-bottom:8px;">Ending the arms race with a START</p>
-   <p style="font-size:12pt; line-height:1.55;">On <strong>31 July 1991</strong>, President <strong>George H.W. Bush</strong> and Soviet President <strong>Mikhail Gorbachev</strong> signed the <strong>START Treaty</strong>, capping the ICBMs and nuclear warheads each country could hold. Weapons above the agreed number would be <strong>disarmed and the silos destroyed</strong>.</p>
+ <h2><i class="fa-solid fa-earth-americas" style="color:var(--secondary-color);"></i> Cooperation in the Wild</h2>
+ <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 16px; margin-bottom:12px; padding:11px 20px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">SAME GAME, OTHER PLAYERS</p><p style="font-size:13.5pt; line-height:1.45; margin:0;">Wherever the same players meet again and again, cheating today costs cooperation tomorrow. No contract needed.</p></div>
+ <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; align-items:start;">
+  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 16px;">
+   <div style="display:grid; grid-template-columns:118px 1fr; gap:12px; align-items:start;">
+    <img src="figures/start.png" alt="Bush and Gorbachev sign the START Treaty, 1991" style="width:118px; height:206px; object-fit:contain; border-radius:6px; background:#fff;">
+    <div><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">NATIONS &middot; 1991</p>
+    <p style="font-size:13pt; font-weight:800; margin:0 0 4px;">Ending an arms race</p>
+    <p style="font-size:11.5pt; margin:0; line-height:1.4;">Bush and Gorbachev signed START, capping missiles and warheads. Cuts came in steps, each checked before the next.</p></div>
+   </div>
   </div>
-  <div style="text-align:center;"><img src="figures/start.png" alt="Bush and Gorbachev sign the START Treaty, 1991" style="max-width:100%; max-height:368px; object-fit:contain; border-radius:6px; box-shadow:0 3px 14px rgba(0,0,0,0.2);"></div>
+  <div class="fragment fade-up" data-fragment-index="2" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 16px;">
+   <div style="display:grid; grid-template-columns:118px 1fr; gap:12px; align-items:start;">
+    <img src="figures/fish.webp" alt="Two sticklebacks approaching a predator" style="width:118px; height:206px; object-fit:contain; border-radius:6px; background:#fff;">
+    <div><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">FISH &middot; MILINSKI 1987</p>
+    <p style="font-size:13pt; font-weight:800; margin:0 0 4px;">Sticklebacks</p>
+    <p style="font-size:11.5pt; margin:0; line-height:1.4;">Inspecting a predator, a fish swims forward when its partner comes along and hangs back when the partner does: Tit for Tat.</p></div>
+   </div>
+  </div>
+  <div class="fragment fade-up" data-fragment-index="3" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 16px;">
+   <div style="display:grid; grid-template-columns:118px 1fr; gap:12px; align-items:start;">
+    <img src="figures/bat.webp" alt="Vampire bats sharing blood" style="width:118px; height:206px; object-fit:contain; border-radius:6px; background:#fff;">
+    <div><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">BATS &middot; WILKINSON 1984</p>
+    <p style="font-size:13pt; font-weight:800; margin:0 0 4px;">Vampire bats</p>
+    <p style="font-size:11.5pt; margin:0; line-height:1.4;">A bat that misses two or three nights of blood can starve. Roost-mates share, with relatives and with roost-mates that have shared before.</p></div>
+   </div>
+  </div>
  </div>
- <div class="key-result fragment fade-up" data-fragment-index="1" style="margin-top:12px; padding:9px 16px;"><p style="margin:0; font-size:12.5pt;"><strong>Not zero-sum.</strong> Both sides gain, and the gain comes from the banker, not from each other. Cuts came in steps, each one checked before the next: a repeated game, not one big bet.</p></div>
+ <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:12px; padding:9px 18px;"><p style="margin:0; font-size:13pt;">Same logic every time: <strong>meet again, hit back, forgive</strong>.</p></div>
 </section>
 
-<section id="noisy">
+<section id="noisy" data-visibility="hidden">
  <h2><i class="fa-solid fa-tower-broadcast" style="color:var(--danger-color);"></i> But What If the Signal Is Noisy?</h2>
  <p style="font-size:12pt; color:var(--muted-color); margin-bottom:6px; text-align:center;">Two pure Tit-for-Tat players cooperate forever&hellip; until <strong>one stray, accidental defection</strong>.</p>
  <div class="fragment fade-up" data-fragment-index="1" style="position:relative; margin-top:26px;">
@@ -2773,12 +2808,12 @@
   <p style="font-size:10pt; color:var(--muted-color); text-align:center; margin-top:4px;"><strong>Permanent war:</strong> both retaliate forever &mdash; cooperation collapses.</p>
  </div>
 </section>
-<section id="noisy-real">
+<section id="noisy-real" data-visibility="hidden">
  <h2><i class="fa-solid fa-radiation" style="color:var(--danger-color);"></i> Noise in the Real World</h2>
  <div style="text-align:center;"><img src="figures/wiki_1983.png" alt="1983 Soviet nuclear false alarm incident &mdash; Stanislav Petrov" style="max-width:100%; max-height:350px; object-fit:contain; border:1px solid #ddd; border-radius:6px;"></div>
  <div class="key-result" style="margin-top:9px;"><p>On <strong>26 Sept 1983</strong>, a Soviet early-warning satellite reported US missiles inbound. It was sunlight on high clouds: pure <strong>noise</strong>. The duty officer, <strong>Stanislav Petrov</strong>, judged it a false alarm and did not pass it up as an attack.</p></div>
 </section>
-<section id="noise-solution">
+<section id="noise-solution" data-visibility="hidden">
  <h2><i class="fa-solid fa-wrench" style="color:var(--success-color);"></i> The Fix: A Little Forgiveness</h2>
  <div class="fragment fade-up" data-fragment-index="1" style="margin-top:6px;">
   <p style="font-size:12.5pt; font-weight:800; margin:0 0 4px;">Generous Tit for Tat &mdash; let about 1 defection in 10 go</p>
@@ -4817,17 +4852,18 @@
  /* 77.3 eoc-match (1 Dec): three fixed matches, drawn round by round as the fragments advance. No network, no randomness. */
  (function(){
   var root=document.getElementById('eoc-match'); if(!root) return;
-  var M=[{"a": "Tit for Tat", "b": "Always Defect", "A": ["C", "D", "D", "D", "D", "D", "D", "D", "D", "D"], "B": ["D", "D", "D", "D", "D", "D", "D", "D", "D", "D"], "pa": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1], "pb": [5, 1, 1, 1, 1, 1, 1, 1, 1, 1]}, {"a": "Tit for Tat", "b": "Joss", "A": ["C", "C", "C", "D", "C", "D", "C", "D", "C", "D"], "B": ["C", "C", "D", "C", "D", "C", "D", "C", "D", "C"], "pa": [3, 3, 0, 5, 0, 5, 0, 5, 0, 5], "pb": [3, 3, 5, 0, 5, 0, 5, 0, 5, 0]}, {"a": "Tit for Tat", "b": "Grim Trigger", "A": ["C", "C", "C", "C", "C", "C", "C", "C", "C", "C"], "B": ["C", "C", "C", "C", "C", "C", "C", "C", "C", "C"], "pa": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "pb": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}];
+  var M=[{"a": "Tit for Tat (A)", "b": "Always Defect (B)", "A": ["C", "D", "D", "D", "D", "D", "D", "D", "D", "D"], "B": ["D", "D", "D", "D", "D", "D", "D", "D", "D", "D"], "pa": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1], "pb": [5, 1, 1, 1, 1, 1, 1, 1, 1, 1]}, {"a": "Always Defect (B)", "b": "Always Cooperate (C)", "A": ["D", "D", "D", "D", "D", "D", "D", "D", "D", "D"], "B": ["C", "C", "C", "C", "C", "C", "C", "C", "C", "C"], "pa": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5], "pb": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"a": "Tit for Tat (A)", "b": "Grim Trigger (D)", "A": ["C", "C", "C", "C", "C", "C", "C", "C", "C", "C"], "B": ["C", "C", "C", "C", "C", "C", "C", "C", "C", "C"], "pa": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "pb": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]}];
   // state for each step count: [match index, rounds shown, highlight round]
-  var S=[[0,0,-1],[0,1,0],[0,10,-1],[1,2,-1],[1,3,2],[1,10,-1],[2,10,-1]];
+  var S=[[0,0,-1],[0,1,0],[0,10,-1],[1,1,0],[1,10,-1],[2,1,0],[2,10,-1]];
   var CAP=["Match 1. Click to play round 1.",
    "Round 1: Tit for Tat cooperates, Always Defect defects. 0 and 5.",
    "From round 2 Tit for Tat copies the D. Both get 1 a round. <strong>Always Defect wins this match, 14 to 9</strong>, and only by round 1.",
-   "Match 2: Joss is a Tit for Tat that sneaks in a defection. Rounds 1&ndash;2: peace, 3 each.",
-   "Round 3: <strong>Joss sneaks a D</strong> and grabs 5.",
-   "Tit for Tat answers, Joss answers back: an <strong>echo</strong>. They alternate 5 and 0, 2.5 a round instead of 3. <strong>26 to 26.</strong>",
-   "Match 3 vs Grim: neither ever defects first. <strong>Peace: 30 to 30.</strong>"];
+   "Match 2: Always Defect against Always Cooperate. Round 1: D against C, <strong>5 and 0</strong>.",
+   "Always Cooperate never hits back, so it is <strong>a meal: 50 to 0</strong>.",
+   "Match 3: Tit for Tat against Grim. Round 1: both cooperate, 3 each.",
+   "Neither ever defects first. <strong>Peace: 30 to 30.</strong>"];
   var CC="#2e8b57", DC="#A85C5C";
+  function PC(n){return /Tit for Tat/.test(n)?'#0d8a74':/Always Defect/.test(n)?'#A85C5C':/Always Cooperate/.test(n)?'#2E6DB4':/Grim/.test(n)?'#8a6a3b':'#555';}
   function count(){var n=0;root.querySelectorAll('.eoc-st').forEach(function(e){if(e.classList.contains('visible'))n++;});return n;}
   function render(){try{
    var st=S[Math.min(count(),S.length-1)], m=M[st[0]], r=st[1], hl=st[2], b=document.getElementById('eoc-mboard'); if(!b) return;
@@ -4836,15 +4872,49 @@
    function tiles(mv,pts){var h='';for(var i=0;i<10;i++){var on=i<r,c=on?(mv[i]==='C'?CC:DC):'#efece7';
      h+='<div style="height:62px; border-radius:7px; background:'+c+'; color:#fff; font-weight:800; text-align:center; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box;'+(i===hl?' outline:3px solid #D9A441; outline-offset:2px;':'')+'">'+(on?('<div style="font-size:16pt; line-height:1.1;">'+mv[i]+'</div><div style="font-size:12pt; line-height:1.1; font-weight:700; opacity:.92;">+'+pts[i]+'</div>'):'')+'</div>';}return h;}
    var hd='<div></div>';for(var i=1;i<=10;i++)hd+='<div style="font-size:10.5pt; color:#888; text-align:center;">round '+i+'</div>';hd+='<div style="font-size:10.5pt; color:#888; text-align:center;">total</div>';
-   var mx=30;function bar(v,col){return '<div style="height:10px; background:#efece7; border-radius:4px; margin-top:5px;"><div style="height:10px; width:'+(v/mx*100).toFixed(1)+'%; background:'+col+'; border-radius:4px; transition:width .4s;"></div></div>';}
+   var mx=50;function bar(v,col){return '<div style="height:10px; background:#efece7; border-radius:4px; margin-top:5px;"><div style="height:10px; width:'+(v/mx*100).toFixed(1)+'%; background:'+col+'; border-radius:4px; transition:width .4s;"></div></div>';}
    function row(name,col,mv,pts,tot){return '<div style="font-size:12.5pt; font-weight:800; color:'+col+';">'+name+bar(tot,col)+'</div>'+tiles(mv,pts)+'<div style="font-size:20pt; font-weight:800; text-align:center; color:'+col+';">'+tot+'</div>';}
    b.innerHTML='<p style="font-size:12.5pt; font-weight:800; margin:0 0 6px;">Match '+(st[0]+1)+' of 3: '+m.a+' vs '+m.b+'</p>'+
     '<div style="'+G+' margin-bottom:6px;">'+hd+'</div>'+
-    '<div style="'+G+' margin-bottom:8px;">'+row(m.a,'#0d8a74',m.A,m.pa,ta)+'</div>'+
-    '<div style="'+G+'">'+row(m.b,'#B4235A',m.B,m.pb,tb)+'</div>'+
+    '<div style="'+G+' margin-bottom:8px;">'+row(m.a,PC(m.a),m.A,m.pa,ta)+'</div>'+
+    '<div style="'+G+'">'+row(m.b,PC(m.b),m.B,m.pb,tb)+'</div>'+
     '<p style="font-size:12.5pt; margin:6px 0 0; line-height:1.4;">'+CAP[Math.min(count(),CAP.length-1)]+'</p>';
   }catch(e){}}
   try{if(window.Reveal&&Reveal.on){["fragmentshown","fragmenthidden","slidechanged","ready"].forEach(function(ev){Reveal.on(ev,function(){var c=Reveal.getCurrentSlide&&Reveal.getCurrentSlide();if(c&&c.id==='eoc-match')render();});});}}catch(e){}
+  render();
+ })();
+</script>
+
+<script>
+ /* eoc-noise (1 Dec): one slip, round by round, three pairs; follows the fragments. No network, no randomness. */
+ (function(){
+  var root=document.getElementById('eoc-noise'); if(!root) return;
+  var M=[{"a": "Tit for Tat", "b": "Tit for Tat", "A": ["C", "C", "C", "D", "C", "D", "C", "D", "C", "D"], "B": ["C", "C", "C", "C", "D", "C", "D", "C", "D", "C"], "pa": [3, 3, 3, 5, 0, 5, 0, 5, 0, 5], "pb": [3, 3, 3, 0, 5, 0, 5, 0, 5, 0]}, {"a": "Grim Trigger", "b": "Grim Trigger", "A": ["C", "C", "C", "D", "C", "D", "D", "D", "D", "D"], "B": ["C", "C", "C", "C", "D", "D", "D", "D", "D", "D"], "pa": [3, 3, 3, 5, 0, 1, 1, 1, 1, 1], "pb": [3, 3, 3, 0, 5, 1, 1, 1, 1, 1]}, {"a": "Generous Tit for Tat", "b": "Generous Tit for Tat", "A": ["C", "C", "C", "D", "C", "C", "C", "C", "C", "C"], "B": ["C", "C", "C", "C", "C", "C", "C", "C", "C", "C"], "pa": [3, 3, 3, 5, 3, 3, 3, 3, 3, 3], "pb": [3, 3, 3, 0, 3, 3, 3, 3, 3, 3]}], SLIP=3;
+  var S=[[0,0],[0,4],[0,10],[1,10],[2,10]];
+  var CAP=["Pair 1. Click to play.",
+   "Round 4: the first Tit for Tat <strong>slips</strong> and plays D.",
+   "The other copies the D, the first copies back: an <strong>echo</strong>, 5 and 0 in turn. <strong>29 to 24</strong>, and it never ends.",
+   "Grim pair: one slip and the other turns on it forever. <strong>War from round 6: 19 to 19.</strong>",
+   "Generous pair: it lets this slip go, and peace returns at once. <strong>32 to 27.</strong>"];
+  var CC="#2e8b57", DC="#A85C5C";
+  function PC(n){return /Generous/.test(n)?'#6A8E6B':/Tit for Tat/.test(n)?'#0d8a74':/Grim/.test(n)?'#8a6a3b':'#555';}
+  function count(){var n=0;root.querySelectorAll('.eoc-nst').forEach(function(e){if(e.classList.contains('visible'))n++;});return n;}
+  function render(){try{
+   var k=Math.min(count(),S.length-1), st=S[k], m=M[st[0]], r=st[1], b=document.getElementById('eoc-nboard'); if(!b) return;
+   var ta=0,tb=0; for(var i=0;i<r;i++){ta+=m.pa[i];tb+=m.pb[i];}
+   var G='display:grid; grid-template-columns:190px repeat(10,1fr) 60px; gap:5px; align-items:center;';
+   function tiles(mv,pts,mine){var h='';for(var i=0;i<10;i++){var on=i<r,c=on?(mv[i]==='C'?CC:DC):'#efece7', s=(mine&&i===SLIP&&on);
+     h+='<div style="height:58px; border-radius:7px; background:'+c+'; color:#fff; font-weight:800; text-align:center; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box;'+(s?' outline:3px solid #D9A441; outline-offset:2px;':'')+'">'+(on?('<div style="font-size:15pt; line-height:1.1;">'+mv[i]+(s?' &#9889;':'')+'</div><div style="font-size:11.5pt; line-height:1.1; font-weight:700; opacity:.92;">+'+pts[i]+'</div>'):'')+'</div>';}return h;}
+   var hd='<div></div>';for(var i=1;i<=10;i++)hd+='<div style="font-size:10.5pt; color:#888; text-align:center;">round '+i+'</div>';hd+='<div style="font-size:10.5pt; color:#888; text-align:center;">total</div>';
+   var mx=32;function bar(v,col){return '<div style="height:10px; background:#efece7; border-radius:4px; margin-top:5px;"><div style="height:10px; width:'+(v/mx*100).toFixed(1)+'%; background:'+col+'; border-radius:4px; transition:width .4s;"></div></div>';}
+   function row(name,col,mv,pts,tot,mine){return '<div style="font-size:12pt; font-weight:800; color:'+col+';">'+name+bar(tot,col)+'</div>'+tiles(mv,pts,mine)+'<div style="font-size:20pt; font-weight:800; text-align:center; color:'+col+';">'+tot+'</div>';}
+   b.innerHTML='<p style="font-size:12.5pt; font-weight:800; margin:0 0 6px;">Pair '+(st[0]+1)+' of 3: two '+m.a+'s</p>'+
+    '<div style="'+G+' margin-bottom:6px;">'+hd+'</div>'+
+    '<div style="'+G+' margin-bottom:8px;">'+row(m.a+' 1',PC(m.a),m.A,m.pa,ta,true)+'</div>'+
+    '<div style="'+G+'">'+row(m.b+' 2',PC(m.b),m.B,m.pb,tb,false)+'</div>'+
+    '<p style="font-size:12.5pt; margin:6px 0 0; line-height:1.4;">'+CAP[k]+'</p>';
+  }catch(e){}}
+  try{if(window.Reveal&&Reveal.on){["fragmentshown","fragmenthidden","slidechanged","ready"].forEach(function(ev){Reveal.on(ev,function(){var c=Reveal.getCurrentSlide&&Reveal.getCurrentSlide();if(c&&c.id==='eoc-noise')render();});});}}catch(e){}
   render();
  })();
 </script>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=de01755b325689c847cb3d5908486313">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=e1f31c49c540f87366650fd2e85777af">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -2974,9 +2974,8 @@
     <div id="cb-r3bar" style="margin-top:8px;"></div>
    </div>
    <div>
-    <p style="font-size:11pt; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted-color); font-weight:700; margin:0 0 7px;">Did each pair play the SPNE?</p>
+    <p style="font-size:11pt; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted-color); font-weight:700; margin:0 0 7px;">Did each pair play the subgame-perfect equilibrium (SPNE)?</p>
     <div id="cb-spne"></div>
-    <p style="font-size:10pt; color:var(--muted-color); margin:4px 0 8px; line-height:1.35;">SPNE: Player 1 puts in <b>$1</b>; Player 2 <b>matches $1</b> (+$1.50 beats +$1) and <b>takes $3</b> (+$3 beats +$2).</p>
     <div id="cb-ev" style="display:none;"></div>
    </div>
   </div>
@@ -2989,13 +2988,13 @@
  <h2><i class="fa-solid fa-arrow-right-long" style="color: var(--secondary-color);"></i> What Was Different About That Game?</h2>
  <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:11px 20px; margin-bottom:12px;">
   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 5px;">THE QUESTION</p>
-  <p style="font-size:13.5pt; line-height:1.45; margin:0;">Every game before Cash in a Box was played <strong>at the same time</strong>. What changed when Player 2 got to open the box first?</p>
+  <p style="font-size:13.5pt; line-height:1.45; margin:0;">Every game before Cash in a Box had both players move <strong>at the same time</strong> in each round. What changed when Player 2 got to open the box first?</p>
  </div>
  <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:10px;">
-  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-left:5px solid var(--accent-color); border-radius:12px; padding:11px 16px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 4px;">SIMULTANEOUS</p><p style="font-size:14pt; font-weight:800; margin:0 0 4px;"><span style="font-size:20pt; margin-right:6px;">&#9917;</span>Penalty kick</p><p style="font-size:12pt; margin:0; line-height:1.4;">The goalie dives <strong>before seeing</strong> the kick.</p></div>
+  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-left:5px solid var(--accent-color); border-radius:12px; padding:11px 16px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 4px;">SIMULTANEOUS</p><p style="font-size:14pt; font-weight:800; margin:0 0 4px;"><span style="font-size:20pt; margin-right:6px;">&#9917;</span>Penalty kick</p><p style="font-size:12pt; margin:0; line-height:1.4;">The goalie picks a side <strong>before seeing</strong> where the kick goes.</p></div>
   <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-left:5px solid #6B8BA4; border-radius:12px; padding:11px 16px;"><p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 4px;">SEQUENTIAL</p><p style="font-size:14pt; font-weight:800; margin:0 0 4px;"><span style="font-size:20pt; margin-right:6px;">&#128230;</span>Cash in a Box</p><p style="font-size:12pt; margin:0; line-height:1.4;">Player 2 <strong>sees the box</strong>, then decides, and Player 1 knows it.</p></div>
  </div>
- <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:10px; padding:9px 16px; border-left:4px solid var(--danger-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Timing is not the key; seeing is.</strong> The kick comes before the dive on the clock, yet it is simultaneous: the goalie never sees it.</p></div>
+ <div class="fragment fade-up" data-fragment-index="2" style="background:#fdeceb; border-radius:10px; padding:9px 16px; border-left:4px solid var(--danger-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Timing is not the key; seeing is.</strong> Even if the kick leaves a split second before the dive, it is simultaneous: the goalie chooses without seeing it.</p></div>
  <div class="fragment fade-up" data-fragment-index="3" style="background:#eef6ef; border-radius:10px; padding:9px 16px; border-left:4px solid var(--success-color); margin-bottom:9px;"><p style="font-size:12.5pt; margin:0; line-height:1.45;"><strong>Simultaneous</strong> = moving without seeing the other&rsquo;s move, whatever the clock says.</p></div>
  <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top:4px; padding:9px 16px;"><p style="margin:0; font-size:12.5pt;">A matrix cannot show who knew what. We need a <strong>tree</strong>, solved from where the game <em>ends</em> (backward induction), to find the <strong>subgame-perfect equilibrium</strong>.</p></div>
 </section>
@@ -3937,7 +3936,7 @@
      +'<div style="font-size:17pt; font-weight:800; text-align:right; color:'+col+';">'+arr.length+'</div></div>';}
    var sp=document.getElementById('cb-spne');
    if(sp) sp.innerHTML= tot ? row('Played the SPNE',cls.sp,'#2e8b57','#eef6ef','$1, matched')
-       + row('Player 2 best-responded, Player 1 didn&rsquo;t',cls.br,'#6B8BA4','#eef3f6','$0, or $3 taken')
+       + row('Player 1 did not put in $1; Player 2 made no mistake',cls.br,'#6B8BA4','#eef3f6','$0, or $3 taken')
        + row('Player 2 did not best-respond',cls.off,'#B03A3A','#fdeceb','$1 taken, or $3 matched')
      : '<em style="color:var(--muted-color);">no completed pairs yet</em>';
   }).catch(function(){if(msg)msg.textContent='(could not reach server)';});

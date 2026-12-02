@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=4ed6fd062f6bf20b9e2451a55390983a">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=0f0167d5b4315bf3fd80e8ae19dd7922">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -2340,11 +2340,11 @@
     <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>A prisoner&rsquo;s dilemma.</strong> Undercutting is dominant: NE <strong>($100, $100) = $20K each</strong>, below the <strong>$30K</strong> each at $200.</p>
    </div>
    <div class="fragment fade-up" data-fragment-index="2" style="background:#f7f1ea; border-radius:9px; padding:10px 15px; border-left:4px solid var(--accent-color);">
-    <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Add a price-match guarantee.</strong> The Nash equilibrium <em>does not move</em>: $100 is still each firm&rsquo;s best response.</p>
+    <p style="font-size:11.5pt; margin:0; line-height:1.45;"><strong>Add a price-match guarantee.</strong> Now a cut wins nobody: the rival&rsquo;s shoppers get matched and stay. The 40 from undercutting is gone.</p>
    </div>
    <div class="fragment fade-up" data-fragment-index="2" style="text-align:center;"><img src="figures/price_match.png" alt="Price Match Guarantee &mdash; we&rsquo;ll beat it" style="max-width:100%; max-height:82px; object-fit:contain;"></div>
    <div class="fragment fade-up" data-fragment-index="3" style="background:#eef6ef; border-radius:9px; padding:10px 15px; border-left:4px solid var(--success-color);">
-    <p style="font-size:11.5pt; margin:0; line-height:1.45;">The store can <strong>post $200 and lose nobody</strong>. Bargain-hunters get <em>matched</em> to $100; everyone else pays $200.</p>
+    <p style="font-size:11.5pt; margin:0; line-height:1.45;">So each store can <strong>post $200 and lose nobody</strong>. Bargain-hunters who ask get $100; everyone else pays $200.</p>
    </div>
   </div>
  </div>
@@ -2453,26 +2453,87 @@
  <p style="font-size: 18pt; color: var(--muted-color); font-style: italic;">Robert Axelrod&rsquo;s famous tournament: what strategy actually <em>wins</em> a repeated prisoner&rsquo;s dilemma?</p>
 </section>
 
+<section>
+
 <section id="eoc-tournament">
  <h2><i class="fa-solid fa-trophy" style="color:var(--accent-color);"></i> Axelrod&rsquo;s Tournament &mdash; The Rules</h2>
- <div style="display:grid; grid-template-columns:1.25fr 0.75fr; gap:22px; align-items:center;">
+ <div style="display:grid; grid-template-columns:0.5fr 1.5fr; gap:30px; align-items:center;">
+  <img src="figures/book.webp" alt="Robert Axelrod, The Evolution of Cooperation" style="max-width:100%; max-height:360px; object-fit:contain; border-radius:6px; box-shadow:0 3px 14px rgba(0,0,0,0.22);">
   <div>
-   <p style="font-size:12.5pt; margin:0 0 10px; line-height:1.45;">The folk theorem says cooperation <em>can</em> hold, not <em>which</em> strategy does well. <strong>Robert Axelrod</strong> ran a competition to find out.</p>
-   <div style="display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-bottom:10px;">
-    <div style="background:#f8f6f3; border-radius:8px; padding:9px 14px; border-left:3px solid var(--secondary-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>Entrants</strong> submit a <em>program</em>: history in, C or D out.</p></div>
-    <div style="background:#f8f6f3; border-radius:8px; padding:9px 14px; border-left:3px solid var(--secondary-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>Every program plays every other</strong> and totals its points.</p></div>
-    <div style="background:#f8f6f3; border-radius:8px; padding:9px 14px; border-left:3px solid var(--accent-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>No known last round.</strong> Tournament 2 ended with probability \(0.00346\) each round; median game <strong>200 rounds</strong>.</p></div>
-    <div style="background:#f8f6f3; border-radius:8px; padding:9px 14px; border-left:3px solid var(--accent-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>Highest total score</strong> wins, not most pairings won.</p></div>
-   </div>
-   <div style="background:#eef3f6; border-radius:9px; padding:9px 15px; border-left:4px solid var(--secondary-color);">
-    <p style="font-size:11.5pt; margin:0; line-height:1.45;">Run <strong>twice</strong>: <strong>14 entries</strong>, then <strong>62</strong> who knew the first result. <strong>The same strategy won both.</strong></p>
-   </div>
-  </div>
-  <div style="text-align:center;">
-   <img src="figures/book.webp" alt="Robert Axelrod, The Evolution of Cooperation" style="max-width:100%; max-height:300px; object-fit:contain; border-radius:6px; box-shadow:0 3px 14px rgba(0,0,0,0.22);">
+   <p style="font-size:14pt; line-height:1.5; margin:0 0 14px;">The folk theorem says cooperation <em>can</em> hold. It doesn&rsquo;t say which strategy does well. So Robert Axelrod ran a contest.</p>
+   <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; margin:0 0 10px;"><p style="font-size:13.5pt; margin:0; line-height:1.45;"><strong>1. Send in a program.</strong> It reads what has happened so far and plays C or D.</p></div>
+   <div class="fragment fade-up" data-fragment-index="2" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; margin:0 0 10px;"><p style="font-size:13.5pt; margin:0; line-height:1.45;"><strong>2. Every program plays every other</strong>, about 200 rounds; in the rematch, no known last round.</p></div>
+   <div class="fragment fade-up" data-fragment-index="3" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px;"><p style="font-size:13.5pt; margin:0; line-height:1.45;"><strong>3. Most total points wins</strong>, not most games won. He ran it twice: 14 entries, then 62 who knew the first result. The same program won both.</p></div>
   </div>
  </div>
- <div style="text-align:center; margin-top:10px;"><img src="figures/payoff_eoc_program.png" alt="Iterated Prisoner&rsquo;s Dilemma software listing entries: Tit For Tat, Tit For Two Tats, Spiteful, Joss, Tester, Pavlov" style="max-width:66%; max-height:104px; object-fit:contain; border:1px solid #ccc; border-radius:4px;"><p style="font-size:9.5pt; color:var(--muted-color); font-style:italic; margin-top:4px;">Some of the entries, as the tournament software listed them.</p></div>
+</section>
+
+<section id="eoc-poll">
+ <h2><i class="fa-solid fa-floppy-disk" style="color: var(--accent-color);"></i> Poll &mdash; Write Your Program</h2>
+ <div style="display:grid; grid-template-columns:0.9fr 1.1fr; gap:28px; align-items:center;">
+  <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; padding:16px 20px;">
+   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">THE GAME, ABOUT 200 ROUNDS</p>
+   <p style="font-size:14pt; line-height:1.5; margin:0 0 10px;">The same prisoner&rsquo;s dilemma as grim trigger. Each round: both cooperate, <strong>3</strong> each. Both defect, <strong>1</strong> each. Defect alone: <strong>5</strong> for you, <strong>0</strong> for them.</p>
+   <p style="font-size:14pt; line-height:1.5; margin:0 0 14px;">Your program plays <strong>everyone else&rsquo;s</strong> in this room.</p>
+   <p style="font-size:18pt; font-weight:800; color:var(--accent-color); margin:0;">Which program do you send in?</p>
+  </div>
+  <div>
+   <div class="poll-grid" data-poll-id="ch14-econ2316-poll-7" style="display: grid; grid-template-columns: 1fr; gap: 9px; font-size: 13.5pt;">
+    <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 10px 16px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; line-height:1.35;">A) <strong>Tit for Tat</strong>: cooperate first, then copy their last move</div>
+    <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 10px 16px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; line-height:1.35;">B) <strong>Always Defect</strong></div>
+    <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 10px 16px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; line-height:1.35;">C) <strong>Always Cooperate</strong></div>
+    <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 10px 16px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; line-height:1.35;">D) <strong>Grim Trigger</strong>: cooperate until they defect once, then defect forever</div>
+   </div>
+   <p style="text-align: center; margin:12px 0 0;"><span class="timer-badge" style="display:inline-block; background:#f0f5f8; color:var(--secondary-color); padding:6px 14px; border-radius:16px; font-size:12pt; font-weight:600;"><i class="fa-solid fa-clock" style="margin-right:6px;"></i>30 sec to vote</span> &nbsp; <span style="font-size:12pt; color:var(--muted-color);">then &darr;</span></p>
+  </div>
+ </div>
+</section>
+
+<section id="eoc-room">
+ <h2><i class="fa-solid fa-chart-column" style="color: var(--accent-color);"></i> The Room&rsquo;s Tournament</h2>
+ <p id="eoc-roomline" style="font-size:12.5pt; color:var(--muted-color); margin:0 0 10px;">Every program in this room plays every other, 200 rounds each.</p>
+ <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start;">
+  <div id="eoc-step-score" class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px;">
+   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">POINTS PER ROUND, AGAINST EVERYONE ELSE</p>
+   <svg id="eoc-bars" viewBox="0 0 560 270" style="width:100%; height:auto; display:block;"></svg>
+   <p id="eoc-cap1" style="font-size:12.5pt; margin:6px 0 0; line-height:1.4;">&nbsp;</p>
+  </div>
+  <div id="eoc-step-evolve" class="fragment fade-up" data-fragment-index="2" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px;">
+   <p style="font-size:10.5pt; letter-spacing:.06em; color:var(--muted-color); font-weight:700; margin:0 0 6px;">IF HIGH SCORERS GET COPIED: SHARE OF THE ROOM</p>
+   <svg id="eoc-lines" viewBox="0 0 560 270" style="width:100%; height:auto; display:block;"></svg>
+   <p id="eoc-cap2" style="font-size:12.5pt; margin:6px 0 0; line-height:1.4;">&nbsp;</p>
+  </div>
+ </div>
+ <div class="key-result fragment fade-up" data-fragment-index="3" style="margin-top:12px; padding:9px 18px;"><p style="margin:0; font-size:13pt;">Tit for Tat never outscores the program it is playing. It does well by <strong>never starting a fight</strong> and <strong>never being a meal</strong>.</p></div>
+</section>
+
+<section id="eoc-noise">
+ <h2><i class="fa-solid fa-bolt" style="color: var(--danger-color);"></i> One Mistake in 100 Moves</h2>
+ <p style="font-size:13.5pt; line-height:1.45; margin:0 0 14px;">Real players slip: a misread price, a late shipment. Let every move go wrong <strong>1 time in 100</strong>. Two copies of each program play 200 rounds. Points per round; the grey track is <strong>3.00</strong>, what they get with no mistakes.</p>
+ <div style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; padding:16px 20px;">
+   <div class="fragment fade-up" data-fragment-index="1" style="display:grid; grid-template-columns:210px 1fr 70px; gap:14px; align-items:center; margin:0 0 14px;">
+    <p style="font-size:14pt; margin:0; line-height:1.25;"><strong>Two Tit for Tats</strong></p>
+    <div style="position:relative; height:34px; background:#ece8e1; border-radius:6px;"><div style="position:absolute; left:0; top:0; bottom:0; width:82.0%; background:#0d8a74; border-radius:6px;"></div></div>
+    <p style="font-size:16pt; font-weight:800; margin:0; color:#0d8a74;">2.46</p>
+   </div>
+   <div class="fragment fade-up" data-fragment-index="1" style="display:grid; grid-template-columns:210px 1fr 70px; gap:14px; align-items:center; margin:0 0 14px;">
+    <p style="font-size:14pt; margin:0; line-height:1.25;"><strong>Two Grims</strong></p>
+    <div style="position:relative; height:34px; background:#ece8e1; border-radius:6px;"><div style="position:absolute; left:0; top:0; bottom:0; width:50.7%; background:#8a6a3b; border-radius:6px;"></div></div>
+    <p style="font-size:16pt; font-weight:800; margin:0; color:#8a6a3b;">1.52</p>
+   </div>
+   <div class="fragment fade-up" data-fragment-index="2" style="display:grid; grid-template-columns:210px 1fr 70px; gap:14px; align-items:center; margin:0 0 14px;">
+    <p style="font-size:14pt; margin:0; line-height:1.25;"><strong>Two Generous Tit for Tats</strong><br><span style="font-size:10.5pt; color:var(--muted-color);">forgive about 1 defection in 10</span></p>
+    <div style="position:relative; height:34px; background:#ece8e1; border-radius:6px;"><div style="position:absolute; left:0; top:0; bottom:0; width:97.0%; background:#6A8E6B; border-radius:6px;"></div></div>
+    <p style="font-size:16pt; font-weight:800; margin:0; color:#6A8E6B;">2.91</p>
+   </div>
+   <p class="fragment fade-up" data-fragment-index="2" style="font-size:11.5pt; color:var(--muted-color); margin:2px 0 0;">For comparison: two Always Cooperates get 2.99; two Always Defects get 1.03 (1.00 with no mistakes).</p>
+  </div>
+ <div style="display:grid; grid-template-columns:1.3fr 0.7fr; gap:18px; margin-top:12px;">
+  <div class="key-result fragment fade-up" data-fragment-index="3" style="margin:0; padding:9px 16px;"><p style="margin:0 0 6px; font-size:13pt; line-height:1.45;"><strong>Grim</strong> never forgives: one slip starts a war that never ends. <strong>Tit for Tat</strong> echoes the slip back and forth. <strong>A little forgiveness</strong> lets it die out.</p><p style="margin:0; font-size:11.5pt; font-family:ui-monospace,Menlo,monospace; color:#4A4F57;">Tit for Tat pair, one slip: C C <b style="color:#A85C5C">D</b> C D C D &hellip; / C C C D C D C &hellip;</p></div>
+  <div class="fragment fade-up" data-fragment-index="4" style="background:#f7f1ea; border-radius:10px; padding:10px 16px; border-left:4px solid var(--secondary-color);"><p style="font-size:11.5pt; margin:0; line-height:1.4;"><strong>Real noise, 1983:</strong> a Soviet satellite &ldquo;saw&rdquo; US missiles; it was sunlight on clouds. Stanislav Petrov called it a false alarm.</p></div>
+ </div>
+</section>
+
 </section>
 
 <section>
@@ -2521,14 +2582,29 @@
 <section>
 <section id="eoc-properties">
  <h2><i class="fa-solid fa-handshake" style="color:var(--success-color);"></i> The Evolution of Cooperation: 4 Keys to Winning</h2>
- <p style="font-size:12pt; color:var(--muted-color); margin-bottom:8px;">The top strategies shared four properties:</p>
- <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
-  <div style="background:#eef5ef; border-radius:10px; padding:11px 16px; border-left:4px solid var(--success-color);"><p style="font-size:12.5pt;"><strong><i class="fa-solid fa-face-smile" style="color:var(--success-color);"></i> Be nice.</strong> Start cooperative &mdash; never defect first.</p></div>
-  <div style="background:#fdf2f0; border-radius:10px; padding:11px 16px; border-left:4px solid var(--danger-color);"><p style="font-size:12.5pt;"><strong><i class="fa-solid fa-hand-back-fist" style="color:var(--danger-color);"></i> Don&rsquo;t be a pushover.</strong> Retaliate &mdash; answer a defection with a defection.</p></div>
-  <div style="background:#eef3f6; border-radius:10px; padding:11px 16px; border-left:4px solid var(--secondary-color);"><p style="font-size:12.5pt;"><strong><i class="fa-solid fa-dove" style="color:var(--secondary-color);"></i> Be forgiving.</strong> Return to cooperation when they do. <strong>Grim trigger</strong> (&sect;14.5) fails here: one slip ends the truce forever, and it scored near the bottom of the nice rules.</p></div>
-  <div style="background:#f7f1ea; border-radius:10px; padding:11px 16px; border-left:4px solid var(--accent-color);"><p style="font-size:12.5pt;"><strong><i class="fa-solid fa-eye" style="color:var(--accent-color);"></i> Don&rsquo;t be too clever.</strong> Be clear enough that a rival <em>learns</em> you reciprocate. Joss&rsquo;s and Graaskamp&rsquo;s probes started feuds.</p></div>
+ <p style="font-size:13.5pt; margin:0 0 12px;">Axelrod found the winners shared four traits. The room just showed three of them.</p>
+ <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+  <div class="fragment fade-up" data-fragment-index="1" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; border-left:5px solid var(--success-color);">
+   <p style="font-size:15pt; font-weight:800; margin:0 0 4px; color:var(--success-color);">1. Be nice</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; margin-bottom:6px;">Never defect first.</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; color:var(--muted-color);">Nice programs earn 3 a round with each other; Always Defect earns 1 with its twin.</p>
+  </div>
+  <div class="fragment fade-up" data-fragment-index="2" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; border-left:5px solid var(--danger-color);">
+   <p style="font-size:15pt; font-weight:800; margin:0 0 4px; color:var(--danger-color);">2. Hit back</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; margin-bottom:6px;">Answer a defection with a defection.</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; color:var(--muted-color);">Always Cooperate is a meal: against Always Defect it scores 0.</p>
+  </div>
+  <div class="fragment fade-up" data-fragment-index="3" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; border-left:5px solid var(--secondary-color);">
+   <p style="font-size:15pt; font-weight:800; margin:0 0 4px; color:var(--secondary-color);">3. Forgive</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; margin-bottom:6px;">Go back to cooperating when they do.</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; color:var(--muted-color);">With 1 mistake in 100, two Grims fall to 1.52; two Tit for Tats keep 2.46.</p>
+  </div>
+  <div class="fragment fade-up" data-fragment-index="4" style="background:#fbfaf8; border:1px solid #e6e1d9; border-radius:12px; padding:12px 18px; border-left:5px solid var(--accent-color);">
+   <p style="font-size:15pt; font-weight:800; margin:0 0 4px; color:var(--accent-color);">4. Be clear</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; margin-bottom:6px;">Easy to read, so rivals learn you reciprocate.</p>
+   <p style="font-size:12.5pt; margin:0; line-height:1.45; color:var(--muted-color);">Axelrod&rsquo;s fourth finding; a four-program room can&rsquo;t test it. Tit for Tat was the shortest entry.</p>
+  </div>
  </div>
- <div style="text-align:center; margin-top:11px;"><img src="figures/table2.png" alt="Table 2: tournament scores &mdash; Tit For Tat first with average 504; the top eight strategies are all &lsquo;nice&rsquo;" style="max-width:100%; max-height:196px; object-fit:contain;"><p style="font-size:10pt; color:var(--muted-color); font-style:italic; margin-top:5px;">Round-robin scores. Every strategy above the line is nice; every one below defects first at some point.</p></div>
 </section>
 <section id="eoc-ecology">
  <h2><i class="fa-solid fa-seedling" style="color:var(--success-color);"></i> No Single Best Strategy</h2>
@@ -2892,7 +2968,10 @@
  <h2><i class="fa-solid fa-pencil" style="color: var(--secondary-color);"></i> Your Turn &mdash; Will OpenAI Really Fight?</h2>
  <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 16px; align-items: center;">
   <div style="text-align: center;">
-   <img class="figure" alt="OpenAI vs CloseAI sequential entry game solved by backward induction" src="figures/fig-game-tree.png" style="max-width: 100%; max-height: 360px; object-fit: contain;">
+   <div style="position:relative; display:inline-block; max-width:100%;">
+    <img class="figure" alt="OpenAI vs CloseAI sequential entry game, unsolved" src="figures/fig-game-tree-blank.png" style="display:block; max-width: 100%; max-height: 360px; object-fit: contain; margin:0;">
+    <img class="figure fragment fade-in" data-fragment-index="3" alt="The same game solved by backward induction: CloseAI enters, OpenAI accommodates" src="figures/fig-game-tree.png" style="position:absolute; inset:0; width:100%; height:100%; object-fit: contain; margin:0; background:#fff;">
+   </div>
   </div>
   <div>
    <div style="background:#fef9f3; border-radius:10px; padding:10px 16px; border-left:4px solid var(--accent-color); margin-bottom:10px;"><p style="font-size:13pt; margin:0; line-height:1.45;"><strong>60 seconds:</strong> will OpenAI really fight? Start at the last move.</p></div>
@@ -4547,6 +4626,80 @@
   function check(){if(here()&&step&&step.classList.contains("visible"))load();}
   try{if(window.Reveal&&Reveal.on){Reveal.on("fragmentshown",function(ev){var fs=ev.fragments||[ev.fragment];for(var i=0;i<fs.length;i++){if(fs[i]===step){load();return;}}});
    Reveal.on("slidechanged",check);Reveal.on("ready",check);}}catch(e){}
+ })();
+</script>
+<script>
+ /* 77.3 eoc-room (1 Dec): the room's Axelrod tournament. READ-ONLY: one GET of ch14-econ2316-poll-7 votes, never writes.
+    Scores are exact expected points per round (200 rounds, 3/5/0/1), precomputed in Python; evolution is replicator dynamics.
+    No randomness; steps follow the fragments, so the projector and the speaker view match. Any error falls back to a sample room. */
+ (function(){
+  var root=document.getElementById('eoc-room'); if(!root) return;
+  var PID="ch14-econ2316-poll-7", K=["A","B","C","D"];
+  var NAME={A:"Tit for Tat",B:"Always Defect",C:"Always Cooperate",D:"Grim Trigger"}, SHORT={A:"Tit for Tat",B:"Always Defect",C:"Always Coop.",D:"Grim"};
+  var COL={A:"#0d8a74",B:"#A85C5C",C:"#2E6DB4",D:"#8a6a3b"};
+  var V={A:{A:3.0,B:0.995,C:3.0,D:3.0},B:{A:1.02,B:1.0,C:5.0,D:1.02},C:{A:3.0,B:0.0,C:3.0,D:3.0},D:{A:3.0,B:0.995,C:3.0,D:3.0}};
+  var SAMPLE={A:10,B:8,C:6,D:6}, room=null, sample="", busy=false, timer=null;
+  var SU="https://dpntbrsorgbivmntwmod.supabase.co",SK="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRwbnRicnNvcmdiaXZtbnR3bW9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4NjY5NzksImV4cCI6MjA5MTQ0Mjk3OX0.7__ja5Sq2AB__iFXhj-CKZJ0l7SjUerf8mpGQlo2bxI";
+  function half(){var f=new URLSearchParams(location.search).get("sec");return f?f.toLowerCase():(new Date().getHours()<12?"am":"pm");}
+  function win(){var a=new Date();a.setHours(half()==="am"?0:12,0,0,0);var b=new Date(a.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(a.toISOString())+"&created_at=lt."+encodeURIComponent(b.toISOString());}
+  function lget(p){var f=(window.Poll&&Poll.liveFetch)||window.__realFetch||window.fetch;return f(SU+"/rest/v1/"+p,{method:"GET",headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Cache-Control":"no-cache, no-store","Pragma":"no-cache"}});}
+  function el(id){return document.getElementById(id);}
+  function f2(x){return (Math.round(x*100)/100).toFixed(2);}
+  function tot(n){var t=0;K.forEach(function(k){t+=n[k];});return t;}
+  function scores(n){var N=tot(n),s={};K.forEach(function(i){if(!n[i])return;var a=0;K.forEach(function(j){a+=V[i][j]*(n[j]-(i===j?1:0));});s[i]=a/(N-1);});return s;}
+  function evolve(n){var N=tot(n),x={},h=[];K.forEach(function(k){x[k]=n[k]/N;});h.push(x);
+   for(var g=0;g<40;g++){var f={},fb=0;K.forEach(function(i){var a=0;K.forEach(function(j){a+=V[i][j]*x[j];});f[i]=a;fb+=x[i]*a;});var y={};K.forEach(function(i){y[i]=x[i]*f[i]/fb;});x=y;h.push(x);}return h;}
+  function roomLine(){var n=room,N=tot(n),p=[];K.forEach(function(k){p.push(n[k]+" "+NAME[k]);});
+   el("eoc-roomline").innerHTML=(sample?'<strong>'+sample+'</strong> ':'<strong>Your room:</strong> ')+p.join(" &middot; ")+" ("+N+" programs). Each plays every other, 200 rounds.";}
+  function svgEl(t,a,txt){var e=document.createElementNS("http://www.w3.org/2000/svg",t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+  function drawBars(){var g=el("eoc-bars");if(!g)return;while(g.firstChild)g.removeChild(g.firstChild);
+   var s=scores(room),mx=3.2;K.forEach(function(k){if(s[k]!=null&&s[k]*1.12>mx)mx=s[k]*1.12;});
+   var X0=20,W=520,H=200,Y0=225,bw=86,gap=(W-4*bw)/3;
+   g.appendChild(svgEl("line",{x1:X0,x2:X0+W,y1:Y0,y2:Y0,stroke:"#bbb","stroke-width":1.5}));
+   K.forEach(function(k,i){var x=X0+i*(bw+gap);
+    if(s[k]!=null){var h=s[k]/mx*H;g.appendChild(svgEl("rect",{x:x,y:Y0-h,width:bw,height:h,rx:5,fill:COL[k]}));g.appendChild(svgEl("text",{x:x+bw/2,y:Y0-h-8,"text-anchor":"middle","font-size":20,"font-weight":800,fill:COL[k]},f2(s[k])));}
+    else g.appendChild(svgEl("text",{x:x+bw/2,y:Y0-10,"text-anchor":"middle","font-size":15,fill:"#999"},"nobody"));
+    g.appendChild(svgEl("text",{x:x+bw/2,y:Y0+20,"text-anchor":"middle","font-size":15,"font-weight":700,fill:"#333"},SHORT[k]));
+    g.appendChild(svgEl("text",{x:x+bw/2,y:Y0+38,"text-anchor":"middle","font-size":13,fill:"#888"},room[k]+" in the room"));});
+   var top=-1,bot=99;K.forEach(function(k){if(s[k]==null)return;if(s[k]>top)top=s[k];if(s[k]<bot)bot=s[k];});
+   var tops=K.filter(function(k){return s[k]!=null&&Math.abs(s[k]-top)<5e-4;}),bots=K.filter(function(k){return s[k]!=null&&Math.abs(s[k]-bot)<5e-4;});
+   var present=K.filter(function(k){return s[k]!=null;});
+   if(present.length===1){el("eoc-cap1").innerHTML="Everyone sent <strong>"+NAME[present[0]]+"</strong>, so every program scores "+f2(top)+" a round.";return;}
+   var c="<strong>Top:</strong> "+tops.map(function(k){return NAME[k];}).join(" and ")+", "+f2(top)+" a round"+(tops.length>1?" (a tie)":"")+". <strong>Bottom:</strong> "+bots.map(function(k){return NAME[k];}).join(" and ")+", "+f2(bot)+".";
+   if(tops.indexOf("B")>=0&&room.C>0)c+=" Always Defect tops this room because it has plenty of Always Cooperate to feed on.";
+   el("eoc-cap1").innerHTML=c;}
+  function drawLines(upto){var g=el("eoc-lines");if(!g)return;while(g.firstChild)g.removeChild(g.firstChild);
+   var h=evolve(room),X0=46,W=430,H=200,Y0=225;
+   g.appendChild(svgEl("line",{x1:X0,x2:X0+W,y1:Y0,y2:Y0,stroke:"#bbb","stroke-width":1.5}));
+   g.appendChild(svgEl("line",{x1:X0,x2:X0,y1:Y0,y2:Y0-H,stroke:"#bbb","stroke-width":1.5}));
+   [0,50,100].forEach(function(p){g.appendChild(svgEl("text",{x:X0-8,y:Y0-p/100*H+5,"text-anchor":"end","font-size":13,fill:"#888"},p+"%"));});
+   g.appendChild(svgEl("text",{x:X0,y:Y0+20,"font-size":13,fill:"#888"},"generation 0"));g.appendChild(svgEl("text",{x:X0+W,y:Y0+20,"text-anchor":"end","font-size":13,fill:"#888"},"40"));
+   var ends=[];
+   K.forEach(function(k){if(!room[k])return;var pts=[];for(var t=0;t<=upto;t++)pts.push((X0+t/40*W).toFixed(1)+","+(Y0-h[t][k]*H).toFixed(1));
+    g.appendChild(svgEl("polyline",{points:pts.join(" "),fill:"none",stroke:COL[k],"stroke-width":4,"stroke-linejoin":"round"}));
+    if(upto===40)ends.push({k:k,y:Y0-h[40][k]*H});});
+   ends.sort(function(a,b){return a.y-b.y;});for(var i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<16)ends[i].y=ends[i-1].y+16;
+   ends.forEach(function(e){g.appendChild(svgEl("text",{x:X0+W+6,y:e.y+5,"font-size":13,"font-weight":700,fill:COL[e.k]},Math.round(h[40][e.k]*100)+"%"));});
+   if(upto===40){var last=h[40],first=h[0],peak=0;for(var t=0;t<=40;t++)if(h[t].B>peak)peak=h[t].B;
+    var parts=K.filter(function(k){return last[k]>=0.005;}).sort(function(a,b){return last[b]-last[a];}).map(function(k){return NAME[k]+" "+Math.round(last[k]*100)+"%";});
+    var c="<strong>After 40 generations:</strong> "+parts.join(", ")+".";
+    if(room.B>0&&last.B<0.01)c+=peak>first.B*1.05?" Always Defect grew at first, feeding on Always Cooperate, then died out as the programs that hit back took over.":" Always Defect dies out: it earns about 1 a round against anything that hits back, and they earn 3 with each other.";
+    el("eoc-cap2").innerHTML=c;}}
+  function animate(){if(timer)clearInterval(timer);var t=0;drawLines(0);timer=setInterval(function(){t+=2;if(t>=40){t=40;clearInterval(timer);timer=null;}try{drawLines(t);}catch(e){clearInterval(timer);timer=null;}},35);}
+  function useSample(why){room={A:SAMPLE.A,B:SAMPLE.B,C:SAMPLE.C,D:SAMPLE.D};sample="Example room ("+why+"):";}
+  function render(){try{roomLine();if(vis("eoc-step-score"))drawBars();if(vis("eoc-step-evolve"))animate();}catch(e){}}
+  function vis(id){var e=el(id);return !!(e&&e.classList.contains("visible"));}
+  function load(then){if(room){then();return;}if(busy)return;busy=true;
+   try{lget("poll_votes?poll_id=eq."+PID+"&select=choice,voter_id,created_at&order=created_at.asc,voter_id.asc"+(window.Poll&&Poll.q?Poll.q():"")+win())
+    .then(function(r){if(!r.ok)throw new Error("get "+r.status);return r.json();})
+    .then(function(rows){var last={},n={A:0,B:0,C:0,D:0};(rows||[]).forEach(function(r,i){var c=String(r.choice||"").toUpperCase();if(!(c in n))return;last[r.voter_id||("row"+i)]=c;});
+      for(var v in last)n[last[v]]++;if(tot(n)<8)useSample("fewer than 8 votes");else{room=n;sample="";}busy=false;then();})
+    .catch(function(){useSample("the votes did not load");busy=false;then();});}catch(e){useSample("the votes did not load");busy=false;then();}}
+  function here(){var c=window.Reveal&&Reveal.getCurrentSlide&&Reveal.getCurrentSlide();return !!(c&&c.id==="eoc-room");}
+  function check(){if(here()&&(vis("eoc-step-score")||vis("eoc-step-evolve")))load(render);}
+  try{if(window.Reveal&&Reveal.on){
+   Reveal.on("fragmentshown",function(ev){var fs=ev.fragments||[ev.fragment];for(var i=0;i<fs.length;i++){if(fs[i]&&(fs[i].id==="eoc-step-score"||fs[i].id==="eoc-step-evolve")){load(render);return;}}});
+   Reveal.on("slidechanged",function(){room=null;check();});Reveal.on("ready",check);}}catch(e){}
  })();
 </script>
 </body>

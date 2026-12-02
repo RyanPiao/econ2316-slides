@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=97ce7a9ea7396228b576fd4dd9216b60">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=f403ef710cec0cda02c7d0fcdfb4397a">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Game Theory &mdash; ECON 2316 Ch 14</title>
@@ -2893,6 +2893,7 @@
 <section id="cashbox-play">
  <span data-poll-voting data-poll-id="ch14-econ2316-cashbox" style="display:none"></span>
   <h2><i class="fa-solid fa-box-open" onclick="cbAdmin()" title="Instructor panel" style="color:#6B8BA4; cursor:pointer;"></i> Cash in a Box</h2>
+  <div id="cb-inst-bar" style="display:none; position:absolute; top:22px; right:50px; z-index:30; align-items:center; gap:10px; background:#fff; border:2px solid #6B8BA4; border-radius:10px; padding:5px 8px 5px 12px; box-shadow:0 2px 10px rgba(0,0,0,.12);"><span id="cb-inst-info" style="font-size:11pt; color:var(--muted-color);">&mdash;</span><button onclick="cbStart()" style="font-family:inherit; font-size:12pt; font-weight:800; padding:6px 14px; border-radius:8px; border:none; cursor:pointer; color:#fff; background:#6B8BA4;">Pair &amp; Start</button></div>
   <div style="display:grid; grid-template-columns:1.12fr 0.88fr; gap:22px; align-items:start;">
    <div>
     <div style="display:grid; grid-template-columns:1fr 18px 1fr 18px 1fr; gap:4px; margin-bottom:9px;">
@@ -3802,6 +3803,7 @@
   if(msg)msg.innerHTML='&#9989; <b>'+ini+'</b> &mdash; you&rsquo;re in. Wait for the deal.';
   if(!isLocal)post('J|'+ini).catch(function(){});
  };
+ (function(){var q=location.search,rcv=/[?&]receiver(&|$)/.test(q),cur=rcv&&/postMessageEvents=true/.test(q),proj=/[?&]presenter(&|=|$)/.test(q)&&!rcv;if(proj||cur||/[?&]instructor(&|=|$)/.test(q)){var b=$('cb-inst-bar');if(b)b.style.display='flex';}})();
  window.cbStart=function(){
   rows().then(function(rs){
    if(rs.some(function(r){return (r.choice||'')[0]==='S';})){ if(!confirm('A game is already running. Start a new pairing anyway?'))return; }
@@ -3874,6 +3876,7 @@
    var n=rs.filter(function(r){return (r.choice||'')[0]==='J';}).length;
    var c1=$('cb-counter'); if(c1)c1.innerHTML='<i class="fa-solid fa-users" style="color:var(--secondary-color);"></i> '+n+' joined';
    var ai=$('cb-admin-info'); if(ai)ai.innerHTML='<b>'+n+'</b> joined &middot; '+(rs.some(function(r){return (r.choice||'')[0]==='S';})?'game running':'not started');
+   var ib=$('cb-inst-info'); if(ib&&ai)ib.innerHTML=ai.innerHTML;
    var st=null; rs.forEach(function(r){if((r.choice||'')[0]==='S')st=r.choice.slice(2);});
    if(!st||!$('cb-card'))return;
    if(!seenStart){seenStart=true; deadline=Date.now()+60000;}

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=e8d7f8b7de9b48c61469229e31a15333">
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=e0cbc1e53ca721884a079399ef376344">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Decisions Under Uncertainty &mdash; ECON 2316 Ch 15</title>
@@ -81,6 +81,7 @@
 
 <section id="learning-objectives" style="padding: 40px 50px;">
   <h2><i class="fa-solid fa-bullseye" style="color: var(--accent-color);"></i> Learning Objectives</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What should you be able to do by the end of class?</p>
   <p style="font-size: 13pt; color: var(--muted-color); margin-bottom: 14px;">
     By the end of class today, you will be able to&hellip;
   </p>
@@ -110,6 +111,7 @@
 
 <section id="bridge">
   <h2><i class="fa-solid fa-arrow-right-arrow-left" style="color: var(--secondary-color);"></i> From Strategy Between Players to Risk Within One</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What changes when the uncertainty comes from nature, not from a rival?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
     <div style="background: #f8f6f3; border-radius: 10px; padding: 18px 22px; border-left: 4px solid var(--secondary-color);">
       <p style="font-size: 13pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin: 0;">Part IV &mdash; what we closed</p>
@@ -135,21 +137,22 @@
 
 <section id="opener">
   <h2><i class="fa-solid fa-laptop-medical" style="color: var(--accent-color);"></i> Maya and the 2026 ACA Marketplace</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Why would anyone pay more than twice the expected loss for insurance?</p>
   <div style="display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: start;">
     <div>
       <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 8px;">A 32-year-old freelance designer &mdash; the same Maya from Chapter 1 &mdash; earns about \$60,000, has no employer plan, and is in good health. The marketplace offers a Silver plan at a net premium of <strong>\$498/month</strong> after her tax credit: \$5,976 per year.</p>
       <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 8px;">Her expected medical loss is small &mdash; roughly a <strong>5% chance of a \$50,000 event</strong>, an expected loss near \$2,500/year. The premium is more than <em>twice</em> the expected loss.</p>
-      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0;">A risk-neutral agent who compares dollar averages would <strong>refuse</strong>. Yet buying coverage is, for most people, the rational choice. <em>Why?</em></p>
+      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0;">Someone who cares only about the dollar average (a <em>risk-neutral</em> person) would <strong>refuse</strong>. Yet many people buy. Can that be rational? <em>Why?</em></p>
     </div>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: start;">
-      <div class="stat-card"><p class="num">\$60K</p><p class="lbl">income &mdash; ~383% of FPL</p></div>
+      <div class="stat-card"><p class="num">\$60K</p><p class="lbl">income &mdash; ~383% of the federal poverty line</p></div>
       <div class="stat-card rose"><p class="num">5%</p><p class="lbl">chance of a \$50K event</p></div>
       <div class="stat-card sage"><p class="num">\$2,500</p><p class="lbl">expected loss / year</p></div>
       <div class="stat-card accent"><p class="num">\$5,976</p><p class="lbl">annual net premium</p></div>
     </div>
   </div>
-  <div class="key-result" style="margin-top: 12px;">
-    <p style="margin: 0; font-size: 12.5pt;">The earlier chapters cannot answer Maya. Ch 4's deterministic preferences say nothing about uncertainty over wealth; Ch 14's games are about rivals, not lotteries. We need new machinery: value a risky prospect by the <strong>expected utility</strong> of a concave function on wealth. By the end of class, Mossin's theorem will tell us <em>exactly</em> when full coverage is rational.</p>
+  <div class="key-result fragment fade-up" style="margin-top: 12px;">
+    <p style="margin: 0; font-size: 12.5pt;">The earlier chapters cannot answer Maya. Ch 4's deterministic preferences say nothing about uncertainty over wealth; Ch 14's games are about rivals, not lotteries. We need new machinery: value a risky prospect by the <strong>expected utility</strong> of a <em>concave</em> function on wealth (one that bends down: each extra dollar adds a little less). By the end of class, Mossin's theorem will tell us <em>exactly</em> when full coverage is rational.</p>
   </div>
 </section>
 
@@ -161,15 +164,16 @@
 
 <section id="lottery-def">
   <h2><i class="fa-solid fa-dice" style="color: var(--accent-color);"></i> A Lottery Is States, Payoffs, and Probabilities</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How do we write down a risky prospect, and what does its average miss?</p>
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div>
-      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">A <strong>lottery</strong> lists state-contingent payoffs and their probabilities:</p>
+      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">A <strong>lottery</strong> lists the possible outcomes (<em>states</em>), the payoff in each, and the chance of each:</p>
       <p style="font-size: 12pt; text-align: center; margin: 6px 0;">\(L = (x_1, \pi_1;\ x_2, \pi_2;\ \ldots;\ x_n, \pi_n)\)</p>
       <p style="font-size: 12pt; line-height: 1.45; margin: 0 0 7px;">with \(\pi_i \geq 0\) and \(\sum_i \pi_i = 1\). The <strong>expected value</strong> is the probability-weighted average payoff:</p>
       <div class="key-result" style="margin: 6px 0;">
         <p style="margin: 0; font-size: 13pt; text-align: center;">\(E[L] = \sum_{i=1}^n \pi_i\, x_i\)</p>
       </div>
-      <p style="font-size: 12pt; line-height: 1.45; margin: 7px 0 0;">A fair coin paying \$50 or \$150 has \(E = \$100\). A 1-in-100 hospitalization costing \$50,000 has \(E[\text{loss}] = \$500\).</p>
+      <svg viewBox="0 0 470 118" style="width:100%;height:auto;max-height:118px;display:block;margin:6px 0 0;" role="img" aria-label="Two lotteries drawn as trees"><text x="0" y="14" font-size="12" font-weight="700" fill="#2b2b2b">Fair coin</text><circle cx="10" cy="58" r="6" fill="#2b2b2b"/><line x1="16" y1="58" x2="92" y2="34" stroke="#10b981" stroke-width="2"/><text x="46" y="40" font-size="11" fill="#6b7280" text-anchor="middle">&#189;</text><text x="98" y="38" font-size="12" font-weight="700" fill="#10b981">$150</text><line x1="16" y1="58" x2="92" y2="82" stroke="#ef4444" stroke-width="2"/><text x="46" y="84" font-size="11" fill="#6b7280" text-anchor="middle">&#189;</text><text x="98" y="86" font-size="12" font-weight="700" fill="#ef4444">$50</text><text x="0" y="112" font-size="12" fill="#2b2b2b">E = &#189;&#183;150 + &#189;&#183;50 = $100</text><text x="250" y="14" font-size="12" font-weight="700" fill="#2b2b2b">Hospital stay</text><circle cx="260" cy="58" r="6" fill="#2b2b2b"/><line x1="266" y1="58" x2="342" y2="34" stroke="#10b981" stroke-width="2"/><text x="296" y="40" font-size="11" fill="#6b7280" text-anchor="middle">0.99</text><text x="348" y="38" font-size="12" font-weight="700" fill="#10b981">no bill</text><line x1="266" y1="58" x2="342" y2="82" stroke="#ef4444" stroke-width="2"/><text x="296" y="84" font-size="11" fill="#6b7280" text-anchor="middle">0.01</text><text x="348" y="86" font-size="12" font-weight="700" fill="#ef4444">&#8722;$50,000</text><text x="250" y="112" font-size="12" fill="#2b2b2b">E[loss] = 0.01 &#215; 50,000 = $500</text></svg>
     </div>
     <div style="background: #fef2f2; border-left: 4px solid var(--danger-color); border-radius: 6px; padding: 13px 18px;">
       <p style="margin: 0 0 5px; font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-triangle-exclamation"></i> Heads Up 15.1 &mdash; \(\pi_i\) is a probability, not a profit</p>
@@ -184,6 +188,7 @@
 
 <section id="walkthrough-15-1">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.1 &mdash; A Three-State Health-Shock Lottery</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What is Maya&rsquo;s expected loss, and which state drives it?</p>
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div>
       <div style="background: rgba(196, 123, 90, 0.10); border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 8px 15px; margin: 0 0 9px;">
@@ -196,6 +201,7 @@
         <tr><td>Major</td><td>0.02</td><td>\$50,000</td><td class="hi">\$1,000</td></tr>
       </table>
       <p class="fragment fade-up" data-fragment-index="1" style="font-size: 12pt; line-height: 1.45; margin: 9px 0 0;">Check \(\sum \pi_i = 1\). Then \(E[\text{loss}] = 0 + 480 + 1{,}000 = \) <strong>\$1,480 / year</strong>.</p>
+      <div class="fragment fade-up" data-fragment-index="1" style="margin: 6px 0 0;"><svg viewBox="0 0 520 74" style="width:100%;height:auto;max-height:74px;display:block;" role="img" aria-label="Expected loss of $1,480: $480 from the moderate state and $1,000 from the major state"><rect x="10.0" y="8" width="162.2" height="30" rx="3" fill="#d97706" opacity="0.85"/><text x="91.1" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">$480</text><text x="91.1" y="56" text-anchor="middle" font-size="12" fill="#2b2b2b">Moderate (32%)</text><rect x="172.2" y="8" width="337.8" height="30" rx="3" fill="#ef4444" opacity="0.85"/><text x="341.1" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">$1,000</text><text x="341.1" y="56" text-anchor="middle" font-size="12" fill="#2b2b2b">Major (68%)</text><text x="510" y="70" text-anchor="end" font-size="12" font-weight="700" fill="#2b2b2b">Total $1,480 a year</text></svg></div>
     </div>
     <div>
       <div style="background: #eef2f0; border-left: 4px solid var(--secondary-color); border-radius: 6px; padding: 13px 18px; margin: 0 0 10px;">
@@ -203,29 +209,34 @@
         <p style="margin: 0; font-size: 12pt; line-height: 1.5;">Principles computed expected value for simple gambles &mdash; a fair coin, a Take-5 ticket, a \$1,200 premium against an \$800 expected loss &mdash; and called the willingness to overpay <strong>risk aversion</strong>. This chapter makes it a property of the <em>utility function</em>.</p>
       </div>
       <div class="key-result fragment fade-up" data-fragment-index="2" style="margin: 0;">
-        <p style="margin: 0; font-size: 12pt;"><strong>Takeaway.</strong> \$1,480 is the <em>actuarially fair</em> price of full coverage &mdash; the rare-but-large state drives it (\$1,000 of \$1,480 from a 2% event). A risk-averse Maya will happily pay <em>more</em> than \$1,480; &sect;15.6 says exactly how much.</p>
+        <p style="margin: 0; font-size: 12pt;"><strong>Takeaway.</strong> (A finer three-state picture; the opener and the polls use the one-event model, 5% of \$50,000 = \$2,500.) \$1,480 is the <em>actuarially fair</em> price of full coverage (a price equal to the expected loss, so the insurer breaks even on average) &mdash; the rare-but-large state drives it (\$1,000 of \$1,480 from a 2% event). A risk-averse Maya will happily pay <em>more</em> than \$1,480; her <strong>risk premium</strong> (the most she would pay above the expected loss) says how much.</p>
       </div>
     </div>
   </div>
 </section>
 
 <section>
-  <section id="poll-1-question">
+<section id="poll-1-question">
     <h2><i class="fa-solid fa-chart-bar" style="color: var(--accent-color);"></i> Poll #1 &mdash; Is Maya Irrational to Insure?</h2>
-    <div style="background: #f8f6f3; border-radius: 10px; padding: 18px 22px;">
-      <p style="font-size: 15pt; line-height: 1.7;">
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Can paying more than the expected loss ever be rational?</p>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 10px 18px;">
+      <p style="font-size: 14pt; line-height: 1.55; margin: 0;">
         Maya faces a 5% chance of a \$50,000 loss &mdash; an expected loss of about \$2,500. The ACA plan costs <strong>\$5,976/year</strong>, more than <strong>twice</strong> the expected loss. Is buying it irrational?
-      </p>
+       <span class="timer-badge" style="font-size: 11pt; margin-left: 8px;"><i class="fa-solid fa-clock"></i> 45 sec to vote</span></p>
     </div>
-    <div class="poll-grid" data-poll-id="ch15-econ2316-poll-1" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; font-size: 14pt;">
-      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Yes &mdash; she pays 2&times; the expected loss</div>
-      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) No &mdash; risk aversion makes paying above expected loss rational</div>
-      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) Only if she is unhealthy</div>
-      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) Impossible to say without more data</div>
+    <div class="poll-grid" data-poll-id="ch15-econ2316-poll-1" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; font-size: 13.5pt;">
+      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Yes &mdash; she pays 2&times; the expected loss</div>
+      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) No &mdash; enough risk aversion can make it rational</div>
+      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) Only if she is unhealthy</div>
+      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) Impossible to say without more data</div>
     </div>
-    <p style="text-align: center; margin-top: 14px;"><span class="timer-badge"><i class="fa-solid fa-clock"></i> 45 sec to vote</span></p>
+    
+    <div class="fragment fade-up" style="margin-top: 8px;">
+      <div class="poll-results-chart" data-poll-id="ch15-econ2316-poll-1" style="display:flex; gap:20px; align-items:flex-end; justify-content:center; height:54px; margin:0 300px 16px;"></div>
+      <div class="key-result" style="margin: 0; padding: 8px 16px;"><p style="margin: 0; font-size: 12.5pt;"><strong>B.</strong> A dollar lost after a medical bill hurts more than a dollar saved in a good year, so evening out wealth is worth paying for, up to the <strong>risk premium</strong> (the most she would pay above the expected loss). A compares averages: risk neutrality. &ldquo;Enough&rdquo; matters: with \(u=\ln W\) she would pay at most about \$5,142, not \$5,976.</p></div>
+    </div>
   </section>
-  <section data-poll-results="ch15-econ2316-poll-1" id="poll-1-reveal" style="display: flex; flex-direction: column;">
+<section data-visibility="hidden" data-poll-results="ch15-econ2316-poll-1" id="poll-1-reveal" style="display: flex; flex-direction: column;">
     <h2><i class="fa-solid fa-check-circle" style="color: var(--success-color);"></i> Answer: B &mdash; Risk Aversion Can Make It Rational</h2>
     <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
       <div class="poll-results-chart" data-poll-id="ch15-econ2316-poll-1" style="display: flex; gap: 20px; align-items: flex-end; justify-content: center; height: 130px; margin: 12px 60px;"></div>
@@ -247,15 +258,16 @@
 
 <section id="eu-def">
   <h2><i class="fa-solid fa-layer-group" style="color: var(--accent-color);"></i> Expected Utility and Four Axioms</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> If not by the average payoff, how do we rank risky prospects?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
     <div>
-      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">For an agent with <strong>Bernoulli utility</strong> \(u\) on wealth, the expected utility of a lottery is</p>
+      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">For an agent with <strong>Bernoulli utility</strong> \(u\) on wealth (how much a sure amount of wealth is worth to her), the expected utility of a lottery is</p>
       <div class="key-result" style="margin: 6px 0;">
         <p style="margin: 0; font-size: 13pt; text-align: center;">\(EU[L] = \sum_{i=1}^n \pi_i\, u(x_i)\)</p>
       </div>
       <p style="font-size: 12pt; line-height: 1.45; margin: 7px 0 0;">The agent ranks lotteries by \(EU\). Named for Daniel <strong>Bernoulli</strong> (1738), who used \(\ln W\) to resolve the St. Petersburg paradox &mdash; the fair price reflects expected <em>utility</em>, not expected payoff.</p>
       <div style="background: rgba(107,139,164,0.10); border-left: 4px solid var(--secondary-color); border-radius: 6px; padding: 8px 14px; margin-top: 9px;">
-        <p style="margin: 0; font-size: 11.5pt; line-height: 1.4;">\(u\) is unique up to a positive affine transform \(\tilde u = a + bu\) (\(b&gt;0\)): the <em>level</em> of utility is meaningless &mdash; only its <strong>shape</strong> matters.</p>
+        <p style="margin: 0; font-size: 11.5pt; line-height: 1.4;">\(u\) is unique up to a positive affine transform \(\tilde u = a + bu\) (\(b&gt;0\); multiply by a positive number and add a constant): the <em>level</em> of utility is meaningless &mdash; only its <strong>shape</strong> matters.</p>
       </div>
     </div>
     <div>
@@ -271,28 +283,49 @@
   </div>
 </section>
 
+<section>
 <section id="walkthrough-15-2">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.2 &mdash; Three Agents, One Lottery</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Same average payoff: why do three people choose differently?</p>
   <div style="background: rgba(196, 123, 90, 0.10); border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 9px 16px; margin: 0 0 10px;">
     <p style="margin: 0; font-size: 12pt; line-height: 1.5;"><strong>Problem.</strong> A lottery pays \$0 or \$100, each with probability \(\tfrac12\), so \(E[L] = \$50\). Compare each agent's \(EU[L]\) to the sure \(u(50)\).</p>
   </div>
+  <p style="font-size: 10.5pt; color: var(--muted-color); margin: 0 0 4px; text-align: center;"><span style="color:#2563eb;font-weight:700;">Blue dot</span> = utility of the sure \$50 &nbsp;&middot;&nbsp; <span style="color:#ef4444;font-weight:700;">red dot</span> = average utility of the coin flip (middle of the dashed chord)</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px;">
     <div style="background: #f0f5f8; border-radius: 8px; padding: 11px 16px; border-left: 4px solid var(--secondary-color);">
       <p style="font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin: 0;">Risk-neutral &mdash; \(u=W\)</p>
+      <svg viewBox="0 0 210 120" style="width:100%;height:auto;max-height:120px;display:block;margin:4px 0 2px;"><line x1="14" y1="104" x2="200" y2="104" stroke="#9ca3af" stroke-width="1"/><polyline points="14.0,104.0 17.7,102.1 21.4,100.2 25.2,98.4 28.9,96.5 32.6,94.6 36.3,92.7 40.0,90.8 43.8,89.0 47.5,87.1 51.2,85.2 54.9,83.3 58.6,81.4 62.4,79.6 66.1,77.7 69.8,75.8 73.5,73.9 77.2,72.0 81.0,70.2 84.7,68.3 88.4,66.4 92.1,64.5 95.8,62.6 99.6,60.8 103.3,58.9 107.0,57.0 110.7,55.1 114.4,53.2 118.2,51.4 121.9,49.5 125.6,47.6 129.3,45.7 133.0,43.8 136.8,42.0 140.5,40.1 144.2,38.2 147.9,36.3 151.6,34.4 155.4,32.6 159.1,30.7 162.8,28.8 166.5,26.9 170.2,25.0 174.0,23.2 177.7,21.3 181.4,19.4 185.1,17.5 188.8,15.6 192.6,13.8 196.3,11.9 200.0,10.0" fill="none" stroke="#2563eb" stroke-width="2.5"/><line x1="14.0" y1="104.0" x2="200.0" y2="10.0" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="5 4"/><line x1="107.0" y1="104" x2="107.0" y2="57.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="2 3"/><circle cx="107.0" cy="57.0" r="5" fill="#2563eb"/><circle cx="107.0" cy="57.0" r="5" fill="#ef4444"/><text x="14.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">0</text><text x="107.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">50</text><text x="200.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">100</text></svg>
       <p class="fragment fade-up" data-fragment-index="1" style="font-size: 12pt; line-height: 1.5; margin: 6px 0 0;">\(EU = \tfrac12(0)+\tfrac12(100) = 50\); \(u(50)=50\). <strong>Indifferent.</strong></p>
     </div>
     <div style="background: #f8f6f3; border-radius: 8px; padding: 11px 16px; border-left: 4px solid var(--success-color);">
       <p style="font-size: 11pt; color: var(--success-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin: 0;">Risk-averse &mdash; \(u=\sqrt{W}\)</p>
+      <svg viewBox="0 0 210 120" style="width:100%;height:auto;max-height:120px;display:block;margin:4px 0 2px;"><line x1="14" y1="104" x2="200" y2="104" stroke="#9ca3af" stroke-width="1"/><polyline points="14.0,104.0 17.7,90.7 21.4,85.2 25.2,81.0 28.9,77.4 32.6,74.3 36.3,71.4 40.0,68.8 43.8,66.4 47.5,64.1 51.2,62.0 54.9,59.9 58.6,57.9 62.4,56.1 66.1,54.3 69.8,52.5 73.5,50.8 77.2,49.2 81.0,47.6 84.7,46.1 88.4,44.5 92.1,43.1 95.8,41.6 99.6,40.2 103.3,38.9 107.0,37.5 110.7,36.2 114.4,34.9 118.2,33.7 121.9,32.4 125.6,31.2 129.3,30.0 133.0,28.8 136.8,27.6 140.5,26.5 144.2,25.4 147.9,24.2 151.6,23.1 155.4,22.1 159.1,21.0 162.8,19.9 166.5,18.9 170.2,17.8 174.0,16.8 177.7,15.8 181.4,14.8 185.1,13.8 188.8,12.9 192.6,11.9 196.3,10.9 200.0,10.0" fill="none" stroke="#2563eb" stroke-width="2.5"/><line x1="14.0" y1="104.0" x2="200.0" y2="10.0" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="5 4"/><line x1="107.0" y1="104" x2="107.0" y2="37.5" stroke="#d1d5db" stroke-width="1" stroke-dasharray="2 3"/><circle cx="107.0" cy="37.5" r="5" fill="#2563eb"/><circle cx="107.0" cy="57.0" r="5" fill="#ef4444"/><text x="14.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">0</text><text x="107.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">50</text><text x="200.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">100</text></svg>
       <p class="fragment fade-up" data-fragment-index="2" style="font-size: 12pt; line-height: 1.5; margin: 6px 0 0;">\(EU = \tfrac12(0)+\tfrac12(10) = 5\); \(u(50)=\sqrt{50}\approx 7.07\). \(5 &lt; 7.07\) &rarr; <strong>takes the sure \$50.</strong></p>
     </div>
     <div style="background: #fef2f2; border-radius: 8px; padding: 11px 16px; border-left: 4px solid var(--danger-color);">
       <p style="font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin: 0;">Risk-loving &mdash; \(u=W^2\)</p>
+      <svg viewBox="0 0 210 120" style="width:100%;height:auto;max-height:120px;display:block;margin:4px 0 2px;"><line x1="14" y1="104" x2="200" y2="104" stroke="#9ca3af" stroke-width="1"/><polyline points="14.0,104.0 17.7,104.0 21.4,103.8 25.2,103.7 28.9,103.4 32.6,103.1 36.3,102.6 40.0,102.2 43.8,101.6 47.5,101.0 51.2,100.2 54.9,99.5 58.6,98.6 62.4,97.6 66.1,96.6 69.8,95.5 73.5,94.4 77.2,93.1 81.0,91.8 84.7,90.4 88.4,89.0 92.1,87.4 95.8,85.8 99.6,84.1 103.3,82.3 107.0,80.5 110.7,78.6 114.4,76.6 118.2,74.5 121.9,72.4 125.6,70.2 129.3,67.9 133.0,65.5 136.8,63.1 140.5,60.5 144.2,57.9 147.9,55.3 151.6,52.5 155.4,49.7 159.1,46.8 162.8,43.8 166.5,40.8 170.2,37.7 174.0,34.5 177.7,31.2 181.4,27.9 185.1,24.4 188.8,20.9 192.6,17.4 196.3,13.7 200.0,10.0" fill="none" stroke="#2563eb" stroke-width="2.5"/><line x1="14.0" y1="104.0" x2="200.0" y2="10.0" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="5 4"/><line x1="107.0" y1="104" x2="107.0" y2="57.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="2 3"/><circle cx="107.0" cy="80.5" r="5" fill="#2563eb"/><circle cx="107.0" cy="57.0" r="5" fill="#ef4444"/><text x="14.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">0</text><text x="107.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">50</text><text x="200.0" y="118" text-anchor="middle" font-size="10" fill="#6b7280">100</text></svg>
       <p class="fragment fade-up" data-fragment-index="3" style="font-size: 12pt; line-height: 1.5; margin: 6px 0 0;">\(EU = \tfrac12(0)+\tfrac12(10{,}000) = 5{,}000\); \(u(50)=2{,}500\). \(5{,}000 &gt; 2{,}500\) &rarr; <strong>takes the lottery.</strong></p>
     </div>
   </div>
   <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top: 12px; padding: 9px 16px;">
     <p style="margin: 0; font-size: 12.5pt;"><strong>Takeaway.</strong> Same \$50 expected payoff for all three. They differ only in <em>how utility scales with wealth</em>. <strong>Concave \(u\) = risk-averse</strong> (averaging utilities falls below the utility of average wealth); <strong>convex = risk-loving</strong>; <strong>linear = risk-neutral</strong>. Risk attitude is encoded entirely in the shape of \(u\).</p>
   </div>
+</section>
+
+<section id="ce-guess">
+  <h2><i class="fa-solid fa-hand-holding-dollar" style="color: var(--accent-color);"></i> Your Price for a Coin Flip</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Which of the three people on the last slide are you?</p>
+  <div style="background: #f8f6f3; border-radius: 10px; padding: 12px 20px;">
+    <p style="font-size: 14.5pt; line-height: 1.55; margin: 0;">A fair coin decides <em>all</em> the money you will have: heads <strong>\$150</strong>, tails <strong>\$50</strong>. Its average (expected value) is <strong>\$100</strong>.</p>
+    <p style="font-size: 14.5pt; line-height: 1.55; margin: 6px 0 0;">What is the <strong>smallest sure amount</strong> you would take instead of flipping? Type it in dollars.</p>
+  </div>
+  <div class="poll-number" data-poll-id="ch15-econ2316-poll-ce-guess" data-poll-voting data-min="0" data-max="150" data-step="1" data-unit="dollars" style="margin-top: 10px;"></div>
+  <div class="fragment fade-up">
+    <div class="poll-number-results" data-poll-id="ch15-econ2316-poll-ce-guess" data-min="0" data-max="150" data-unit="dollars" data-ref="100" data-ref-label="Expected value: 100" data-waiting="Waiting for the room&rsquo;s numbers."></div>
+    <div class="key-result" style="margin: 6px 0 0; padding: 8px 16px;"><p style="margin: 0; font-size: 12.5pt;">Your number is your <strong>certainty equivalent</strong>: the sure amount worth as much to you as the gamble. Below \$100, you are risk-averse, and the gap to \$100 is your <strong>risk premium</strong>. On slide 14, log utility answers the same question: <strong>\$86.60</strong>.</p></div>
+  </div>
+</section>
 </section>
 
 <section class="section-divider" data-state="is-section-divider" id="div-jensen">
@@ -303,6 +336,7 @@
 
 <section id="cc-15-1">
   <h2><i class="fa-solid fa-square-root-variable" style="color: var(--secondary-color);"></i> Calculus Corner 15.1 &mdash; Jensen's Inequality</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Why does a utility curve that bends down mean disliking risk?</p>
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div>
       <p style="font-size: 12pt; line-height: 1.45; margin: 0 0 5px;"><strong>Result.</strong> For concave \(u\) and any random wealth \(W\),</p>
@@ -316,14 +350,20 @@
       <p style="font-size: 11pt; line-height: 1.4; margin: 8px 0 0; color: var(--muted-color);"><strong>Equivalence:</strong> \(u\) is concave \(\Longleftrightarrow\) the agent is risk-averse. Concavity is <em>necessary and sufficient</em>.</p>
     </div>
     <div style="text-align: center;">
-      <img class="figure" alt="Concave log-utility curve with a chord through the endpoints W=50 and W=150; the expected utility EU sits on the chord at W=100 (below the curve), the utility of expected wealth u(EW) sits on the curve above it, and the vertical gap is the risk premium in utils" src="figures/figure-15-2-concave-utility-eu-vs-uev.png" style="max-height: 300px;">
-      <p style="font-size: 10.5pt; color: var(--muted-color); margin-top: 4px;">Chord below curve: \(EU \approx 4.461 &lt; u(E[W]) \approx 4.605\). The gap <em>is</em> risk aversion.</p>
+      <div class="iv-card" style="padding: 6px 12px 8px;">
+        <svg id="jz-svg" viewBox="0 0 460 270" style="width:100%; height:auto; max-height:262px; display:block;"></svg>
+        <label class="iv-label" style="font-size:11pt;">Chance of the \$150 outcome <span class="iv-readout" id="jz-pRead">50%</span></label>
+        <input type="range" class="iv-slider" id="jz-p" min="0" max="100" step="1" value="50" style="width:100%;">
+        <div id="jz-read" style="font-size:11pt; font-weight:700; margin-top:4px; text-align:center;"></div>
+      </div>
+      <p style="font-size: 10.5pt; color: var(--muted-color); margin-top: 4px;">\(u=\ln W\), outcomes \$50 or \$150. Red: average utility, on the chord. Blue: utility of the average, on the curve. Red is always below blue unless there is no risk.</p>
     </div>
   </div>
 </section>
 
 <section id="walkthrough-15-3">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.3 &mdash; Log-Utility Certainty Equivalent</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What sure amount is the coin flip worth to someone with log utility?</p>
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div>
       <div style="background: rgba(196, 123, 90, 0.10); border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 8px 15px; margin: 0 0 9px;">
@@ -331,21 +371,22 @@
       </div>
       <p class="fragment fade-up" data-fragment-index="1" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>1.</strong> \(E[W] = \tfrac12(50)+\tfrac12(150) = 100\).</p>
       <p class="fragment fade-up" data-fragment-index="2" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>2.</strong> \(EU = \tfrac12\ln 50 + \tfrac12\ln 150 = \tfrac12\ln 7{,}500 \approx 4.461\).</p>
-      <p class="fragment fade-up" data-fragment-index="3" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>3.</strong> \(CE = e^{EU} = \sqrt{7{,}500} = 50\sqrt{3} \approx \$86.60\).</p>
+      <p class="fragment fade-up" data-fragment-index="3" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>3.</strong> \(CE = e^{EU} = \sqrt{7{,}500} = 50\sqrt{3} \approx \$86.60\).<span style="display:block;font-size: 11pt; color: var(--muted-color); margin: 4px 0 0; line-height: 1.4;"><strong>In plain words:</strong> the certainty equivalent (CE) is the sure amount she values exactly as much as the gamble; slide 18 names it formally.</span></p>
       <div class="key-result fragment fade-up" data-fragment-index="4" style="margin: 6px 0 0;">
         <p style="margin: 0; font-size: 12pt;"><strong>4.</strong> \(\rho = E[W] - CE = 100 - 86.60 \approx \$13.40\).</p>
       </div>
       <p class="fragment fade-up" data-fragment-index="5" style="font-size: 11.5pt; line-height: 1.4; margin: 8px 0 0; color: var(--muted-color);">Under log utility, the \(CE\) is the <strong>geometric mean</strong> \(\sqrt{W_L W_H}\), always below the arithmetic mean &mdash; the gap is \(\rho\).</p>
     </div>
     <div style="text-align: center;">
-      <img class="figure" alt="Jensen's inequality with u(W)=sqrt(W): four lottery outcomes on the concave curve, their utility average (red centroid) sits strictly below the utility of average wealth (green dot) at W=7.5" src="figures/figure-15-7-jensen-inequality.png" style="max-height: 270px;">
-      <p style="font-size: 10.5pt; color: var(--muted-color); margin-top: 4px;">Jensen again: \(E[u(W)] = 2.5 &lt; u(E[W]) = 2.739\).</p>
+      <svg viewBox="0 0 460 300" style="width:100%;height:auto;max-height:290px;display:block;" role="img" aria-label="Log utility: chord midpoint 4.461 below ln 100; certainty equivalent $86.60; risk premium $13.40"><line x1="46" y1="262" x2="446" y2="262" stroke="#9ca3af"/><line x1="46" y1="16" x2="46" y2="262" stroke="#9ca3af"/><text x="446" y="296" text-anchor="end" font-size="12" fill="#6b7280">wealth W</text><text x="40" y="20" text-anchor="end" font-size="12" fill="#6b7280">u</text><polyline points="46.0,262.0 51.7,252.8 57.4,244.2 63.1,236.1 68.9,228.5 74.6,221.2 80.3,214.3 86.0,207.7 91.7,201.4 97.4,195.3 103.1,189.6 108.9,184.0 114.6,178.6 120.3,173.5 126.0,168.5 131.7,163.7 137.4,159.0 143.1,154.5 148.9,150.2 154.6,145.9 160.3,141.8 166.0,137.8 171.7,134.0 177.4,130.2 183.1,126.5 188.9,122.9 194.6,119.4 200.3,116.0 206.0,112.6 211.7,109.4 217.4,106.2 223.1,103.1 228.9,100.0 234.6,97.0 240.3,94.1 246.0,91.3 251.7,88.4 257.4,85.7 263.1,83.0 268.9,80.3 274.6,77.7 280.3,75.2 286.0,72.7 291.7,70.2 297.4,67.8 303.1,65.4 308.9,63.1 314.6,60.7 320.3,58.5 326.0,56.2 331.7,54.0 337.4,51.9 343.1,49.7 348.9,47.6 354.6,45.6 360.3,43.5 366.0,41.5 371.7,39.5 377.4,37.6 383.1,35.7 388.9,33.8 394.6,31.9 400.3,30.0 406.0,28.2 411.7,26.4 417.4,24.6 423.1,22.8 428.9,21.1 434.6,19.4 440.3,17.7 446.0,16.0" fill="none" stroke="#2563eb" stroke-width="3"/><text x="417.4" y="14.6" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">u = ln W</text><line x1="103.1" y1="189.6" x2="388.9" y2="33.8" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4"/><circle cx="103.1" cy="189.6" r="5" fill="#2563eb"/><circle cx="388.9" cy="33.8" r="5" fill="#2563eb"/><g class="fragment fade-in" data-fragment-index="2"><circle cx="246.0" cy="111.7" r="6" fill="#ef4444"/><text x="255.0" y="127.7" font-size="12" font-weight="700" fill="#ef4444">EU = 4.461</text><circle cx="246.0" cy="91.3" r="5" fill="none" stroke="#2563eb" stroke-width="2"/><text x="236.0" y="79.3" text-anchor="end" font-size="12" fill="#2563eb">ln 100 = 4.605</text></g><g class="fragment fade-in" data-fragment-index="3"><line x1="207.7" y1="111.7" x2="246.0" y2="111.7" stroke="#10b981" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="207.7" cy="111.7" r="6" fill="#10b981"/><line x1="207.7" y1="111.7" x2="207.7" y2="262" stroke="#10b981" stroke-width="1.2" stroke-dasharray="3 3"/><text x="207.7" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#10b981">CE $86.60</text></g><g class="fragment fade-in" data-fragment-index="4"><line x1="207.7" y1="248" x2="246.0" y2="248" stroke="#ef4444" stroke-width="3"/><text x="226.9" y="242" text-anchor="middle" font-size="12" font-weight="700" fill="#ef4444">&#961; = $13.40</text></g><text x="103.1" y="292" text-anchor="middle" font-size="12" fill="#6b7280">50</text><text x="246.0" y="292" text-anchor="middle" font-size="12" fill="#6b7280">100</text><text x="388.9" y="292" text-anchor="middle" font-size="12" fill="#6b7280">150</text></svg>
+      <p style="font-size: 10.5pt; color: var(--muted-color); margin-top: 4px;">The average of the two utilities (4.461, on the chord) sits below \(\ln 100\) (4.605, on the curve). The sure amount with utility 4.461 is \$86.60.</p>
     </div>
   </div>
 </section>
 
 <section id="walkthrough-15-4">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.4 &mdash; Quadratic-Utility CE</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Does the same recipe work for a different utility function?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start;">
     <div style="background: #f0f5f8; border-radius: 8px; padding: 11px 16px; border-left: 4px solid var(--secondary-color);">
       <p style="font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin: 0;">Problem &amp; solve</p>
@@ -357,7 +398,7 @@
     <div style="background: #fef9f3; border-radius: 8px; padding: 11px 16px; border-left: 4px solid var(--accent-color);">
       <p style="font-size: 11pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin: 0;">Check &amp; compare</p>
       <p class="fragment fade-up" data-fragment-index="4" style="font-size: 12pt; line-height: 1.5; margin: 6px 0 0;">\(\rho = 50 - 49.01 \approx \$0.99\). Check: \(u(49.01) \approx 98.02 - 24.02 = 74.00\) ✓.</p>
-      <p class="fragment fade-up" data-fragment-index="5" style="font-size: 11.5pt; line-height: 1.5; margin: 7px 0 0;">Tiny premium (\$0.99) vs log utility's \$13.40 &mdash; because both the <em>curvature</em> and the <em>spread</em> (\(\pm10\) vs \(\pm50\)) are smaller here.</p>
+      <p class="fragment fade-up" data-fragment-index="5" style="font-size: 11.5pt; line-height: 1.5; margin: 7px 0 0;">Tiny premium (\$0.99) vs log utility's \$13.40 &mdash; because the <em>spread</em> is far smaller (\(\pm10\) vs \(\pm50\)), even though the curvature here is higher.</p>
       <div style="background: #fef2f2; border-left: 4px solid var(--danger-color); border-radius: 6px; padding: 8px 13px; margin-top: 9px;">
         <p style="margin: 0; font-size: 11pt; line-height: 1.4;"><strong>Caveat.</strong> Quadratic utility has a known defect &mdash; <em>increasing</em> absolute risk aversion in wealth (backwards) &mdash; but it gives a clean closed-form, which is why mean-variance analysis uses it.</p>
       </div>
@@ -370,6 +411,7 @@
 
 <section id="rap-explorer">
   <h2><i class="fa-solid fa-sliders" style="color: var(--accent-color);"></i> Drive It: Concavity, the Chord, and the Risk Premium</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How does the risk premium change with the shape of the curve and the size of the gamble?</p>
   <div class="iv-card" style="padding: 8px 18px 10px;">
     <div class="rap-row">
       <button class="rap-preset" data-pre="averse"><i class="fa-solid fa-shield-halved"></i> Risk-averse \(u=\ln W\)</button>
@@ -378,7 +420,7 @@
     </div>
     <div style="text-align:center; margin-bottom:4px;"><span id="rap-banner" style="display:inline-block; font-size:11.5pt; font-weight:700; padding:3px 16px; border-radius:6px;"></span></div>
     <div id="rap-score" style="text-align:center; font-size:12.5pt; font-weight:700; display:flex; flex-wrap:wrap; justify-content:center; gap:3px 16px; margin:0 0 4px; min-height:18px;"></div>
-    <svg id="rap-svg" viewBox="0 0 700 330" preserveAspectRatio="xMidYMid meet" style="width:100%; height:auto; max-height:280px; display:block;"></svg>
+    <svg id="rap-svg" viewBox="0 0 700 330" preserveAspectRatio="xMidYMid meet" style="width:100%; height:auto; max-height:252px; display:block;"></svg>
     <div style="max-width:560px; margin:8px auto 0;"><label class="iv-label">Lottery spread \(\Delta\) around \(W_0=100\) <span class="iv-readout" id="rap-spreadRead">50</span></label><input type="range" class="iv-slider" id="rap-spread" min="0" max="80" step="1" value="50"></div>
     <p style="text-align:center; font-size:11pt; color:var(--muted-color); margin:7px 0 0;">50/50 lottery between \(\$(100-\Delta)\) and \(\$(100+\Delta)\). <span style="color:#2563eb;font-weight:700;">Blue = utility curve</span>, <span style="color:#ef4444;font-weight:700;">red = chord / EU</span>, <span style="color:#10b981;font-weight:700;">green = CE on the wealth axis</span>. The horizontal gap \(E[W]-CE\) is the risk premium \(\rho\).</p>
   </div>
@@ -392,6 +434,7 @@
 
 <section id="ce-rho-def">
   <h2><i class="fa-solid fa-equals" style="color: var(--accent-color);"></i> CE, Risk Premium, and the Insurance Reading</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What is a gamble worth in sure dollars, and what would someone pay to get rid of it?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
     <div>
       <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">The <strong>certainty equivalent</strong> of a lottery is the sure payoff with the same utility:</p>
@@ -413,6 +456,7 @@
 
 <section id="walkthrough-15-5">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.5 &mdash; Risk Premium as the Spread Grows</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How fast does the risk premium grow as the gamble gets bigger?</p>
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div>
       <div style="background: rgba(196, 123, 90, 0.10); border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 8px 15px; margin: 0 0 9px;">
@@ -434,7 +478,8 @@
       <div style="background: #fef2f2; border-left: 4px solid var(--danger-color); border-radius: 6px; padding: 11px 16px; margin: 0 0 10px;">
         <p style="margin: 0; font-size: 12pt; line-height: 1.5;"><strong>Catastrophic tails, huge premia.</strong> Pushing the bad state from \$50 to \$1 (\(\Delta: 50 \to 99\)) raises \(\rho\) from \$13 to \$86 &mdash; <em>far</em> more than linear. Log utility cannot tolerate a positive chance of ruin.</p>
       </div>
-      <p style="font-size: 11.5pt; line-height: 1.45; margin: 0; color: var(--muted-color);">This second regularity is <strong>why insurance markets exist</strong>: people pay premia against catastrophic loss that far exceed expected loss &mdash; so insurers can load above the fair price and still sell.</p>
+      <div class="fragment fade-up" data-fragment-index="3"><svg viewBox="0 0 460 170" style="width:100%;height:auto;max-height:170px;display:block;" role="img" aria-label="Risk premium rises slowly, then steeply, as the spread grows"><line x1="40" y1="140" x2="446" y2="140" stroke="#9ca3af"/><line x1="40" y1="12" x2="40" y2="140" stroke="#9ca3af"/><polyline points="40.0,140.0 42.0,140.0 44.1,140.0 46.1,140.0 48.1,140.0 50.1,140.0 52.2,139.9 54.2,139.9 56.2,139.9 58.3,139.9 60.3,139.8 62.3,139.8 64.4,139.7 66.4,139.7 68.4,139.7 70.5,139.6 72.5,139.5 74.5,139.5 76.5,139.4 78.6,139.4 80.6,139.3 82.6,139.2 84.7,139.1 86.7,139.1 88.7,139.0 90.8,138.9 92.8,138.8 94.8,138.7 96.8,138.6 98.9,138.5 100.9,138.4 102.9,138.3 105.0,138.2 107.0,138.1 109.0,137.9 111.0,137.8 113.1,137.7 115.1,137.5 117.1,137.4 119.2,137.3 121.2,137.1 123.2,137.0 125.3,136.8 127.3,136.7 129.3,136.5 131.3,136.4 133.4,136.2 135.4,136.0 137.4,135.8 139.5,135.7 141.5,135.5 143.5,135.3 145.6,135.1 147.6,134.9 149.6,134.7 151.7,134.5 153.7,134.3 155.7,134.1 157.7,133.9 159.8,133.7 161.8,133.4 163.8,133.2 165.9,133.0 167.9,132.8 169.9,132.5 171.9,132.3 174.0,132.0 176.0,131.8 178.0,131.5 180.1,131.3 182.1,131.0 184.1,130.7 186.2,130.5 188.2,130.2 190.2,129.9 192.2,129.6 194.3,129.3 196.3,129.0 198.3,128.7 200.4,128.4 202.4,128.1 204.4,127.8 206.5,127.5 208.5,127.2 210.5,126.8 212.6,126.5 214.6,126.2 216.6,125.8 218.6,125.5 220.7,125.1 222.7,124.8 224.7,124.4 226.8,124.1 228.8,123.7 230.8,123.3 232.8,122.9 234.9,122.5 236.9,122.2 238.9,121.8 241.0,121.4 243.0,120.9 245.0,120.5 247.1,120.1 249.1,119.7 251.1,119.3 253.2,118.8 255.2,118.4 257.2,117.9 259.2,117.5 261.3,117.0 263.3,116.6 265.3,116.1 267.4,115.6 269.4,115.1 271.4,114.6 273.4,114.1 275.5,113.6 277.5,113.1 279.5,112.6 281.6,112.1 283.6,111.6 285.6,111.0 287.7,110.5 289.7,109.9 291.7,109.4 293.8,108.8 295.8,108.2 297.8,107.6 299.8,107.1 301.9,106.5 303.9,105.9 305.9,105.2 308.0,104.6 310.0,104.0 312.0,103.4 314.1,102.7 316.1,102.1 318.1,101.4 320.1,100.7 322.2,100.0 324.2,99.3 326.2,98.6 328.3,97.9 330.3,97.2 332.3,96.5 334.4,95.7 336.4,95.0 338.4,94.2 340.4,93.4 342.5,92.6 344.5,91.8 346.5,91.0 348.6,90.2 350.6,89.4 352.6,88.5 354.6,87.7 356.7,86.8 358.7,85.9 360.7,85.0 362.8,84.1 364.8,83.1 366.8,82.2 368.9,81.2 370.9,80.2 372.9,79.2 374.9,78.2 377.0,77.1 379.0,76.0 381.0,74.9 383.1,73.8 385.1,72.7 387.1,71.5 389.2,70.4 391.2,69.1 393.2,67.9 395.2,66.6 397.3,65.3 399.3,64.0 401.3,62.6 403.4,61.2 405.4,59.8 407.4,58.3 409.5,56.7 411.5,55.2 413.5,53.5 415.6,51.8 417.6,50.1 419.6,48.2 421.6,46.3 423.7,44.3 425.7,42.2 427.7,40.0 429.8,37.6 431.8,35.1 433.8,32.4 435.9,29.4 437.9,26.1 439.9,22.3 441.9,17.8" fill="none" stroke="#ef4444" stroke-width="2.5"/><text x="44" y="20" font-size="11" fill="#6b7280">risk premium &#961;</text><text x="446" y="166" text-anchor="end" font-size="11" fill="#6b7280">spread &#916; (dollars either way)</text><circle cx="80.6" cy="139.3" r="5" fill="#ef4444"/><text x="88.6" y="133.3" text-anchor="start" font-size="12" font-weight="700" fill="#2b2b2b">$0.50</text><text x="80.6" y="153" text-anchor="middle" font-size="11" fill="#6b7280">10</text><circle cx="243.0" cy="120.9" r="5" fill="#ef4444"/><text x="251.0" y="114.9" text-anchor="start" font-size="12" font-weight="700" fill="#2b2b2b">$13.40</text><text x="243.0" y="153" text-anchor="middle" font-size="11" fill="#6b7280">50</text><circle cx="441.9" cy="17.8" r="5" fill="#ef4444"/><text x="433.9" y="11.8" text-anchor="end" font-size="12" font-weight="700" fill="#2b2b2b">$85.89</text><text x="441.9" y="153" text-anchor="middle" font-size="11" fill="#6b7280">99</text></svg></div>
+      <p style="font-size: 11.5pt; line-height: 1.45; margin: 4px 0 0; color: var(--muted-color);">This is <strong>why insurance markets exist</strong>: against a catastrophic loss people pay far more than the expected loss.</p>
     </div>
   </div>
 </section>
@@ -447,6 +492,7 @@
 
 <section id="cc-15-2">
   <h2><i class="fa-solid fa-square-root-variable" style="color: var(--secondary-color);"></i> Calculus Corner 15.2 &mdash; The Small-Risk Approximation</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Can we estimate the risk premium without solving for the certainty equivalent?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
     <div>
       <p style="font-size: 12pt; line-height: 1.45; margin: 0 0 5px;"><strong>Absolute</strong> and <strong>relative</strong> risk aversion:</p>
@@ -473,6 +519,7 @@
 
 <section id="functional-forms">
   <h2><i class="fa-solid fa-shapes" style="color: var(--accent-color);"></i> CARA, CRRA, and Log &mdash; Three Workhorses</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Which utility functions do economists use, and how risk-averse is each?</p>
   <div style="display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: start;">
     <div>
       <table class="pm" style="font-size: 11pt;">
@@ -492,6 +539,7 @@
 
 <section id="walkthrough-15-6">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.6 &mdash; Approximation vs Exact, Log Utility</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How good is the small-risk shortcut?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start;">
     <div>
       <div style="background: rgba(196, 123, 90, 0.10); border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 8px 15px; margin: 0 0 9px;">
@@ -519,6 +567,7 @@
 
 <section id="td-heterogeneity">
   <h2><i class="fa-solid fa-database" style="color: var(--secondary-color);"></i> What the Data Say: Heterogeneity &amp; Probability Weighting</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How risk-averse are real people, judging by their insurance choices?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start;">
     <div style="background: #eef2f0; border-left: 4px solid var(--secondary-color); border-radius: 6px; padding: 13px 18px;">
       <p style="margin: 0 0 5px; font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-database"></i> Theory and Data 15.1 &mdash; Cohen &amp; Einav (2007, <em>AER</em>)</p>
@@ -528,7 +577,7 @@
     <div style="background: #eef2f0; border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 13px 18px;">
       <p style="margin: 0 0 5px; font-size: 11pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-database"></i> Theory and Data 15.2 &mdash; Barseghyan et al. (2013, <em>AER</em>)</p>
       <p style="margin: 0; font-size: 12pt; line-height: 1.5;">4,170 households across home, auto-collision, and auto-comprehensive deductibles. A 5% claim probability is acted on as if it were <strong>11%</strong> &mdash; \(\Omega(0.05)=0.11\), a 2.2&times; overweighting.</p>
-      <p style="margin: 8px 0 0; font-size: 12pt; line-height: 1.5;"><strong>Probability weighting, not utility curvature</strong>, drives most of the deductible-choice puzzle. EU+CRRA cannot fit; EU with the empirical \(\Omega(p)\) can.</p>
+      <p style="margin: 8px 0 0; font-size: 12pt; line-height: 1.5;"><strong>Probability weighting, not utility curvature</strong>, drives most of the deductible-choice puzzle. EU+CRRA cannot fit; a model with the empirical \(\Omega(p)\) can.</p>
     </div>
   </div>
   <div class="key-result" style="margin-top: 11px;">
@@ -544,9 +593,10 @@
 
 <section id="insurance-setup">
   <h2><i class="fa-solid fa-umbrella" style="color: var(--accent-color);"></i> The Insurance Problem</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How much coverage should a risk-averse person buy?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
     <div>
-      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">Buy coverage \(q \in [0, L]\) at per-dollar premium \(p\), paying \(pq\) up front:</p>
+      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0 0 6px;">Buy coverage \(q \in [0, L]\) at per-dollar premium \(p\) (the price of \$1 of payout), paying \(pq\) up front:</p>
       <div style="display: flex; flex-direction: column; gap: 6px; margin: 6px 0;">
         <div style="background: #f8f6f3; border-radius: 8px; padding: 7px 14px; border-left: 4px solid var(--success-color);"><p style="font-size: 12pt; margin: 0;">No loss (prob \(1-\pi\)): \(W_g = W_0 - pq\)</p></div>
         <div style="background: #f8f6f3; border-radius: 8px; padding: 7px 14px; border-left: 4px solid var(--danger-color);"><p style="font-size: 12pt; margin: 0;">Loss (prob \(\pi\)): \(W_b = W_0 - pq - L + q\)</p></div>
@@ -561,28 +611,33 @@
       <div style="background: #fbeec8; border-radius: 8px; padding: 9px 15px;">
         <p style="margin: 0; font-size: 12pt;"><strong>Loaded:</strong> \(p &gt; \pi\) &mdash; the wedge \((p-\pi)/\pi\) covers admin, capital, and profit. Real markets <em>always</em> load.</p>
       </div>
-      <p style="font-size: 11.5pt; line-height: 1.4; margin: 8px 0 0; color: var(--muted-color);">At the optimum she equalizes <em>marginal utility per premium dollar</em> across states. Concavity makes \(u'\) larger when wealth is smaller &mdash; pushing toward equal wealth across states.</p>
+      <div class="fragment fade-up" style="margin: 8px 0 0;"><p style="font-size: 11pt; margin: 0 0 2px; color: var(--muted-color);">Maya: \(W_0 = \$60{,}000\), loss \$50,000 with chance 5%</p><svg viewBox="0 0 460 150" style="width:100%;height:auto;max-height:150px;display:block;" role="img" aria-label="No cover: 60,000 or 10,000. Full fair cover: 57,500 in both states"><text x="0" y="15" font-size="12" font-weight="700" fill="#2b2b2b">No cover</text><rect x="70" y="22" width="380.0" height="18" rx="3" fill="#10b981" opacity="0.8"/><text x="455.0" y="36" font-size="12" fill="#2b2b2b">$60,000</text><text x="0" y="36" font-size="11" fill="#6b7280">no loss</text><rect x="70" y="44" width="63.3" height="18" rx="3" fill="#ef4444" opacity="0.8"/><text x="138.3" y="58" font-size="12" fill="#2b2b2b">$10,000</text><text x="0" y="58" font-size="11" fill="#6b7280">loss</text><text x="0" y="89" font-size="12" font-weight="700" fill="#2b2b2b">Full cover at the fair price</text><rect x="70" y="96" width="364.2" height="18" rx="3" fill="#10b981" opacity="0.8"/><text x="439.2" y="110" font-size="12" fill="#2b2b2b">$57,500</text><text x="0" y="110" font-size="11" fill="#6b7280">no loss</text><rect x="70" y="118" width="364.2" height="18" rx="3" fill="#ef4444" opacity="0.8"/><text x="439.2" y="132" font-size="12" fill="#2b2b2b">$57,500</text><text x="0" y="132" font-size="11" fill="#6b7280">loss</text></svg></div>
     </div>
   </div>
 </section>
 
 <section>
-  <section id="poll-2-question">
+<section id="poll-2-question">
     <h2><i class="fa-solid fa-chart-bar" style="color: var(--accent-color);"></i> Poll #2 &mdash; How Much to Insure at a Fair Price?</h2>
-    <div style="background: #f8f6f3; border-radius: 10px; padding: 18px 22px;">
-      <p style="font-size: 15pt; line-height: 1.7;">
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> At a fair price, how much insurance does a risk-averse person buy?</p>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 10px 18px;">
+      <p style="font-size: 14pt; line-height: 1.55; margin: 0;">
         A risk-averse agent is offered insurance at an <strong>actuarially fair</strong> premium (\(p = \pi\)). How much coverage should she buy?
-      </p>
+       <span class="timer-badge" style="font-size: 11pt; margin-left: 8px;"><i class="fa-solid fa-clock"></i> 45 sec to vote</span></p>
     </div>
-    <div class="poll-grid" data-poll-id="ch15-econ2316-poll-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; font-size: 14pt;">
-      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Partial &mdash; depends on how risk-averse she is</div>
-      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) Full coverage \(q = L\) &mdash; regardless of how risk-averse</div>
-      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) None &mdash; the premium equals the expected loss</div>
-      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) It depends on her initial wealth</div>
+    <div class="poll-grid" data-poll-id="ch15-econ2316-poll-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; font-size: 13.5pt;">
+      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Partial &mdash; depends on how risk-averse she is</div>
+      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) Full coverage \(q = L\) &mdash; regardless of how risk-averse</div>
+      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) None &mdash; the premium equals the expected loss</div>
+      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 10px 18px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) It depends on her initial wealth</div>
     </div>
-    <p style="text-align: center; margin-top: 14px;"><span class="timer-badge"><i class="fa-solid fa-clock"></i> 45 sec to vote</span></p>
+    
+    <div class="fragment fade-up" style="margin-top: 8px;">
+      <div class="poll-results-chart" data-poll-id="ch15-econ2316-poll-2" style="display:flex; gap:20px; align-items:flex-end; justify-content:center; height:54px; margin:0 300px 16px;"></div>
+      <div class="key-result" style="margin: 0; padding: 8px 16px;"><p style="margin: 0; font-size: 12.5pt;"><strong>B, Mossin&rsquo;s theorem.</strong> At a fair price the first-order condition (set the derivative of expected utility to zero; slide 28) gives \(u'(W_b) = u'(W_g)\); a strictly concave \(u\) has that slope only at one wealth, so \(W_b = W_g\), \(q = L\). Curvature sets how much she would pay <em>above</em> fair, not how much she buys <em>at</em> fair.</p></div>
+    </div>
   </section>
-  <section data-poll-results="ch15-econ2316-poll-2" id="poll-2-reveal" style="display: flex; flex-direction: column;">
+<section data-visibility="hidden" data-poll-results="ch15-econ2316-poll-2" id="poll-2-reveal" style="display: flex; flex-direction: column;">
     <h2><i class="fa-solid fa-check-circle" style="color: var(--success-color);"></i> Answer: B &mdash; Full Coverage, Always</h2>
     <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
       <div class="poll-results-chart" data-poll-id="ch15-econ2316-poll-2" style="display: flex; gap: 20px; align-items: flex-end; justify-content: center; height: 130px; margin: 12px 60px;"></div>
@@ -598,9 +653,10 @@
 
 <section id="cc-15-3">
   <h2><i class="fa-solid fa-square-root-variable" style="color: var(--secondary-color);"></i> Calculus Corner 15.3 &mdash; The Mossin Theorem</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Why does a fair price lead to full coverage, and a markup to partial coverage?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
     <div>
-      <p style="font-size: 12pt; line-height: 1.45; margin: 0 0 5px;">Differentiate \(EU(q)\): good-state wealth falls at rate \(-p\), bad-state at rate \(1-p\). The FOC is</p>
+      <p style="font-size: 12pt; line-height: 1.45; margin: 0 0 5px;">Differentiate \(EU(q)\): good-state wealth falls by \(p\) per dollar of cover, bad-state wealth rises by \(1-p\). The first-order condition (FOC: set the derivative to zero) is</p>
       <div class="key-result" style="margin: 6px 0;">
         <p style="margin: 0; font-size: 12.5pt; text-align: center;">\(\dfrac{u'(W_b)}{u'(W_g)} = \dfrac{p(1-\pi)}{(1-p)\pi}\)</p>
       </div>
@@ -608,7 +664,8 @@
     </div>
     <div>
       <p style="font-size: 12pt; line-height: 1.45; margin: 0 0 5px;"><strong>Loaded (\(p&gt;\pi\)):</strong> RHS \(&gt; 1\), so \(u'(W_b) &gt; u'(W_g)\). Concavity &rArr; \(W_b &lt; W_g\) &rArr; <span style="color:var(--accent-color);font-weight:700;">\(q &lt; L\): partial coverage.</span></p>
-      <p style="font-size: 11.5pt; line-height: 1.4; margin: 9px 0 0;">Paying an extra premium dollar when the loaded price exceeds the actuarial price costs more than it returns in expected indemnity &mdash; so she stops short of full coverage. <strong>Coverage is monotonically decreasing in the loading.</strong></p>
+      <p style="font-size: 11.5pt; line-height: 1.4; margin: 8px 0 2px;">Each extra dollar of cover costs more than its expected payout, so she stops short. <strong>With log utility, coverage falls as the loading rises</strong> (Maya&rsquo;s numbers):</p>
+      <div class="fragment fade-up"><svg viewBox="0 0 470 190" style="width:100%;height:auto;max-height:190px;display:block;" role="img" aria-label="Optimal coverage falls from 100% at a fair price to 0 at a 380% markup"><line x1="44" y1="150" x2="456" y2="150" stroke="#9ca3af"/><line x1="44" y1="14" x2="44" y2="150" stroke="#9ca3af"/><text x="38" y="154.0" text-anchor="end" font-size="11" fill="#6b7280">0%</text><text x="38" y="86.0" text-anchor="end" font-size="11" fill="#6b7280">50%</text><text x="38" y="18.0" text-anchor="end" font-size="11" fill="#6b7280">100%</text><text x="44.0" y="164" text-anchor="middle" font-size="11" fill="#6b7280">0%</text><text x="147.0" y="164" text-anchor="middle" font-size="11" fill="#6b7280">100%</text><text x="250.0" y="164" text-anchor="middle" font-size="11" fill="#6b7280">200%</text><text x="353.0" y="164" text-anchor="middle" font-size="11" fill="#6b7280">300%</text><text x="456.0" y="164" text-anchor="middle" font-size="11" fill="#6b7280">400%</text><text x="456" y="180" text-anchor="end" font-size="11" fill="#6b7280">markup above the fair price</text><text x="456" y="16" text-anchor="end" font-size="11" fill="#6b7280">share of the loss covered</text><polyline points="44.0,14.0 48.1,20.3 52.2,26.2 56.4,31.7 60.5,36.7 64.6,41.5 68.7,45.9 72.8,50.1 77.0,54.0 81.1,57.7 85.2,61.2 89.3,64.5 93.4,67.6 97.6,70.6 101.7,73.4 105.8,76.1 109.9,78.6 114.0,81.1 118.2,83.4 122.3,85.6 126.4,87.7 130.5,89.8 134.6,91.7 138.8,93.6 142.9,95.4 147.0,97.1 151.1,98.8 155.2,100.4 159.4,101.9 163.5,103.4 167.6,104.9 171.7,106.2 175.8,107.6 180.0,108.9 184.1,110.1 188.2,111.4 192.3,112.5 196.4,113.7 200.6,114.8 204.7,115.9 208.8,116.9 212.9,118.0 217.0,118.9 221.2,119.9 225.3,120.8 229.4,121.8 233.5,122.7 237.6,123.5 241.8,124.4 245.9,125.2 250.0,126.0 254.1,126.8 258.2,127.6 262.4,128.3 266.5,129.0 270.6,129.8 274.7,130.5 278.8,131.2 283.0,131.8 287.1,132.5 291.2,133.1 295.3,133.8 299.4,134.4 303.6,135.0 307.7,135.6 311.8,136.2 315.9,136.8 320.0,137.3 324.2,137.9 328.3,138.4 332.4,139.0 336.5,139.5 340.6,140.0 344.8,140.5 348.9,141.0 353.0,141.5 357.1,142.0 361.2,142.5 365.4,142.9 369.5,143.4 373.6,143.9 377.7,144.3 381.8,144.7 386.0,145.2 390.1,145.6 394.2,146.0 398.3,146.5 402.4,146.9 406.6,147.3 410.7,147.7 414.8,148.1 418.9,148.5 423.0,148.9 427.2,149.2 431.3,149.6 435.4,150.0 439.5,150.0 443.6,150.0 447.8,150.0 451.9,150.0 456.0,150.0" fill="none" stroke="#2563eb" stroke-width="2.5"/><circle cx="44.0" cy="14.0" r="5" fill="#10b981"/><text x="52.0" y="28.0" font-size="11.5" font-weight="700" fill="#2b2b2b">fair: 100%</text><circle cx="74.9" cy="52.1" r="5" fill="#ef4444"/><text x="82.9" y="46.1" font-size="11.5" font-weight="700" fill="#2b2b2b">30%: 72%</text><circle cx="187.2" cy="111.1" r="5" fill="#ef4444"/><text x="195.2" y="105.1" font-size="11.5" font-weight="700" fill="#2b2b2b">Maya&#8217;s plan, 139%: 29%</text></svg></div>
       <p style="font-size: 11pt; line-height: 1.4; margin: 8px 0 0; color: var(--muted-color);">Mossin (1968, <em>J. Political Economy</em> 76(4), DOI 10.1086/259427).</p>
     </div>
   </div>
@@ -617,15 +674,17 @@
   </div>
 </section>
 
+<section>
 <section id="walkthrough-15-7">
   <h2><i class="fa-solid fa-pen-to-square" style="color: var(--accent-color);"></i> Walkthrough 15.7 &mdash; Maya's Optimal Coverage</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> How much should Maya cover at a fair price, and at a 30% markup?</p>
   <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; align-items: start;">
     <div>
       <div style="background: rgba(196, 123, 90, 0.10); border-left: 4px solid var(--accent-color); border-radius: 6px; padding: 8px 15px; margin: 0 0 9px;">
         <p style="margin: 0; font-size: 11.5pt; line-height: 1.45;"><strong>Problem.</strong> \(W_0=\$60{,}000\), \(u=\ln W\), \(\pi=0.05\), \(L=\$50{,}000\). Find \(q^{\ast}\) at the fair \(p=0.05\) and at a 30%-loaded \(p=0.065\).</p>
       </div>
       <p class="fragment fade-up" data-fragment-index="1" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>Fair \(p=0.05\):</strong> RHS \(=1\) &rArr; \(W_g=W_b\) &rArr; \(q^{\ast}=L=\$50{,}000\). <span style="color:var(--success-color);font-weight:700;">Full coverage.</span> Both states: \$57,500.</p>
-      <p class="fragment fade-up" data-fragment-index="2" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>Loaded \(p=0.065\):</strong> RHS \(\approx 1.321\). Solve \(\tfrac{W_g}{W_b}=1.321\) &rArr; \(q^{\ast}\approx\$35{,}993\).</p>
+      <p class="fragment fade-up" data-fragment-index="2" style="font-size: 12pt; line-height: 1.5; margin: 0 0 5px;"><strong>Loaded \(p=0.065\):</strong> RHS \(\approx 1.321\). Solve \(\tfrac{W_g}{W_b}=1.321\): \(60{,}000-0.065q = 1.321(10{,}000+0.935q)\) &rArr; \(q^{\ast}\approx\$35{,}993\).</p>
       <div class="key-result fragment fade-up" data-fragment-index="3" style="margin: 6px 0 0;">
         <p style="margin: 0; font-size: 12pt;"><strong>Coverage \(\approx 72\%\) of \(L\).</strong> She absorbs \(\sim\$14{,}007\) of uncovered loss; welfare loss vs the fair benchmark \(\approx \$636\)/yr.</p>
       </div>
@@ -636,15 +695,28 @@
     </div>
   </div>
   <div class="key-result fragment fade-up" data-fragment-index="4" style="margin-top: 10px; padding: 9px 16px;">
-    <p style="margin: 0; font-size: 12pt;"><strong>Takeaway &amp; forward-pointer.</strong> With a 30% loading, Maya rationally covers \(\sim\!72\%\) &mdash; exactly the high-deductible Silver-plan pattern. But the model assumes <em>one</em> premium independent of risk type. If insurers can't observe risk type, they face <strong>adverse selection</strong> &mdash; the failure of Ch 16.</p>
+    <p style="margin: 0; font-size: 12pt;"><strong>Takeaway &amp; forward-pointer.</strong> With a 30% loading, Maya rationally covers \(\sim\!72\%\): partial coverage, the same shape as a high-deductible plan. But the model assumes <em>one</em> premium independent of risk type. If insurers can't observe risk type, they face <strong>adverse selection</strong> &mdash; the failure of Ch 16.</p>
   </div>
+</section>
+
+<section id="insurance-drive">
+  <h2><i class="fa-solid fa-sliders" style="color: var(--accent-color);"></i> Drive It: The Markup and Maya&rsquo;s Coverage</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> As the price rises above fair, how much of the loss does Maya still cover?</p>
+  <div class="iv-card" style="padding: 10px 20px 12px;">
+    <div style="max-width: 620px; margin: 0 auto 6px;"><label class="iv-label">Markup above the fair price (loading) <span class="iv-readout" id="mz-loadRead">0%</span></label><input type="range" class="iv-slider" id="mz-load" min="0" max="400" step="1" value="0" style="width:100%;"><p style="text-align:center; font-size:10.5pt; color:var(--muted-color); margin:2px 0 0;">0% = fair &nbsp;&middot;&nbsp; 30% = Walkthrough 15.7 &nbsp;&middot;&nbsp; 139% = Maya&rsquo;s plan (\$5,976 against \$2,500) &nbsp;&middot;&nbsp; up to 400%</p></div>
+    <div id="mz-read" style="text-align:center; font-size:13pt; font-weight:700; margin: 4px 0 8px;"></div>
+    <svg id="mz-svg" viewBox="0 0 700 190" style="width:100%; height:auto; max-height:200px; display:block;"></svg>
+    <p style="text-align:center; font-size:11pt; color:var(--muted-color); margin:6px 0 0;">Log utility, \(W_0 = \$60{,}000\), a \$50,000 loss with chance 5%; the fair price is 5 cents per \$1 of cover. The optimal \(q^*\) comes from the first-order condition on slide 28.</p>
+  </div>
+</section>
 </section>
 
 <section id="applications">
   <h2><i class="fa-solid fa-globe" style="color: var(--secondary-color);"></i> Insurance Markets in the Wild</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> Where does this model show up in real insurance markets?</p>
   <div style="display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: start;">
     <div style="display: flex; flex-direction: column; gap: 7px;">
-      <div style="background: #f8f6f3; border-radius: 8px; padding: 8px 14px; border-left: 4px solid var(--secondary-color);"><p style="font-size: 11.5pt; margin: 0;"><strong>ACA marketplace 2026.</strong> Maya's exact Mossin problem &mdash; 23.1M plan selections, ARP credits expired (OBBBA), 9.96% income cap. High-deductible Silver = rational partial coverage under MLR-capped loading.</p></div>
+      <div style="background: #f8f6f3; border-radius: 8px; padding: 8px 14px; border-left: 4px solid var(--secondary-color);"><p style="font-size: 11.5pt; margin: 0;"><strong>ACA marketplace 2026.</strong> Maya's exact Mossin problem &mdash; 23.1M plan selections, the enhanced credits expired 31 Dec 2025 and OBBBA did not extend them, 9.96% income cap. High-deductible Silver = rational partial coverage under MLR-capped loading.</p></div>
       <div style="background: #f8f6f3; border-radius: 8px; padding: 8px 14px; border-left: 4px solid var(--accent-color);"><p style="font-size: 11.5pt; margin: 0;"><strong>Holt&ndash;Laury (2002).</strong> Ten paired lotteries elicit CRRA; most subjects imply modest \(\gamma \in [0.15, 0.68]\) &mdash; far below what field insurance choices need.</p></div>
       <div style="background: #f8f6f3; border-radius: 8px; padding: 8px 14px; border-left: 4px solid var(--success-color);"><p style="font-size: 11.5pt; margin: 0;"><strong>Parametric insurance.</strong> USDA RMA (\$192B liabilities); African Risk Capacity paid \$59.6M on drought triggers in 2024 &mdash; fast, no moral hazard, but <em>basis risk</em>.</p></div>
       <div style="background: #f8f6f3; border-radius: 8px; padding: 8px 14px; border-left: 4px solid var(--danger-color);"><p style="font-size: 11.5pt; margin: 0;"><strong>Cyber insurance.</strong> ~\$16B GWP (2025), but <strong>correlated</strong> risk (one Exchange bug fires claims at once) breaks the textbook independence assumption.</p></div>
@@ -658,6 +730,7 @@
 
 <section id="headsups-close">
   <h2><i class="fa-solid fa-circle-exclamation" style="color: var(--danger-color);"></i> Two Puzzles the EU Benchmark Leaves Open</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What can expected utility not explain?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
     <div class="misconception" style="margin: 0;">
       <p style="margin: 0; font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-triangle-exclamation"></i> Heads Up 15.3 &mdash; the deductible puzzle (Sydnor, Rabin)</p>
@@ -667,7 +740,7 @@
     <div style="background: #eef2f0; border-left: 4px solid var(--secondary-color); border-radius: 6px; padding: 13px 18px;">
       <p style="margin: 0 0 5px; font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;"><i class="fa-solid fa-arrow-trend-up"></i> Heads Up 15.5 &mdash; a behavioral preview (&rarr; Ch 18 <span style="font-size:0.82em;color:var(--muted-color);font-style:italic;">(reading only)</span>)</p>
       <p style="margin: 0; font-size: 12pt; line-height: 1.5;">Three departures from EU resolve the puzzles:</p>
-      <p style="margin: 6px 0 0; font-size: 11.5pt; line-height: 1.45;"><strong>Loss aversion</strong> (Kahneman&ndash;Tversky 1979): losses weigh \(\lambda \approx 2.25\times\) gains, relative to a reference point.</p>
+      <p style="margin: 6px 0 0; font-size: 11.5pt; line-height: 1.45;"><strong>Loss aversion</strong> (Kahneman&ndash;Tversky 1979; \(\lambda\) from Tversky&ndash;Kahneman 1992): losses weigh \(\lambda \approx 2.25\times\) gains, relative to a reference point.</p>
       <p style="margin: 6px 0 0; font-size: 11.5pt; line-height: 1.45;"><strong>Probability weighting</strong> (Tversky&ndash;Kahneman 1992): small probabilities overweighted, large ones underweighted.</p>
       <p style="margin: 6px 0 0; font-size: 11.5pt; line-height: 1.45;"><strong>Ambiguity aversion</strong> (Ellsberg 1961): known beats unknown probabilities.</p>
     </div>
@@ -679,6 +752,7 @@
 
 <section id="summary">
   <h2><i class="fa-solid fa-list-check" style="color: var(--accent-color);"></i> Chapter 15 &mdash; The Uncertainty Apparatus</h2>
+  <p class="q-line" style="font-size: 13pt; color: var(--secondary-color); margin: -2px 0 8px;"><i class="fa-solid fa-circle-question"></i> What is the whole toolkit, on one page?</p>
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
     <div style="background: #f8f6f3; border-radius: 8px; padding: 10px 16px; border-left: 4px solid var(--secondary-color);">
       <p style="margin: 0; font-size: 12pt;"><strong>Lotteries &amp; expected value (&sect;15.1).</strong> Risky prospects are distributions over wealth; \(E[L]=\sum\pi_i x_i\) is necessary but not sufficient to rank them.</p>
@@ -687,7 +761,7 @@
       <p style="margin: 0; font-size: 12pt;"><strong>Expected utility (&sect;15.2).</strong> Rank by \(\sum\pi_i u(x_i)\); the vNM axioms justify it; only the shape of \(u\) matters.</p>
     </div>
     <div style="background: #f8f6f3; border-radius: 8px; padding: 10px 16px; border-left: 4px solid var(--secondary-color);">
-      <p style="margin: 0; font-size: 12pt;"><strong>Risk aversion = concavity (&sect;15.3).</strong> Jensen: \(E[u(W)]\leq u(E[W])\). The chord-below-curve gap is the premium.</p>
+      <p style="margin: 0; font-size: 12pt;"><strong>Risk aversion = concavity (&sect;15.3).</strong> Jensen: \(E[u(W)]\leq u(E[W])\). The chord-below-curve gap is risk aversion; in dollars it is the premium \(E[W]-CE\).</p>
     </div>
     <div style="background: #f8f6f3; border-radius: 8px; padding: 10px 16px; border-left: 4px solid var(--accent-color);">
       <p style="margin: 0; font-size: 12pt;"><strong>CE &amp; risk premium (&sect;15.4).</strong> \(CE=u^{-1}(EU)\), \(\rho=E[L]-CE\); grows with curvature and spread.</p>
@@ -696,7 +770,7 @@
       <p style="margin: 0; font-size: 12pt;"><strong>Arrow&ndash;Pratt (&sect;15.5).</strong> \(A=-u''/u'\); \(\rho\approx\tfrac12\sigma^2 A(W)\). CARA / CRRA / log organize the forms.</p>
     </div>
     <div style="background: #f8f6f3; border-radius: 8px; padding: 10px 16px; border-left: 4px solid var(--accent-color);">
-      <p style="margin: 0; font-size: 12pt;"><strong>Insurance &amp; Mossin (&sect;15.6).</strong> Full coverage at fair premia; partial at loaded. Maya's high-deductible plan is rational.</p>
+      <p style="margin: 0; font-size: 12pt;"><strong>Insurance &amp; Mossin (&sect;15.6).</strong> Full coverage at fair premia; partial at loaded. Partial coverage at a loaded price can be rational.</p>
     </div>
   </div>
   <div class="key-result" style="margin-top: 12px;">
@@ -1633,6 +1707,71 @@
     document.addEventListener('keydown', Ink.keys, true);
   }
   if (Reveal.isReady()) start(); else Reveal.on('ready', start);
+})();
+</script>
+
+<script>
+(function(){
+  var sl=document.getElementById('mz-load'); if(!sl) return;
+  var rd=document.getElementById('mz-loadRead'), out=document.getElementById('mz-read'), svg=document.getElementById('mz-svg');
+  var W0=60000, L=50000, PI=0.05;
+  function fmt(x){return '$'+Math.round(x).toLocaleString('en-US');}
+  function draw(){
+    var m=parseFloat(sl.value)/100, p=PI*(1+m);
+    var R=p*(1-PI)/((1-p)*PI), q=(W0-R*(W0-L))/(p+R*(1-p)); q=Math.max(0,Math.min(L,q));
+    var Wg=W0-p*q, Wb=W0-p*q-L+q;
+    var CE=Math.exp((1-PI)*Math.log(Wg)+PI*Math.log(Wb));
+    rd.textContent=Math.round(m*100)+'%';
+    out.innerHTML='price '+(p*100).toFixed(2)+'&cent; per $1 &nbsp;&middot;&nbsp; <span style="color:#2563eb">covers '+fmt(q)+' ('+Math.round(100*q/L)+'% of the loss)</span> &nbsp;&middot;&nbsp; <span style="color:#6b7280">sure-dollar value '+fmt(CE)+'</span>';
+    var X0=150, X1=670, sc=(X1-X0)/W0, h='';
+    function bar(y,lab,v,col){h+='<text x="0" y="'+(y+15)+'" font-size="14" fill="#2b2b2b">'+lab+'</text><rect x="'+X0+'" y="'+y+'" width="'+(v*sc).toFixed(1)+'" height="22" rx="3" fill="'+col+'" opacity="0.85"/><text x="'+(X0+v*sc+6).toFixed(1)+'" y="'+(y+16)+'" font-size="14" font-weight="700" fill="#2b2b2b">'+fmt(v)+'</text>';}
+    h+='<text x="0" y="16" font-size="14" font-weight="700" fill="#2b2b2b">Coverage</text><rect x="'+X0+'" y="2" width="'+((X1-X0)).toFixed(1)+'" height="22" rx="3" fill="#e5e7eb"/><rect x="'+X0+'" y="2" width="'+((X1-X0)*q/L).toFixed(1)+'" height="22" rx="3" fill="#2563eb" opacity="0.85"/><text x="'+(X0+6)+'" y="18" font-size="13" font-weight="700" fill="#fff">'+Math.round(100*q/L)+'%</text>';
+    h+='<text x="0" y="62" font-size="13" fill="#6b7280">Wealth if &hellip;</text>';
+    bar(76,'no loss (95%)',Wg,'#10b981'); bar(110,'loss (5%)',Wb,'#ef4444');
+    h+='<text x="'+X0+'" y="168" font-size="13" fill="#6b7280">Uncovered loss: '+fmt(L-q)+'</text>';
+    svg.innerHTML=h;
+  }
+  sl.addEventListener('input',draw); draw();
+})();
+</script>
+
+<script>
+/* Sliders and text boxes give focus back after use, so the clicker keeps moving slides. */
+(function(){
+  function done(e){ var t=e.target; if(t && t.matches && t.matches('.reveal input[type=range], .reveal select')) t.blur(); }
+  document.addEventListener('change',done,true);
+  document.addEventListener('pointerup',function(e){ var t=e.target; if(t && t.matches && t.matches('.reveal input[type=range]')) setTimeout(function(){t.blur();},0); },true);
+  document.addEventListener('keydown',function(e){ var t=e.target; if((e.key==='Enter'||e.key==='Escape') && t && t.matches && t.matches('.reveal input[type=range], .reveal select')) t.blur(); },true);
+})();
+</script>
+
+<script>
+(function(){
+  var sl=document.getElementById('jz-p'); if(!sl) return;
+  var svg=document.getElementById('jz-svg'), rd=document.getElementById('jz-pRead'), out=document.getElementById('jz-read');
+  var WL=50, WH=150, WMIN=30, WMAX=170, L=40, R=450, T=14, B=230;
+  var umin=Math.log(WMIN), umax=Math.log(WMAX);
+  function xs(w){return L+(R-L)*(w-WMIN)/(WMAX-WMIN);} function ys(u){return B-(B-T)*(u-umin)/(umax-umin);}
+  function f(x){return x.toFixed(1);}
+  function draw(){
+    var p=parseFloat(sl.value)/100, EW=WL+(WH-WL)*p, EU=(1-p)*Math.log(WL)+p*Math.log(WH), CE=Math.exp(EU), rho=EW-CE;
+    rd.textContent=Math.round(p*100)+'%';
+    var h='<line x1="'+L+'" y1="'+B+'" x2="'+R+'" y2="'+B+'" stroke="#9ca3af"/><line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+B+'" stroke="#9ca3af"/>';
+    var pts=[]; for(var w=WMIN; w<=WMAX; w+=2) pts.push(f(xs(w))+','+f(ys(Math.log(w))));
+    h+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#2563eb" stroke-width="3"/>';
+    h+='<line x1="'+f(xs(WL))+'" y1="'+f(ys(Math.log(WL)))+'" x2="'+f(xs(WH))+'" y2="'+f(ys(Math.log(WH)))+'" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4"/>';
+    h+='<line x1="'+f(xs(EW))+'" y1="'+B+'" x2="'+f(xs(EW))+'" y2="'+f(ys(Math.log(EW)))+'" stroke="#d1d5db" stroke-dasharray="2 3"/>';
+    h+='<line x1="'+f(xs(CE))+'" y1="'+f(ys(EU))+'" x2="'+f(xs(EW))+'" y2="'+f(ys(EU))+'" stroke="#10b981" stroke-width="1.5" stroke-dasharray="3 3"/>';
+    h+='<circle cx="'+f(xs(CE))+'" cy="'+f(ys(EU))+'" r="5" fill="#10b981"/>';
+    h+='<circle cx="'+f(xs(EW))+'" cy="'+f(ys(Math.log(EW)))+'" r="6" fill="#2563eb"/>';
+    h+='<circle cx="'+f(xs(EW))+'" cy="'+f(ys(EU))+'" r="6" fill="#ef4444"/>';
+    h+='<line x1="'+f(xs(CE))+'" y1="'+(B-10)+'" x2="'+f(xs(EW))+'" y2="'+(B-10)+'" stroke="#ef4444" stroke-width="3"/>';
+    [50,100,150].forEach(function(w){h+='<text x="'+f(xs(w))+'" y="'+(B+16)+'" text-anchor="middle" font-size="12" fill="#6b7280">'+w+'</text>';});
+    h+='<text x="'+R+'" y="'+(B+32)+'" text-anchor="end" font-size="11" fill="#6b7280">wealth W</text>';
+    svg.innerHTML=h;
+    out.innerHTML='E[W] $'+EW.toFixed(2)+' &middot; <span style="color:#ef4444">EU '+EU.toFixed(3)+'</span> &lt; <span style="color:#2563eb">ln E[W] '+Math.log(EW).toFixed(3)+'</span> &middot; <span style="color:#10b981">CE $'+CE.toFixed(2)+'</span> &middot; risk premium $'+rho.toFixed(2);
+  }
+  sl.addEventListener('input',draw); draw();
 })();
 </script>
 </body>

@@ -63,7 +63,8 @@
   "ch14-econ2316-splitsteal": "14-3",
   "ch14-econ2316-squid": "14-1",
   "ch15-econ2316-poll-1": "15-1",
-  "ch15-econ2316-poll-2": "15-2",
+  "ch15-econ2316-poll-2": "15-3",
+  "ch15-econ2316-poll-ce-guess": "15-2",
   "ch16-econ2316-poll-1": "16-1",
   "ch16-econ2316-poll-2": "16-2",
   "ch17-econ2316-poll-1": "17-1",
@@ -199,6 +200,10 @@
    "ch15-econ2316-poll-1"
   ],
   "15-2": [
+   "ch15-decisions-under-uncertainty",
+   "ch15-econ2316-poll-ce-guess"
+  ],
+  "15-3": [
    "ch15-decisions-under-uncertainty",
    "ch15-econ2316-poll-2"
   ],

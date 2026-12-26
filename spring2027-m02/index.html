@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=78baea4321e3e1fe974fc4aaa700873c">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Meeting 2: Which Curve Moved, and by How Much? &mdash; ECON 2316</title>
+  <link href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+      svg: { fontCache: 'global' },
+      startup: { ready: () => { MathJax.startup.defaultReady(); } }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    .timer-badge { display: inline-block; background: #f0f5f8; color: var(--secondary-color); padding: 6px 14px; border-radius: 16px; font-size: 12pt; font-weight: 600; }
+    .timer-badge i { margin-right: 6px; }
+    .stat-card { background: #f8f6f3; border-radius: 10px; padding: 16px 14px; text-align: center; border-left: 4px solid var(--secondary-color); }
+    .stat-card .num { font-size: 30pt; font-weight: 800; color: var(--secondary-color); margin: 0; line-height: 1; }
+    .stat-card .lbl { font-size: 12pt; color: var(--muted-color); margin-top: 6px; }
+    .stat-card.accent { border-left-color: var(--accent-color); }
+    .stat-card.accent .num { color: var(--accent-color); }
+    .stat-card.sage { border-left-color: var(--success-color); }
+    .stat-card.sage .num { color: var(--success-color); }
+    .stat-card.rose { border-left-color: var(--danger-color); }
+    .stat-card.rose .num { color: var(--danger-color); }
+  </style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section id="m2-theme">
+
+<div style="display:flex;flex-direction:column;justify-content:center;height:600px;text-align:center"><p style="font-size:15pt;letter-spacing:3px;color:var(--muted-color);margin:0">ECON 2316 &middot; MEETING 2</p><h1 style="font-size:42pt;margin:18px 0 10px">Which curve moved, and by how much?</h1><p style="font-size:20pt;margin:0 0 26px">Chapter 2 at work, then Chapter 3 opens: how much buyers respond to a price.</p><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;max-width:860px;margin:0 auto;text-align:left"><b>As you arrive:</b> scan the code on your table stand, type your NUID, then answer the check-in on your phone.</div></div>
+</section>
+<section>
+<section id="n2-checkin-video">
+<h2>Check-in: three questions on the Chapter 2 video</h2>
+<p style="font-size:15.5pt;margin:10px 0 0"><b>1.</b> In the video, bird flu moved which curve, and which way?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-video1" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand, left</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand, right</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply, left</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply, right</div></div><p style="font-size:15.5pt;margin:10px 0 0"><b>2.</b> After the flu, a dozen eggs went from $3 to:</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-video2" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) $4</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) $5</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) $6</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) $7</div></div><p style="font-size:15.5pt;margin:10px 0 0"><b>3.</b> And the buyers&#8217; gain (consumer surplus)?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-video3" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) It rose</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) It fell</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) No change</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Can&#8217;t tell</div></div>
+</section>
+<section id="n2-checkin-me">
+<h2>Two quick ones for me</h2>
+<p style="font-size:15.5pt;margin:4px 0 0"><b>Which Chapter 1 idea is fuzziest for you?</b></p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-fuzzy" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:12.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Scarcity is not rarity</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) The economic problem</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Specialization and trade</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) The circular flow</div><div class="poll-option" data-choice="E" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">E) How a model works</div><div class="poll-option" data-choice="F" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">F) Positive or normative</div><div class="poll-option" data-choice="G" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">G) All clear</div></div><p style="font-size:15.5pt;margin:16px 0 0"><b>Each of these costs 20% more tomorrow. Which would you cut <u>most</u>?</b></p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rank-most" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Coffee</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Gas</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Streaming</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Eggs</div></div><p style="font-size:15.5pt;margin:12px 0 0"><b>And which would you cut <u>least</u>?</b></p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rank-least" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Coffee</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Gas</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Streaming</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Eggs</div></div>
+</section>
+<section id="n2-checkin-answers">
+<h2>The video answers</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">1. answer C</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-video1" data-choices="A=Demand, left|B=Demand, right|C=Supply, left|D=Supply, right"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">2. answer B</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-video2" data-choices="A=$4|B=$5|C=$6|D=$7"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">3. answer B</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-video3" data-choices="A=It rose|B=It fell|C=No change|D=Can&#8217;t tell"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Bird flu moved <b>supply left</b>: $3 to <b>$5</b>, and buyers&#8217; gain <b>fell</b>, from $3.24 billion to $2.89 billion a week.</div>
+</section>
+</section>
+<section id="n2-most-missed">
+<h2>The step most of you missed</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:14px"><div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>After the flu, use the <u>new</u> supply.</b><br>\(195 - 5p = 120 + 10p\)<br>\(75 = 15p\)<br>\(p = 5\): a dozen costs <b>$5</b>.</div></div><div><div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>The slip:</b> keeping the old supply, \(150 + 10p\), gives back the old price, $3, as if nothing happened.</div></div></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;margin-top:10px">When something shifts a curve, write the new curve first, then set demand equal to it.</div>
+</section>
+<section id="ch2-two-partials">
+     <h2>
+      Same picture, formal language
+     </h2>
+     <div style="display: grid; grid-template-columns: 1fr 1.05fr; gap: 20px; align-items: center; margin-bottom: 10px;">
+      <p style="font-size: 13.5pt; line-height: 1.55; margin: 0;">
+       In Principles, "change in quantity demanded" vs "change in demand" was a
+       <em>
+        graphical
+       </em>
+       distinction. Writing \(Q^d(p; \alpha_D)\) explicitly forces you to say which parameter you're holding fixed.
+      </p>
+      <div style="background: #f8f6f3; padding: 10px 18px; border-radius: 10px; border-left: 4px solid var(--secondary-color);">
+       <p style="font-size: 13.5pt; line-height: 1.55; margin: 0;">
+        In 2316, two
+        <strong>
+         different partial derivatives
+        </strong>
+        of \(Q^d(p; \alpha_D)\):
+       </p>
+       <p style="font-size: 13.5pt; line-height: 1.6; margin: 6px 0 0;">
+        &bull; \(\partial Q^d/\partial p\) = movement along the curve
+        <em>
+         (panel a)
+        </em>
+        <br>
+        &bull; \(\partial Q^d/\partial \alpha_D\) = shift of the curve
+        <em>
+         (panel b)
+        </em>
+       </p>
+      </div>
+     </div>
+     <div style="text-align: center;">
+      <img alt="Two-panel diagram. (a) Supply shifts S0 to S1, equilibrium moves A to B along the fixed demand curve. (b) Demand shifts D0 to D1, equilibrium moves A to C along the fixed supply curve." class="figure" src="figures/figure_007_movement_vs_shift.png" style="max-width: 100%; max-height:322px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); border-radius: 6px;">
+     </div>
+    <p style="font-size:10.5pt;color:var(--muted-color);margin:5px 2px 0;text-align:center;"><i class="fa-solid fa-square-root-variable" style="color:var(--secondary-color);"></i> Partial derivatives &mdash; change one, freeze the rest. <a href="https://ryanpiao.github.io/econ2316-slides/math-refresher/#/ch2-partial" target="_blank" rel="noopener" style="color:var(--secondary-color);font-weight:700;">Math Refresher &rarr;</a></p>
+</section>
+<section id="n2-comovement">
+<h2>The co-movement test, on your shock round</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;"><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>Price and quantity move in opposite directions</b><br>&rArr; supply moved.</div></div><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>Price and quantity move in the same direction</b><br>&rArr; demand moved.</div></div></div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;margin-top:16px"><b>Your shock round:</b> price $3.00 &rarr; $3.50, trades 11 &rarr; 9. Opposite directions: <b>supply</b> moved. One seller in three sat out.</div></div>
+</section>
+<section id="n2-1983">
+<h2>1983: when both curves move</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Supply out:</b> a flood of low-quality and look-alike games.<br><b>Demand in:</b> buyers stop trusting the label.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>1983:</b> games that sold for $30 in 1982 went for as little as $5.99. Units sold rose by an estimated 33%, with revenue flat.</div></div></div><div><div class="fragment" data-fragment-index="2"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Price down, units up. Which curve was winning?</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Supply&#8217;s move out was bigger.</b></div></div><div class="fragment" data-fragment-index="3"><div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>By 1985:</b> US sales fell from $3 billion (1982) to $100 million: down about 97%. A price cut from $30 to $5.99 is about 80%, so units fell too. Now <b>demand&#8217;s move in</b> was bigger.</div></div></div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:6px">Time, October 17, 1983; Wall Street Journal, 1988</p>
+</section>
+<section>
+<section id="n2-rr1">
+<h2>Shift or slide? 1 of 5</h2>
+<p style="font-size:15pt;text-align:center;color:var(--muted-color);margin:0">The demand curve for coffee: does it shift, or do buyers slide along it?</p><p style="font-size:26pt;text-align:center;margin:40px 0 20px">&ldquo;Tea gets cheaper.&rdquo;</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rr1" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:17pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The demand curve shifts</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Buyers slide along it</div></div>
+</section>
+<section id="n2-rr2">
+<h2>Shift or slide? 2 of 5</h2>
+<p style="font-size:15pt;text-align:center;color:var(--muted-color);margin:0">The demand curve for coffee: does it shift, or do buyers slide along it?</p><p style="font-size:26pt;text-align:center;margin:40px 0 20px">&ldquo;Coffee itself gets cheaper, and people buy more.&rdquo;</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rr2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:17pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The demand curve shifts</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Buyers slide along it</div></div>
+</section>
+<section id="n2-rr3">
+<h2>Shift or slide? 3 of 5</h2>
+<p style="font-size:15pt;text-align:center;color:var(--muted-color);margin:0">The demand curve for coffee: does it shift, or do buyers slide along it?</p><p style="font-size:26pt;text-align:center;margin:40px 0 20px">&ldquo;A study says coffee is good for your heart.&rdquo;</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rr3" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:17pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The demand curve shifts</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Buyers slide along it</div></div>
+</section>
+<section id="n2-rr4">
+<h2>Shift or slide? 4 of 5</h2>
+<p style="font-size:15pt;text-align:center;color:var(--muted-color);margin:0">The demand curve for coffee: does it shift, or do buyers slide along it?</p><p style="font-size:26pt;text-align:center;margin:40px 0 20px">&ldquo;Beans cost more to grow, so cafes charge more and buyers buy fewer cups.&rdquo;</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rr4" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:17pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The demand curve shifts</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Buyers slide along it</div></div>
+</section>
+<section id="n2-rr5">
+<h2>Shift or slide? 5 of 5</h2>
+<p style="font-size:15pt;text-align:center;color:var(--muted-color);margin:0">The demand curve for coffee: does it shift, or do buyers slide along it?</p><p style="font-size:26pt;text-align:center;margin:40px 0 20px">&ldquo;Students get a raise at their campus jobs and buy more coffee.&rdquo;</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-rr5" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:17pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The demand curve shifts</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Buyers slide along it</div></div>
+</section>
+<section id="n2-rr-answers">
+<h2>Shift or slide: the answers</h2>
+<table style="font-size:14pt;line-height:1.35;border-collapse:collapse;width:100%"><tr><td style="padding:5px 10px">1. Tea gets cheaper.</td><td style="padding:5px 10px;font-weight:700;white-space:nowrap">Shift</td><td style="padding:5px 10px;font-size:12.5pt">Tea is a substitute: a related price is a shifter.</td></tr><tr><td style="padding:5px 10px">2. Coffee itself gets cheaper, and people buy more.</td><td style="padding:5px 10px;font-weight:700;white-space:nowrap">Slide</td><td style="padding:5px 10px;font-size:12.5pt">Its own price changed: a slide along demand.</td></tr><tr><td style="padding:5px 10px">3. A study says coffee is good for your heart.</td><td style="padding:5px 10px;font-weight:700;white-space:nowrap">Shift</td><td style="padding:5px 10px;font-size:12.5pt">Tastes are a shifter.</td></tr><tr><td style="padding:5px 10px">4. Beans cost more to grow, so cafes charge more and buyers buy fewer cups.</td><td style="padding:5px 10px;font-weight:700;white-space:nowrap">Slide</td><td style="padding:5px 10px;font-size:12.5pt">The trap. Supply moved; buyers slide along the same demand curve.</td></tr><tr><td style="padding:5px 10px">5. Students get a raise at their campus jobs and buy more coffee.</td><td style="padding:5px 10px;font-weight:700;white-space:nowrap">Shift</td><td style="padding:5px 10px;font-size:12.5pt">Income is a shifter.</td></tr></table><div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Number 4 is the trap.</b> The price changed because <b>supply</b> moved, so coffee buyers slide along the <b>same</b> demand curve.</div></div><div><div><p style="font-size:12pt;text-align:center;margin:0">The room on number 4</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-rr4" data-choices="A=Shift|B=Slide"></div></div></div></div>
+</section>
+</section>
+<section>
+<section id="n2-tp1-vote1">
+<h2>Team poll: the asparagus aisle</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:820px;margin:6px auto 0"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;text-align:center"><b>Last week</b><br><span style="font-size:30pt;font-weight:700">$2.99</span> a bunch<br>shelf full</div></div><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;text-align:center"><b>This week</b><br><span style="font-size:30pt;font-weight:700">$4.99</span> a bunch<br>shelf half empty</div></div></div><p style="font-size:17pt;text-align:center;margin:8px 0 0">Same store, same asparagus, a week apart. What moved?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n2-tp11" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand shifted right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand shifted left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply shifted right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply shifted left</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n2-tp1-vote2">
+<h2>Vote again, after your table</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:820px;margin:6px auto 0"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;text-align:center"><b>Last week</b><br><span style="font-size:30pt;font-weight:700">$2.99</span> a bunch<br>shelf full</div></div><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;text-align:center"><b>This week</b><br><span style="font-size:30pt;font-weight:700">$4.99</span> a bunch<br>shelf half empty</div></div></div><p style="font-size:17pt;text-align:center;margin:8px 0 0">Same store, same asparagus, a week apart. What moved?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n2-tp12" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand shifted right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand shifted left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply shifted right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply shifted left</div></div>
+</section>
+<section id="n2-tp1-reveal">
+<h2>Answer: D, supply shifted left</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n2-tp11" data-choices="A=Demand right|B=Demand left|C=Supply right|D=Supply left"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n2-tp12" data-choices="A=Demand right|B=Demand left|C=Supply right|D=Supply left"></div></div></div></div><div style="display:grid;grid-template-columns:1.05fr 1fr;gap:16px;"><div><div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 500 300" width="500" height="300" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="78" y1="242.0" x2="476" y2="242.0" stroke="#3A3632" stroke-width="2"/><line x1="78" y1="242.0" x2="78" y2="34" stroke="#3A3632" stroke-width="2"/><text x="68" y="248.0" font-size="18" text-anchor="end" fill="#3A3632">$0</text><text x="68" y="218.28571428571428" font-size="18" text-anchor="end" fill="#3A3632">$1</text><text x="68" y="158.85714285714286" font-size="18" text-anchor="end" fill="#3A3632">$3</text><text x="68" y="99.42857142857143" font-size="18" text-anchor="end" fill="#3A3632">$5</text><text x="68" y="40.0" font-size="18" text-anchor="end" fill="#3A3632">$7</text><text x="78.0" y="266.0" font-size="18" text-anchor="middle" fill="#3A3632">0</text><text x="210.66666666666666" y="266.0" font-size="18" text-anchor="middle" fill="#3A3632">20</text><text x="343.3333333333333" y="266.0" font-size="18" text-anchor="middle" fill="#3A3632">40</text><text x="476.0" y="266.0" font-size="18" text-anchor="middle" fill="#3A3632">60</text><text x="277.0" y="294" font-size="18" text-anchor="middle" fill="#3A3632">thousand bunches a week</text><text x="68" y="16" font-size="18" fill="#3A3632" text-anchor="end">price</text><line x1="475.0" y1="211.8" x2="78.0" y2="34.0" stroke="#2F6F8F" stroke-width="4"/><text x="134.4" y="48.8" font-size="19" font-weight="700" fill="#2F6F8F" text-anchor="start">demand</text><line x1="80.0" y1="211.8" x2="474.7" y2="123.4" stroke="#C47B5A" stroke-width="4" stroke-dasharray="9 7"/><text x="167.6" y="214.5" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="start">last week</text><line x1="81.3" y1="122.4" x2="476.0" y2="34.0" stroke="#C47B5A" stroke-width="4"/><text x="353.3" y="83.7" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="start">this week</text><circle cx="343.3" cy="152.9" r="8" fill="#1F7A5A"/><circle cx="210.7" cy="93.4" r="8" fill="#B03A2E"/></svg></div></div><div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14.5pt;line-height:1.5;">Last week $3 and 40 thousand bunches; this week $5 and 20.</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Price <b>up</b>, quantity <b>down</b>: opposite directions, so <b>supply</b> moved. Higher price: it moved <b>left</b>.</div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14pt;line-height:1.5;">A, demand right, would push quantity <b>up</b>. Not what the shelf showed.</div></div></div>
+</section>
+</section>
+<section id="n2-shifters">
+<h2>What shifts each curve</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>Demand</b> \(Q^d = 195 - 5p\)<br>Shifters: income &middot; related prices (substitutes, complements) &middot; tastes &middot; expectations &middot; the number of buyers</div></div><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>Supply</b> \(Q^s = 150 + 10p\)<br>Shifters: input prices &middot; technology &middot; the number of sellers &middot; expectations &middot; weather and policy</div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;margin-top:12px">Its <b>own price</b> moves you <b>along</b> a curve: \(\partial Q/\partial p\). Anything on the shifter lists moves the <b>curve</b>: \(\partial Q/\partial \alpha\).</div>
+</section>
+<section>
+<section id="n2-cardsort">
+<h2>Card sort: which curve, which way?</h2>
+<ol style="font-size:15.5pt;line-height:1.4;margin:6px 0 0 1.2em"><li style="margin:4px 0">More households take GLP-1 weight-loss drugs. <span style="color:var(--muted-color)">Market: snack foods.</span></li><li style="margin:4px 0">The $7,500 federal tax credit for new electric cars ends on September 30, 2025. <span style="color:var(--muted-color)">Market: new electric cars, that September.</span></li><li style="margin:4px 0">Insurance for tankers sailing through the Strait of Hormuz jumps. <span style="color:var(--muted-color)">Market: gasoline.</span></li><li style="margin:4px 0">TSMC&#8217;s newest chips pack more transistors onto each wafer. <span style="color:var(--muted-color)">Market: computer chips.</span></li><li style="margin:4px 0">Your class&#8217;s first headline, written by your class (printed on card 5). <span style="color:var(--muted-color)">Market: the card says.</span></li><li style="margin:4px 0">Your class&#8217;s second headline (card 6). <span style="color:var(--muted-color)">Market: the card says.</span></li></ol><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">At your table, sort the six cards: <b>which curve</b> moved, and <b>which way</b>? Then each of you votes on your phone.</div>
+</section>
+<section id="n2-cardsort-vote1">
+<h2>Vote: cards 1&ndash;3</h2>
+<div style="display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:center;margin:6px 0"><div style="font-size:13.5pt;line-height:1.35"><b>1.</b> More households take GLP-1 weight-loss drugs. <span style="color:var(--muted-color)">Market: snack foods.</span></div><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-card1" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:0;font-size:11.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply left</div></div></div><div style="display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:center;margin:6px 0"><div style="font-size:13.5pt;line-height:1.35"><b>2.</b> The $7,500 federal tax credit for new electric cars ends on September 30, 2025. <span style="color:var(--muted-color)">Market: new electric cars, that September.</span></div><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-card2" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:0;font-size:11.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply left</div></div></div><div style="display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:center;margin:6px 0"><div style="font-size:13.5pt;line-height:1.35"><b>3.</b> Insurance for tankers sailing through the Strait of Hormuz jumps. <span style="color:var(--muted-color)">Market: gasoline.</span></div><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-card3" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:0;font-size:11.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply left</div></div></div>
+</section>
+<section id="n2-cardsort-vote2">
+<h2>Vote: cards 4&ndash;6</h2>
+<div style="display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:center;margin:6px 0"><div style="font-size:13.5pt;line-height:1.35"><b>4.</b> TSMC&#8217;s newest chips pack more transistors onto each wafer. <span style="color:var(--muted-color)">Market: computer chips.</span></div><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-card4" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:0;font-size:11.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply left</div></div></div><div style="display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:center;margin:6px 0"><div style="font-size:13.5pt;line-height:1.35"><b>5.</b> Your class&#8217;s first headline, written by your class (printed on card 5). <span style="color:var(--muted-color)">Market: the card says.</span></div><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-card5" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:0;font-size:11.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply left</div></div></div><div style="display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:center;margin:6px 0"><div style="font-size:13.5pt;line-height:1.35"><b>6.</b> Your class&#8217;s second headline (card 6). <span style="color:var(--muted-color)">Market: the card says.</span></div><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-card6" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:0;font-size:11.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Demand right</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Demand left</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Supply right</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Supply left</div></div></div>
+</section>
+<section id="n2-cardsort-answers">
+<h2>The sort</h2>
+<table style="font-size:13.5pt;line-height:1.3;border-collapse:collapse;width:100%"><tr><td style="padding:4px 10px">1. More households take GLP-1 weight-loss drugs.</td><td style="padding:4px 10px;font-weight:700;white-space:nowrap">Demand left</td><td style="padding:4px 10px;font-size:12.5pt">Tastes: snack demand shifts left.</td></tr><tr><td style="padding:4px 10px">2. The $7,500 federal tax credit for new electric cars ends on September 30, 2025.</td><td style="padding:4px 10px;font-weight:700;white-space:nowrap">Demand right</td><td style="padding:4px 10px;font-size:12.5pt">Expectations: buyers rush in before the deadline, demand shifts right (then left after).</td></tr><tr><td style="padding:4px 10px">3. Insurance for tankers sailing through the Strait of Hormuz jumps.</td><td style="padding:4px 10px;font-weight:700;white-space:nowrap">Supply left</td><td style="padding:4px 10px;font-size:12.5pt">Input prices: supply shifts left.</td></tr><tr><td style="padding:4px 10px">4. TSMC&#8217;s newest chips pack more transistors onto each wafer.</td><td style="padding:4px 10px;font-weight:700;white-space:nowrap">Supply right</td><td style="padding:4px 10px;font-size:12.5pt">Technology: supply shifts right.</td></tr><tr><td style="padding:4px 10px">5. Your class&#8217;s first headline, written by your class (printed on card 5).</td><td style="padding:4px 10px;font-weight:700;white-space:nowrap">your call</td><td style="padding:4px 10px;font-size:12.5pt">The table that wrote it explains.</td></tr><tr><td style="padding:4px 10px">6. Your class&#8217;s second headline (card 6).</td><td style="padding:4px 10px;font-weight:700;white-space:nowrap">your call</td><td style="padding:4px 10px;font-size:12.5pt">The table that wrote it explains.</td></tr></table>
+</section>
+</section>
+<section id="n2-egg-case">
+<h2>The egg case</h2>
+<div style="display:grid;grid-template-columns:1fr 1.1fr;gap:16px;"><div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>Scene.</b> Bird flu since 2022: about 168 million birds lost.</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">\(Q^d = 195 - 5p\)<br>\(Q^s = 150 + 10p\) before<br>\(Q^s = 120 + 10p\) after</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>$3</b> and <b>180</b> million dozen a week before; <b>$5</b> and <b>170</b> after.</div></div><div><div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 540 350" width="540" height="350" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="78" y1="292.0" x2="516" y2="292.0" stroke="#3A3632" stroke-width="2"/><line x1="78" y1="292.0" x2="78" y2="34" stroke="#3A3632" stroke-width="2"/><text x="68" y="298.0" font-size="18" text-anchor="end" fill="#3A3632">$0</text><text x="68" y="233.5" font-size="18" text-anchor="end" fill="#3A3632">$2</text><text x="68" y="169.0" font-size="18" text-anchor="end" fill="#3A3632">$4</text><text x="68" y="104.5" font-size="18" text-anchor="end" fill="#3A3632">$6</text><text x="68" y="40.0" font-size="18" text-anchor="end" fill="#3A3632">$8</text><text x="78.0" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">140</text><text x="203.14285714285714" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">160</text><text x="328.2857142857143" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">180</text><text x="453.42857142857144" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">200</text><text x="297.0" y="344" font-size="18" text-anchor="middle" fill="#3A3632">millions of dozens a week</text><text x="68" y="16" font-size="18" fill="#3A3632" text-anchor="end">price</text><line x1="422.1" y1="292.0" x2="171.9" y2="34.0" stroke="#2F6F8F" stroke-width="4"/><text x="416.1" y="280.0" font-size="19" font-weight="700" fill="#2F6F8F" text-anchor="start">demand</text><line x1="140.6" y1="292.0" x2="516.0" y2="98.5" stroke="#C47B5A" stroke-width="4" stroke-dasharray="9 7"/><text x="213.1" y="279.8" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="start">before</text><line x1="78.0" y1="227.5" x2="453.4" y2="34.0" stroke="#C47B5A" stroke-width="4"/><text x="378.9" y="62.2" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="end">after</text><circle cx="328.3" cy="195.2" r="8" fill="#1F7A5A"/><circle cx="265.7" cy="130.8" r="8" fill="#B03A2E"/></svg></div></div></div>
+</section>
+<section>
+<section id="n2-predict-signs">
+<h2>As the hens come back: predict both signs</h2>
+<p style="font-size:18pt;text-align:center;margin:12px 0">Supply moves back out. Before any number: what happens to the price, and to the dozens sold?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-signs" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Price up, quantity up</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price up, quantity down</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Price down, quantity down</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Price down, quantity up</div></div>
+</section>
+<section id="n2-predict-reveal">
+<h2>Price down, quantity up</h2>
+<div class="poll-results-chart" data-poll-id="s27m02-econ2316-poll-signs" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:140px;margin:12px 60px 34px;"></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Supply moves out along the same demand line: <b>opposite directions</b>, price down and quantity up. Now: by how much?</div>
+</section>
+</section>
+<section id="n2-comparative-statics">
+<h2>Comparing two equilibria</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">We rarely care about one equilibrium. We care how it <b>moves</b> when something changes. Comparing the old with the new is <b>comparative statics</b>.</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Before the flu</b><br>\(Q^d = 195 - 5p,\; Q^s = 150 + 10p\)<br>\((p^*, Q^*) = ($3,\ 180)\)</div></div><div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>After</b><br>supply \(\to 120 + 10p\)<br>\((p^*, Q^*) = ($5,\ 170)\)</div></div></div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">In one line: \((3, 180) \to (5, 170)\). The graph gives the direction; the algebra gives the size.</div></div>
+</section>
+<section id="n2-recovery">
+<h2>The egg recovery, solved once</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Supply recovers by \(\alpha\): \(Q^s = 120 + 10p + \alpha\), with \(Q^d = 195 - 5p\).</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div class="fragment" data-fragment-index="1"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Set them equal: \(195 - 5p = 120 + 10p + \alpha\)<br>\(p^*(\alpha) = 5 - \dfrac{\alpha}{15}\)<br>\(\dfrac{dp^*}{d\alpha} = -\dfrac{1}{15}\)</div></div></div><div><div class="fragment" data-fragment-index="2"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Into demand: \(Q^*(\alpha) = 170 + \dfrac{\alpha}{3}\)<br>\(\dfrac{dQ^*}{d\alpha} = +\dfrac{1}{3}\)</div></div></div></div><div class="fragment" data-fragment-index="3"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Half the hens back, \(\alpha = 15\): \(p^* = $4\), \(Q^* = 175\). All back, \(\alpha = 30\): $3 and 180, where we started.</div></div>
+</section>
+<section id="n2-sign-both">
+<h2>Heads up: sign both derivatives</h2>
+<div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Getting the sign of \(dp^*/d\alpha\) right does not tell you the sign of \(dQ^*/d\alpha\). Sign each one.</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Supply shifts</b>: \(p\) and \(Q\) move in <b>opposite</b> directions.<br>Out: \(p\downarrow, Q\uparrow\). In (the flu): \(p\uparrow, Q\downarrow\).</div></div><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Demand shifts</b>: \(p\) and \(Q\) move in the <b>same</b> direction.<br>Out: \(p\uparrow, Q\uparrow\). In: \(p\downarrow, Q\downarrow\).</div></div></div>
+</section>
+<section>
+<section id="n2-hotels-vote1">
+<h2>Team poll: concert tour and new hotels</h2>
+<p style="font-size:19pt;text-align:center;margin:10px 0">A big concert tour comes to Boston the same month two new hotels open. What happens to the price of a hotel room, and to rooms rented?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n2-hotels1" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Price up, rooms rented up</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price unclear, rooms rented up</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Price up, rooms rented unclear</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Price unclear, rooms rented unclear</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n2-hotels-vote2">
+<h2>Vote again, after your table</h2>
+<p style="font-size:19pt;text-align:center;margin:10px 0">A big concert tour comes to Boston the same month two new hotels open. What happens to the price of a hotel room, and to rooms rented?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n2-hotels2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Price up, rooms rented up</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price unclear, rooms rented up</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Price up, rooms rented unclear</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Price unclear, rooms rented unclear</div></div>
+</section>
+<section id="n2-hotels-reveal">
+<h2>Answer: B, rooms rented up; price unclear</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n2-hotels1" data-choices="A=Up, up|B=Unclear, up|C=Up, unclear|D=Unclear, unclear"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n2-hotels2" data-choices="A=Up, up|B=Unclear, up|C=Up, unclear|D=Unclear, unclear"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">The tour moves <b>demand out</b>; the hotels move <b>supply out</b>. Both push rooms rented <b>up</b>: certain. On price they pull opposite ways, so the bigger shift decides.</div>
+</section>
+</section>
+<section>
+<section id="n2-tp2-vote1">
+<h2>Team poll: predict the recovery</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">In 1985 a new console arrives with <b>tight licensing</b> (five games per publisher a year): supply pulls back <b>in</b>. Its <b>seal of quality</b> brings buyers back: demand moves <b>out</b>.</div><p style="font-size:17pt;text-align:center;margin:6px 0 0">From the diagram alone, which change is certain?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n2-tp21" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Both price and quantity rise</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price rises; quantity unclear</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Quantity rises; price unclear</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Both return to 1982 levels</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n2-tp2-vote2">
+<h2>Vote again, after your table</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">In 1985 a new console arrives with <b>tight licensing</b> (five games per publisher a year): supply pulls back <b>in</b>. Its <b>seal of quality</b> brings buyers back: demand moves <b>out</b>.</div><p style="font-size:17pt;text-align:center;margin:6px 0 0">From the diagram alone, which change is certain?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n2-tp22" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Both price and quantity rise</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price rises; quantity unclear</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Quantity rises; price unclear</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Both return to 1982 levels</div></div>
+</section>
+<section id="n2-tp2-reveal">
+<h2>Answer: B, price rises; quantity unclear</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n2-tp21" data-choices="A=Both rise|B=Price rises|C=Quantity rises|D=1982 levels"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n2-tp22" data-choices="A=Both rise|B=Price rises|C=Quantity rises|D=1982 levels"></div></div></div></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;"><div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Price:</b> supply in and demand out both push it <b>up</b>. Certain.<br><b>Quantity:</b> supply in pulls it down, demand out pushes it up. Depends.</div></div><div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14.5pt;line-height:1.5;"><b>What happened:</b> games sold for $20 to $60 by early 1988. US sales: $100 million (1985), $430 million (1986), $1.1 billion (1987). Sales grew, so demand&#8217;s shift was bigger.</div></div></div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:4px">Wall Street Journal, 1988</p>
+</section>
+</section>
+<section id="n2-ai-grid">
+<h2>Then and now: AI on the same grid</h2>
+<div style="display:grid;grid-template-columns:1.05fr 1fr;gap:18px;"><div><table style="font-size:14pt;line-height:1.3;border-collapse:collapse;width:100%"><tr style="font-weight:700"><td style="padding:5px 10px">Supply</td><td style="padding:5px 10px">Demand</td><td style="padding:5px 10px">Certain</td><td style="padding:5px 10px">Depends</td><td style="padding:5px 10px">Case</td></tr><tr><td style="padding:5px 10px">out</td><td style="padding:5px 10px">in</td><td style="padding:5px 10px">price falls</td><td style="padding:5px 10px">quantity</td><td style="padding:5px 10px">1983: the crash</td></tr><tr><td style="padding:5px 10px">in</td><td style="padding:5px 10px">out</td><td style="padding:5px 10px">price rises</td><td style="padding:5px 10px">quantity</td><td style="padding:5px 10px">1985: the recovery</td></tr><tr><td style="padding:5px 10px">out</td><td style="padding:5px 10px">out</td><td style="padding:5px 10px">quantity rises</td><td style="padding:5px 10px">price</td><td style="padding:5px 10px"><b>AI today?</b> Your table</td></tr><tr><td style="padding:5px 10px">in</td><td style="padding:5px 10px">in</td><td style="padding:5px 10px">quantity falls</td><td style="padding:5px 10px">price</td><td style="padding:5px 10px">name a case</td></tr></table></div><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14.5pt;line-height:1.5;">Price at a fixed quality: <b>$20.00 &rarr; $0.07</b> per million tokens (Nov 2022 to Oct 2024).</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14.5pt;line-height:1.5;">Tokens a month at one company: <b>9.7 trillion &rarr; over 3.2 quadrillion</b> (May 2024 to May 2026).</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14.5pt;line-height:1.5;">Invested in AI worldwide in 2025: <b>$581.69 billion</b>.</div></div></div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Tables:</b> which change is certain, and what does the price say about which shift was bigger? Then: what would you look up to tell a boom from a 1983? Unsold stock, revenue flat while units rise, or demand moving in?</div>
+</section>
+<section id="n2-four-steps">
+<h2>Four steps, every time</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>1. Clear the market.</b> \(70 - 10p = -20 + 20p\) &rArr; \(p^* = $3\), \(Q^* = 40\)</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>2. Write the new curve.</b> Supply loses 60 at every price: \(\tilde Q^s = -80 + 20p\)</div></div><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>3. Clear it again.</b> \(70 - 10p = -80 + 20p\) &rArr; \($5\), \(20\)</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>4. Read it.</b> Price $3 &rarr; $5, quantity 40 &rarr; 20: opposite directions, supply moved.</div></div></div>
+</section>
+<section>
+<section id="n2-pair">
+<h2>Pair problem: two shocks to the egg market</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">Before: \(Q^d = 195 - 5p\), \(Q^s = 150 + 10p\). Price $3, 180 million dozen a week. Buyers&#8217; gain $3.24 billion a week.</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>Partner A: a supply shock</b><br>Bird flu: \(Q^s = 120 + 10p\)</div></div><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>Partner B: a demand shock</b><br>Baking season: buyers want 30 million more dozen at every price, \(Q^d = 225 - 5p\)</div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">On paper: the new \(p^*\) and \(Q^*\), then the buyers&#8217; gain, \(\tfrac12 \times Q^* \times (\text{choke price} - p^*)\). Compare with your partner.</div>
+</section>
+<section id="n2-pair-answer">
+<h2>Same price, opposite stories</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>A:</b> \(p^* = $5\), \(Q^* = 170\)<br>Buyers&#8217; gain: \(\tfrac12 \times 170 \times (39 - 5) = 2,890\) million: <b>$2.89 billion</b></div></div><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>B:</b> \(p^* = $5\), \(Q^* = 200\)<br>Buyers&#8217; gain: \(\tfrac12 \times 200 \times (45 - 5) = 4,000\) million: <b>$4.00 billion</b></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;">Both prices are $5. But in A quantity fell and buyers lost; in B quantity rose and buyers gained. The price alone does not tell you which curve moved: the quantity does.</div>
+</section>
+</section>
+<section id="ch2-takeaways">
+     <h2>
+      <i class="fa-solid fa-key" style="color: var(--accent-color);">
+      </i>
+      Key Takeaways
+     </h2>
+     <ol style="font-size: 14pt; line-height: 1.75; padding-left: 24px; margin-top: 8px; list-style: decimal;">
+      <li>
+       <strong>
+        Demand and supply are functions, not curves.
+       </strong>
+       Algebra beats eyeballing. Linear: \(p^* = (a-c)/(b+d)\).
+      </li>
+      <li>
+       <strong>
+        Surplus is an area.
+       </strong>
+       For linear demand the area is a triangle, so the geometry is exact &mdash; and real policies (NYC congestion pricing) get valued this way, in dollars.
+      </li>
+      <li>
+       <strong>
+        Comparative statics is one formula.
+       </strong>
+       Total-differentiate the market-clearing condition; sign both \(dp^*/d\alpha\) and \(dQ^*/d\alpha\) separately.
+      </li>
+      <li>
+       <strong>
+        Movement along &ne; shift.
+       </strong>
+       Two different partial derivatives. Co-movement direction of \(p\) and \(Q\) is the diagnostic.
+      </li>
+      <li>
+       <strong>
+        Linear is a starting point.
+       </strong>
+       Ch 3 generalizes via elasticity.
+      </li>
+     </ol>
+     <div class="key-result" style="margin-top: 18px;">
+      <p>
+       The grocery manager from the opening hook now has the tools to translate USDA's Q3 flock forecast into a Q4 shelf price. The rest of the book generalizes the toolkit.
+      </p>
+     </div>
+</section>
+<section id="n3-ranking">
+<h2>Chapter 3: your ranking</h2>
+<p style="font-size:17pt;text-align:center;margin:2px 0 8px">Each costs 20% more. What would you cut&hellip;</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;"><div><div><p style="font-size:15pt;text-align:center;margin:0"><b>most</b></p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-rank-most" data-choices="A=Coffee|B=Gas|C=Streaming|D=Eggs"></div></div></div><div><div><p style="font-size:15pt;text-align:center;margin:0"><b>least</b></p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-rank-least" data-choices="A=Coffee|B=Gas|C=Streaming|D=Eggs"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">The same 20% price rise cuts buying a lot for some goods and hardly at all for others. Chapter 3 puts a number on that: <b>elasticity</b>.</div>
+</section>
+<section>
+<section id="n3-detective">
+<h2>Economic detective: who is this price meant for?</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>The scene.</b> A supermarket shelf. Three cartons of orange juice side by side: the store brand, a name brand, an organic one.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>The puzzle.</b> They cost about the same to make. So why such different prices, and why put the cheap one right next to the dear one?</div></div><div class="fragment" data-fragment-index="2"><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-oj" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The cheap one is a mistake</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Each price is meant for a different shopper</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) They cost very different amounts to make</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) To make the shelf look full</div></div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:8px">After Harford (2006)</p>
+</section>
+<section id="n3-detective-reveal">
+<h2>Shoppers sort themselves</h2>
+<div class="poll-results-chart" data-poll-id="s27m02-econ2316-poll-oj" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:120px;margin:12px 60px 34px;"></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>The idea.</b> Shoppers differ in how much a higher price cuts their buying. That is <b>elasticity</b>.</div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>The answer.</b> Each price is meant for a different shopper. Those who watch prices pick the store brand; those who don&#8217;t pick the others. Shoppers sort themselves, and the store earns more than with one price. Chapter 12 comes back to this.</div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:6px">After Harford (2006)</p>
+</section>
+</section>
+<section id="ch2-austin-cleveland">
+     <h2>
+      <i class="fa-solid fa-house" style="color: var(--accent-color);">
+      </i>
+      Austin vs Cleveland &mdash; Same Shock, Different Supply Slopes
+     </h2>
+     <div style="display: grid; grid-template-columns: 1fr 1.4fr; gap: 22px; align-items: center;">
+      <div>
+       <p style="font-size: 14pt; line-height: 1.6;">
+        Same national-level demand pulse (post-2020 remote-work + migration),
+        <strong>
+         dramatically different metro paths
+        </strong>
+        .
+       </p>
+       <div style="background: #f8f6f3; padding: 14px 20px; border-radius: 10px; margin-top: 10px;">
+        <p style="font-size: 13pt; line-height: 1.6; margin: 0;">
+         <strong>
+          Austin:
+         </strong>
+         sharp 2021&ndash;2022 rent spike, partial 2023&ndash;2024 moderation. Supply slope close to SR (zoning, geography, slow permitting).
+        </p>
+        <p style="font-size: 13pt; line-height: 1.6; margin-top: 6px;">
+         <strong>
+          Cleveland:
+         </strong>
+         smoother growth. Supply slope closer to LR (more elastic).
+        </p>
+       </div>
+       <p style="font-size: 12pt; color: var(--muted-color); margin-top: 10px; font-style: italic;">
+        Source: Zillow Observed Rent Index (ZORI), 2020&ndash;2026.
+       </p>
+       <div style="background:#f0f5f8;border-left:4px solid var(--secondary-color);border-radius:8px;padding:9px 15px;margin-top:10px;">
+        <p style="font-size:12pt;line-height:1.5;margin:0;"><strong>Design condition for what follows.</strong> In the model we are about to build, both cities get the <em>identical</em> demand shock from the <em>identical</em> starting rent &mdash; so anything that differs in the outcome has to come from <strong>supply</strong>.</p>
+       </div>
+      </div>
+      <div style="text-align: center;">
+       <img alt="ZORI rent paths for Austin (steep 2021-2022 spike) vs Cleveland (smoother growth) 2020-2026" class="figure" src="figures/figure_009_metro_rents.png" style="max-width: 100%; max-height: 460px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); border-radius: 6px;">
+      </div>
+     </div>
+</section>
+<section>
+<section id="n3-tp3-vote1">
+<h2>Team poll: Austin against Cleveland</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Both cities start at the same <b>$3,000</b> rent and get the <b>same</b> demand shock. Austin rents rise <b>18.2%</b>; Cleveland rents rise <b>10%</b>.</div><p style="font-size:17pt;text-align:center;margin:6px 0 0">What produced the gap?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n3-tp31" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Austin&#8217;s demand shock was bigger</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Austin&#8217;s supply curve is steeper</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Both A and B</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Cleveland renters are more price-sensitive</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n3-tp3-vote2">
+<h2>Vote again, after your table</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Both cities start at the same <b>$3,000</b> rent and get the <b>same</b> demand shock. Austin rents rise <b>18.2%</b>; Cleveland rents rise <b>10%</b>.</div><p style="font-size:17pt;text-align:center;margin:6px 0 0">What produced the gap?</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-n3-tp32" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Austin&#8217;s demand shock was bigger</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Austin&#8217;s supply curve is steeper</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Both A and B</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Cleveland renters are more price-sensitive</div></div>
+</section>
+<section id="n3-tp3-reveal">
+<h2>Answer: B, Austin&#8217;s supply is steeper</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n3-tp31" data-choices="A=Demand|B=Steeper supply|C=Both|D=Renters"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m02-econ2316-poll-n3-tp32" data-choices="A=Demand|B=Steeper supply|C=Both|D=Renters"></div></div></div></div><div style="display:grid;grid-template-columns:1.15fr 1fr;gap:14px;"><div><img src="figures/figure_austin_cleveland.png" alt="Two panels with the same demand shift from $3,000: Austin's steep supply sends rent to $3,545 (up 18.2%) and adds 0.5 thousand homes; Cleveland's flatter supply sends rent to $3,300 (up 10%) and adds 3.0 thousand homes." style="width:100%;max-height:300px;object-fit:contain"></div><div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14pt;line-height:1.5;">Same shock, same start: the only difference left is the supply curve. Austin adds 0.1 thousand homes per $1 of rent; Cleveland adds 1.0 (zoning, slow permits).</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14pt;line-height:1.5;">Steep supply turns a shock into <b>rent</b>; flat supply turns it into <b>homes</b>.</div></div></div>
+</section>
+</section>
+<section id="n3-egg-case">
+<h2>The egg case</h2>
+<div style="display:grid;grid-template-columns:1fr 1.1fr;gap:16px;"><div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>Scene.</b> Bird flu since 2022: about 168 million birds lost.</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">\(Q^d = 195 - 5p\)<br>\(Q^s = 150 + 10p\) before<br>\(Q^s = 120 + 10p\) after</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>$3</b> and <b>180</b> million dozen a week before; <b>$5</b> and <b>170</b> after.</div></div><div><div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 540 350" width="540" height="350" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="78" y1="292.0" x2="516" y2="292.0" stroke="#3A3632" stroke-width="2"/><line x1="78" y1="292.0" x2="78" y2="34" stroke="#3A3632" stroke-width="2"/><text x="68" y="298.0" font-size="18" text-anchor="end" fill="#3A3632">$0</text><text x="68" y="233.5" font-size="18" text-anchor="end" fill="#3A3632">$2</text><text x="68" y="169.0" font-size="18" text-anchor="end" fill="#3A3632">$4</text><text x="68" y="104.5" font-size="18" text-anchor="end" fill="#3A3632">$6</text><text x="68" y="40.0" font-size="18" text-anchor="end" fill="#3A3632">$8</text><text x="78.0" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">140</text><text x="203.14285714285714" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">160</text><text x="328.2857142857143" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">180</text><text x="453.42857142857144" y="316.0" font-size="18" text-anchor="middle" fill="#3A3632">200</text><text x="297.0" y="344" font-size="18" text-anchor="middle" fill="#3A3632">millions of dozens a week</text><text x="68" y="16" font-size="18" fill="#3A3632" text-anchor="end">price</text><line x1="422.1" y1="292.0" x2="171.9" y2="34.0" stroke="#2F6F8F" stroke-width="4"/><text x="416.1" y="280.0" font-size="19" font-weight="700" fill="#2F6F8F" text-anchor="start">demand</text><line x1="140.6" y1="292.0" x2="516.0" y2="98.5" stroke="#C47B5A" stroke-width="4" stroke-dasharray="9 7"/><text x="213.1" y="279.8" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="start">before</text><line x1="78.0" y1="227.5" x2="453.4" y2="34.0" stroke="#C47B5A" stroke-width="4"/><text x="378.9" y="62.2" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="end">after</text><circle cx="328.3" cy="195.2" r="8" fill="#1F7A5A"/><circle cx="265.7" cy="130.8" r="8" fill="#B03A2E"/></svg></div></div></div>
+</section>
+<section>
+<section id="n3-slope">
+<h2>Refresher: marginal means slope</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>Marginal</b> = the change from one more unit. On a graph it is the <b>slope</b>; in calculus, the <b>derivative</b>.</div><p style="font-size:18pt;text-align:center;margin:10px 0 0">Egg demand \(Q^d = 195 - 5p\). One dollar more: how does \(Q\) change? \(dQ/dp = \;?\)</p><div class="poll-grid" data-poll-id="s27m02-econ2316-poll-slope" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:17pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) &minus;5</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) &minus;1/5</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) 195</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) 39</div></div>
+</section>
+<section id="n3-slope-reveal">
+<h2>\(dQ/dp = -5\), everywhere on the line</h2>
+<div class="poll-results-chart" data-poll-id="s27m02-econ2316-poll-slope" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:120px;margin:12px 60px 34px;"></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;">One dollar more, 5 million fewer dozen a week, at every price. Elasticity at a point uses that slope:<br>\(\varepsilon = \dfrac{dQ}{dp} \times \dfrac{p}{Q}\)</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;">The slope stays the same along the line. The elasticity does not, because \(p/Q\) changes.</div></div>
+</section>
+</section>
+<section id="ch3-formula">
+  <h2>The point-elasticity formula</h2>
+  <div class="key-result" style="margin: 8px 0 14px;">
+    <p style="text-align: center; font-size: 18pt;">
+      \[\varepsilon_D = \frac{dQ}{dp} \cdot \frac{p}{Q}.\]
+    </p>
+  </div>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+    <div style="background: #f8f6f3; padding: 14px 20px; border-radius: 10px; border-left: 4px solid var(--secondary-color);">
+      <p style="font-size: 13pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Two pieces</p>
+      <p style="font-size: 14pt; line-height: 1.55; margin-top: 6px;">
+        \(dQ/dp\) is the <strong>quantity response</strong> &mdash; units per \$1. We draw \(p\) up the vertical axis, so this is the <strong>reciprocal</strong> of the slope you see, not the slope itself. \(p/Q\) <strong>rescales</strong> it into percentage units.
+      </p>
+    </div>
+    <div style="background: #fef9f3; padding: 14px 20px; border-radius: 10px; border-left: 4px solid var(--accent-color);">
+      <p style="font-size: 13pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Sign matters</p>
+      <p style="font-size: 14pt; line-height: 1.55; margin-top: 6px;">
+        Law of demand: \(dQ/dp &lt; 0\), so \(\varepsilon_D &lt; 0\). <strong>Micro Theory keeps the sign.</strong> No absolute-value hiding.
+      </p>
+    </div>
+  </div>
+  <p style="font-size: 13pt; color: var(--muted-color); margin-top: 12px; text-align: center;">
+    Same vocabulary: \(|\varepsilon|&gt;1\) elastic &middot; \(|\varepsilon|&lt;1\) inelastic &middot; \(|\varepsilon|=1\) unit elastic &middot; \(0\) perfectly inelastic &middot; \(\infty\) perfectly elastic.
+  </p>
+  <div style="background:#fdf0f0;border-left:4px solid var(--danger-color);border-radius:8px;padding:9px 16px;margin-top:11px;">
+    <p style="font-size:12.5pt;line-height:1.5;margin:0;"><strong>Units discipline.</strong> \(\varepsilon_D\) is unit-free &mdash; but \(dQ/dp\) and \(Q\) are <em>not</em>. Every demand function in this chapter is printed <strong>with its units</strong>, and you should read the numbers out in full: <em>&ldquo;two hundred forty thousand entries a day,&rdquo;</em> never <em>&ldquo;240.&rdquo;</em> Write \(240\) where the curve means \(240{,}000\) and \(\varepsilon=-0.25\) becomes \(-250\) &mdash; off by a factor of a thousand, with nothing in the algebra to catch it.</p>
+  </div>
+</section>
+<section id="n3-room-elasticity">
+<h2>Your own elasticity</h2>
+<div id="m02-room-elas" class="mathjax_ignore tex2jax_ignore" style="min-height:250px"></div><div class="poll-number-results" data-poll-id="s27m01-econ2316-poll-wtp" data-min="0" data-max="2000" data-unit="$" style="display:none"></div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Tables:</b> percent change in the number of buyers &divide; percent change in the price. Hold up your number.</div><div id="m02-egg-backup" style="display:none"><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Backup, the egg line:</b> <table style='font-size:14pt;border-collapse:collapse;margin-top:4px'><tr><td style="padding:4px 12px">$3</td><td style="padding:4px 12px">180</td><td style="padding:4px 12px">\(-5 \times 3/180 = -0.083\)</td></tr><tr><td style="padding:4px 12px">$5</td><td style="padding:4px 12px">170</td><td style="padding:4px 12px">\(-5 \times 5/170 = -0.147\)</td></tr></table></div></div>
+</section>
+<section id="n2-check1">
+<h2>Which-way check 1</h2>
+<div style="display:flex;flex-direction:column;justify-content:center;height:520px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:20pt;line-height:1.5;text-align:center"><b>On paper, alone.</b> Three items: which way does something move, and why?</div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;text-align:center">Phones away. Name and NUID at the top. Everything you need is printed on the paper.</div></div>
+</section>
+
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    keyboard: { 33: function(){ Reveal.prev(); }, 34: function(){ Reveal.next(); } },
+    hash: true,
+    controls: true,
+  controlsLayout: 'edges',
+    progress: true,
+    slideNumber: 'all',
+    showSlideNumber: 'all',
+    transition: 'slide',
+    width: 1280,
+    height: 720,
+    margin: 0.04,
+    minScale: 0.2,
+    maxScale: 2.0
+  });
+  // Mark section-divider slides so the CSS hook in styles.css can swap the bg
+  Reveal.on('slidechanged', e => {
+    const v = document.querySelector('.reveal-viewport') || document.body;
+    if (e.currentSlide.classList.contains('section-divider')) v.classList.add('is-section-divider');
+    else v.classList.remove('is-section-divider');
+  });
+</script>
+
+<style>
+ .cd-wrap{position:fixed;top:0;left:50%;transform:translateX(-50%) translateY(-100%);z-index:9999;transition:transform .4s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+ .cd-wrap.visible{transform:translateX(-50%) translateY(0)}
+ .cd-wrap.hiding{transform:translateX(-50%) translateY(-100%)}
+ .cd-pill{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#1e3a5f,#2a5a8a);color:#fff;padding:10px 24px;border-radius:0 0 16px 16px;box-shadow:0 4px 20px rgba(0,0,0,.3);font-family:'SF Mono',Menlo,monospace;pointer-events:auto}
+ .cd-pill .cd-time{font-size:32px;font-weight:700;letter-spacing:2px;min-width:80px;text-align:center}
+ .cd-pill .cd-label{font-size:11px;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1px}
+ .cd-pill .cd-bar{width:120px;height:4px;background:rgba(255,255,255,.15);border-radius:2px;overflow:hidden}
+ .cd-pill .cd-fill{height:100%;background:#4ade80;border-radius:2px;transition:width 1s linear,background-color .5s}
+ .cd-pill.cd-warn{background:linear-gradient(135deg,#854d0e,#a16207)}.cd-pill.cd-warn .cd-fill{background:#fbbf24}
+ .cd-pill.cd-danger{background:linear-gradient(135deg,#991b1b,#dc2626)}.cd-pill.cd-danger .cd-fill{background:#ef4444}
+ .cd-pill.cd-done{animation:cdF .5s ease 3;background:linear-gradient(135deg,#166534,#22c55e)}
+ @keyframes cdF{0%,100%{opacity:1}50%{opacity:.4}}
+</style>
+<div class="cd-wrap" id="cd-wrap">
+ <div class="cd-pill" id="cd-pill">
+  <div>
+   <div class="cd-label">Activity Timer</div>
+   <div class="cd-time" id="cd-time">0:00</div>
+  </div>
+  <div class="cd-bar"><div class="cd-fill" id="cd-fill"></div></div>
+ </div>
+</div>
+<script>
+ (function(){
+  var w=document.getElementById('cd-wrap'),p=document.getElementById('cd-pill'),t=document.getElementById('cd-time'),f=document.getElementById('cd-fill');
+  var iv=null,rem=0,total=0;
+  function upd(){var m=Math.floor(rem/60),s=rem%60;t.textContent=m+':'+(s<10?'0':'')+s;f.style.width=((rem/total)*100)+'%';}
+  function hide(){w.classList.remove('visible');w.classList.add('hiding');setTimeout(function(){w.classList.remove('hiding');p.classList.remove('cd-done','cd-warn','cd-danger');},500);}
+  function done(){p.classList.remove('cd-warn','cd-danger');p.classList.add('cd-done');t.textContent='0:00';f.style.width='100%';setTimeout(hide,4000);}
+  function start(min){if(iv){clearInterval(iv);iv=null;}total=min*60;rem=total;p.classList.remove('cd-done','cd-warn','cd-danger');w.classList.remove('hiding');w.classList.add('visible');upd();
+    iv=setInterval(function(){rem--;if(rem<=0){rem=0;clearInterval(iv);iv=null;upd();done();return;}upd();
+      var pct=rem/total;if(pct<=.15){p.classList.add('cd-danger');p.classList.remove('cd-warn');}else if(pct<=.33){p.classList.add('cd-warn');p.classList.remove('cd-danger');}},1000);}
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA')return;
+    if(e.key>='1'&&e.key<='9'&&!e.metaKey&&!e.ctrlKey&&!e.altKey){start(parseInt(e.key));}
+  });
+ })();
+</script>
+
+<style>
+ .poll-option:hover{background:#dbeafe!important;border-color:#3b82f6!important}
+ .poll-option.voted{background:#dbeafe!important;border-color:#2563eb!important;font-weight:600}
+ .poll-option.voted::after{content:" \2713";color:#2563eb}
+ .poll-option.disabled{pointer-events:none;opacity:.6}
+ .poll-bar-wrap{display:flex;flex-direction:column;align-items:center;flex:1}
+ .poll-bar{width:60px;border-radius:6px 6px 0 0;transition:height .5s ease;min-height:4px}
+ .poll-bar-label{font-size:13px;font-weight:700;margin-top:6px}
+ .poll-bar-count{font-size:20px;font-weight:700;margin-bottom:4px}
+ .poll-vote-count{text-align:center;font-size:13px;color:#888;margin-top:10px}
+ .reset-btn{display:none}body.instructor-mode .reset-btn{display:inline-block}
+</style>
+<script src="../poll.js" data-checkin></script>
+<script>
+ (function(){
+  var SU="https://dpntbrsorgbivmntwmod.supabase.co",SK="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRwbnRicnNvcmdiaXZtbnR3bW9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4NjY5NzksImV4cCI6MjA5MTQ0Mjk3OX0.7__ja5Sq2AB__iFXhj-CKZJ0l7SjUerf8mpGQlo2bxI";
+  var VID="v_"+Math.random().toString(36).slice(2,10),voted={},CL={A:"#3b82f6",B:"#22c55e",C:"#f97316",D:"#a855f7"};
+  var localCounts={};
+  var isLocal=window.location.protocol==="file:";
+  if(window.location.search.indexOf("instructor")!==-1)document.body.classList.add("instructor-mode");
+  function sf(m,p,b){var o={method:m,headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Content-Type":"application/json","Cache-Control":"no-cache, no-store","Pragma":"no-cache"}};if(b)o.body=JSON.stringify(b);return fetch(SU+"/rest/v1/"+p,o);}
+  function vote(pid,ch){if(voted[pid])return;voted[pid]=ch;var g=document.querySelector('.poll-grid[data-poll-id="'+pid+'"]');if(g)g.querySelectorAll(".poll-option").forEach(function(o){o.classList.add("disabled");if(o.dataset.choice===ch)o.classList.add("voted");});
+    if(!localCounts[pid])localCounts[pid]={};localCounts[pid][ch]=(localCounts[pid][ch]||0)+1;render(pid,localCounts[pid]);
+    if(!isLocal){sf("POST","poll_votes",(window.Poll?Poll.stamp(pid,ch):{poll_id:pid,choice:ch,voter_id:VID})).then(function(){fetchR(pid);}).catch(function(){});}}
+  function render(pid,ct){var t=0,ch=["A","B","C","D"];ch.forEach(function(k){t+=(ct[k]||0);});var c=document.querySelector('.poll-results-chart[data-poll-id="'+pid+'"]');if(c){var mx=Math.max.apply(null,ch.map(function(k){return ct[k]||0;}));if(mx===0)mx=1;var avail=Math.max(28,(c.clientHeight||parseFloat(getComputedStyle(c).height)||110)-46);var h="";ch.forEach(function(k){var n=ct[k]||0,ht=Math.max(4,(n/mx)*avail);h+='<div class="poll-bar-wrap"><div class="poll-bar-count">'+n+'</div><div class="poll-bar" style="height:'+ht+'px;background:'+CL[k]+';"></div><div class="poll-bar-label">'+k+'</div></div>';});if(t>0)h+='<div style="position:absolute;bottom:-25px;width:100%;text-align:center;font-size:12px;color:#888;">'+t+' vote'+(t!==1?"s":"")+'</div>';c.style.position="relative";if((parseFloat(getComputedStyle(c).marginBottom)||0)<28)c.style.marginBottom="28px";c.innerHTML=h;}var ce=document.querySelector('.poll-vote-count[data-poll-id="'+pid+'"]');if(ce)ce.textContent=t>0?t+" vote"+(t!==1?"s":"")+" so far":"";}
+  function fetchR(pid){if(!pid)return;if(isLocal){if(localCounts[pid])render(pid,localCounts[pid]);return;}sf("GET","poll_votes?poll_id=eq."+pid+"&select=choice"+(window.Poll?Poll.q():"")).then(function(r){return r.json();}).then(function(rows){var ct={};rows.forEach(function(r){ct[r.choice]=(ct[r.choice]||0)+1;});localCounts[pid]=ct;render(pid,ct);}).catch(function(){if(localCounts[pid])render(pid,localCounts[pid]);});}
+  window.clearPoll=function(pid){if(!confirm("Clear TODAY's votes for this poll? Earlier meetings are not touched."))return;localCounts[pid]={};render(pid,{});delete voted[pid];var g=document.querySelector('.poll-grid[data-poll-id="'+pid+'"]');if(g)g.querySelectorAll(".poll-option").forEach(function(o){o.classList.remove("disabled","voted");});if(!isLocal)sf("DELETE","poll_votes?poll_id=eq."+pid+(window.Poll?Poll.q():"")+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})());};
+  document.querySelectorAll(".poll-grid").forEach(function(g){var pid=g.dataset.pollId;if(!pid)return;g.querySelectorAll(".poll-option").forEach(function(o){o.addEventListener("click",function(){var go=function(){vote(pid,o.dataset.choice);};if(window.Poll){Poll.ready(pid,go);}else{go();}});});if(!g.parentNode.querySelector(".poll-vote-count")){var ce=document.createElement("div");ce.className="poll-vote-count";ce.dataset.pollId=pid;g.parentNode.insertBefore(ce,g.nextSibling);}fetchR(pid);if(!isLocal)setInterval(function(){if(document.hidden)return;var s=g.closest("section");if(s&&!s.classList.contains("present"))return;fetchR(pid);},5000);});
+ })();
+</script>
+<script>
+(function(){
+  var svg = document.getElementById('acmc-svg');
+  if(!svg) return;
+  var NS = 'http://www.w3.org/2000/svg';
+
+  // Cubic total cost: TC(q) = 100 + 20q - 1.5q^2 + 0.05q^3
+  //   AC(q) = TC/q          (U-shaped)
+  //   MC(q) = 20 - 3q + 0.15q^2
+  // AC is minimised where MC = AC, at q* = 18.07 (AC = MC = 14.77).
+  function TC(q){ return 100 + 20*q - 1.5*q*q + 0.05*q*q*q; }
+  function AC(q){ return TC(q)/q; }
+  function MC(q){ return 20 - 3*q + 0.15*q*q; }
+
+  var QMIN = 4, QMAX = 25, VMAX = 42;
+  var L = 52, R = 546, T = 14, B = 292;           // plot frame in viewBox units
+  function X(q){ return L + (q-QMIN)/(QMAX-QMIN)*(R-L); }
+  function Y(v){ return B - Math.max(0,Math.min(v,VMAX))/VMAX*(B-T); }
+
+  // q* where MC = AC  (solve numerically once)
+  var QSTAR = (function(){ var lo=10, hi=25;
+    for(var i=0;i<80;i++){ var m=(lo+hi)/2; if(MC(m)-AC(m) < 0) lo=m; else hi=m; }
+    return (lo+hi)/2; })();
+
+  function el(name, attrs){ var e=document.createElementNS(NS,name);
+    for(var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function path(fn, color, width){
+    var d='', n=240;
+    for(var i=0;i<=n;i++){ var q=QMIN+(QMAX-QMIN)*i/n;
+      d += (i?' L ':'M ') + X(q).toFixed(2) + ' ' + Y(fn(q)).toFixed(2); }
+    return el('path',{d:d, fill:'none', stroke:color, 'stroke-width':width,
+                      'stroke-linejoin':'round', 'stroke-linecap':'round'});
+  }
+
+  // ---------- static layer ----------
+  var g = el('g',{});
+  [0,10,20,30,40].forEach(function(v){
+    g.appendChild(el('line',{x1:L,y1:Y(v),x2:R,y2:Y(v),stroke:'#E0DCD7','stroke-width':0.8}));
+    var tx=el('text',{x:L-7,y:Y(v)+3.5,'text-anchor':'end','font-size':9,fill:'#6b6b6b'});
+    tx.textContent='$'+v; g.appendChild(tx);
+  });
+  [5,10,15,20,25].forEach(function(q){
+    var tx=el('text',{x:X(q),y:B+15,'text-anchor':'middle','font-size':9,fill:'#6b6b6b'});
+    tx.textContent=q; g.appendChild(tx);
+  });
+  g.appendChild(el('line',{x1:L,y1:T,x2:L,y2:B,stroke:'#2D2D2D','stroke-width':1.2}));
+  g.appendChild(el('line',{x1:L,y1:B,x2:R,y2:B,stroke:'#2D2D2D','stroke-width':1.2}));
+  var xl=el('text',{x:(L+R)/2,y:B+30,'text-anchor':'middle','font-size':10,fill:'#2D2D2D','font-style':'italic'});
+  xl.textContent='Quantity  q'; g.appendChild(xl);
+
+  g.appendChild(path(MC,'#C72A2A',2.4));
+  g.appendChild(path(AC,'#C47B5A',2.4));
+
+  // minimum-AC marker
+  g.appendChild(el('line',{x1:X(QSTAR),y1:Y(AC(QSTAR)),x2:X(QSTAR),y2:B,
+                           stroke:'#6B8BA4','stroke-width':1,'stroke-dasharray':'3 3',opacity:0.7}));
+  g.appendChild(el('circle',{cx:X(QSTAR),cy:Y(AC(QSTAR)),r:5,fill:'none',stroke:'#1F7A3A','stroke-width':2}));
+  var st=el('text',{x:X(QSTAR),y:Y(AC(QSTAR))-11,'text-anchor':'middle','font-size':9,
+                    fill:'#1F7A3A','font-weight':'700'});
+  st.textContent='MC = AC  (AC min)'; g.appendChild(st);
+
+  // labels on the curves
+  var la=el('text',{x:X(24.2),y:Y(AC(24.2))-8,'text-anchor':'end','font-size':11,fill:'#C47B5A','font-weight':'800'});
+  la.textContent='AC'; g.appendChild(la);
+  var lm=el('text',{x:X(23.0),y:Y(MC(23.0))-8,'text-anchor':'end','font-size':11,fill:'#C72A2A','font-weight':'800'});
+  lm.textContent='MC'; g.appendChild(lm);
+  svg.appendChild(g);
+
+  // ---------- dynamic layer ----------
+  var dyn = el('g',{});
+  var vline = el('line',{stroke:'#2D2D2D','stroke-width':1,'stroke-dasharray':'4 3',opacity:0.55});
+  var gap   = el('line',{stroke:'#4A6B85','stroke-width':7,opacity:0.30,'stroke-linecap':'round'});
+  var dAC   = el('circle',{r:5.5,fill:'#C47B5A',stroke:'#fff','stroke-width':1.6});
+  var dMC   = el('circle',{r:5.5,fill:'#C72A2A',stroke:'#fff','stroke-width':1.6});
+  var gtxt  = el('text',{'text-anchor':'middle','font-size':9.5,fill:'#4A6B85','font-weight':'800'});
+  [vline,gap,dAC,dMC,gtxt].forEach(function(n){ dyn.appendChild(n); });
+  svg.appendChild(dyn);
+
+  var slider = document.getElementById('acmc-q');
+  var oQ = document.getElementById('acmc-qval'), oAC = document.getElementById('acmc-ac');
+  var oMC = document.getElementById('acmc-mc'), oGap = document.getElementById('acmc-gap');
+  var msg = document.getElementById('acmc-msg');
+
+  function render(){
+    var q = parseFloat(slider.value);
+    // Snap onto the exact crossing. q* = 18.0644 is not a multiple of the slider
+    // step, so without this the marker can only straddle it (gap +0.16 or -0.09)
+    // and the readout would contradict the "MC = AC" message.
+    if(Math.abs(q - QSTAR) <= 0.06) q = QSTAR;
+    var a = AC(q), m = MC(q), d = a - m;
+    var xq = X(q), ya = Y(a), ym = Y(m);
+    vline.setAttribute('x1',xq); vline.setAttribute('x2',xq);
+    vline.setAttribute('y1',T);  vline.setAttribute('y2',B);
+    gap.setAttribute('x1',xq); gap.setAttribute('x2',xq);
+    gap.setAttribute('y1',ya); gap.setAttribute('y2',ym);
+    dAC.setAttribute('cx',xq); dAC.setAttribute('cy',ya);
+    dMC.setAttribute('cx',xq); dMC.setAttribute('cy',ym);
+    gtxt.setAttribute('x', xq + (q > 21 ? -26 : 26));
+    gtxt.setAttribute('y', (ya+ym)/2 + 3);
+    gtxt.textContent = (Math.abs(d) < 0.005 ? '' : 'gap ' + d.toFixed(2));
+
+    oQ.textContent  = q.toFixed(2);
+    oAC.textContent = '$' + a.toFixed(2);
+    oMC.textContent = '$' + m.toFixed(2);
+    oGap.textContent= (Math.abs(d) < 0.005 ? '' : (d > 0 ? '+' : '\u2212')) + '$' + Math.abs(d).toFixed(2);
+
+    if(Math.abs(d) < 0.005){
+      msg.style.color = '#1F7A3A';
+      msg.innerHTML = 'MC = AC \u2192 AC is flat &mdash; this is <strong>AC\u2019s minimum</strong>.';
+    } else if(d > 0){
+      msg.style.color = '#C47B5A';
+      msg.innerHTML = 'MC &lt; AC \u2192 the next unit costs less than the running average, so <strong>AC is falling</strong>.';
+    } else {
+      msg.style.color = '#C72A2A';
+      msg.innerHTML = 'MC &gt; AC \u2192 the next unit costs more than the running average, so <strong>AC is rising</strong>.';
+    }
+  }
+  slider.addEventListener('input', render);
+  render();
+})();
+</script>
+
+<script>
+(function(){
+  document.addEventListener('keydown', function(e){
+    if(typeof Reveal==='undefined') return;
+    if(!e.ctrlKey || e.metaKey || e.altKey) return;
+    var tag=((e.target&&e.target.tagName)||'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||tag==='select') return;
+    if(e.code==='KeyH' || e.keyCode===72){ Reveal.prev();  e.preventDefault(); }
+    else if(e.code==='KeyL' || e.keyCode===76){ Reveal.next(); e.preventDefault(); }
+  }, true);
+})();
+</script>
+
+<style>
+ #lb-ov{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.92);display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:2vh 2vw;}
+ #lb-ov.open{display:flex;}
+ #lb-ov img{max-width:96vw;max-height:92vh;background:#fff;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,0.6);}
+ #lb-hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;color:rgba(255,255,255,0.65);font-size:13px;letter-spacing:0.04em;}
+ #lb-btn{position:fixed;z-index:9999;display:none;padding:5px 11px;border:0;border-radius:6px;background:rgba(31,41,55,0.85);color:#fff;font:600 13px/1.2 "Source Sans 3",system-ui,sans-serif;cursor:zoom-in;box-shadow:0 2px 8px rgba(0,0,0,.25);}
+ #lb-btn:hover{background:rgba(37,99,235,0.95);}
+ #lb-btn.on{display:block;}
+</style>
+<div id="lb-ov"><img id="lb-img" alt="Enlarged image"><div id="lb-hint">Click anywhere (or press Esc) to close</div></div>
+<button id="lb-btn" type="button" aria-label="Enlarge image">&#128269; Enlarge</button>
+<script>
+(function(){
+  if(/[?&](receiver|print-pdf|export)/.test(location.search)) return;   // speaker-view previews, PDF export
+  var ov=document.getElementById('lb-ov'), im=document.getElementById('lb-img'), btn=document.getElementById('lb-btn');
+  if(!ov||!btn) return;
+  var cur=null, hideT=null, idleT=null;
+  function skip(z){ return z.closest('#title,.yt-facade,.poll-option,a,button,[data-no-zoom]'); }
+  function hide(){ clearTimeout(hideT); clearTimeout(idleT); btn.classList.remove('on'); cur=null; }
+  function open(z){ im.src=z.currentSrc||z.src; im.alt=z.alt||'Enlarged image'; ov.classList.add('open'); hide(); }
+  function close(){ ov.classList.remove('open'); }
+  function shown(z){                           // the visible picture, not the box: object-fit:contain letterboxes it
+    var b=z.getBoundingClientRect(), fit=getComputedStyle(z).objectFit, nw=z.naturalWidth, nh=z.naturalHeight;
+    if(!(fit==='contain'||fit==='scale-down')||!nw||!nh||!b.width||!b.height) return b;
+    var s=Math.min(b.width/nw,b.height/nh); if(fit==='scale-down') s=Math.min(s,1);
+    var w=nw*s, hh=nh*s;
+    return {left:b.left+(b.width-w)/2, top:b.top+(b.height-hh)/2, right:b.left+(b.width+w)/2, width:w, height:hh};
+  }
+  function show(z){
+    if(ov.classList.contains('open')) return;
+    var r=shown(z);
+    if(r.width<120||r.height<80) return;       // icons and emoji are not worth enlarging
+    clearTimeout(hideT); clearTimeout(idleT); cur=z;
+    btn.classList.add('on');
+    btn.style.top=Math.max(4,r.top+6)+'px';
+    btn.style.left=Math.max(4,r.right-btn.offsetWidth-6)+'px';
+    idleT=setTimeout(hide,2500);               // a resting pointer does not leave a button on the projector
+  }
+  document.querySelectorAll('.reveal .slides section img').forEach(function(z){
+    if(skip(z)) return;
+    z.addEventListener('mouseenter',function(){ show(z); });
+    z.addEventListener('mousemove',function(){ if(cur!==z||!btn.classList.contains('on')) show(z); else { clearTimeout(idleT); idleT=setTimeout(hide,2500); } });
+    z.addEventListener('mouseleave',function(){ hideT=setTimeout(hide,400); });
+    z.addEventListener('dblclick',function(e){ e.preventDefault(); e.stopPropagation(); open(z); });
+  });
+  btn.addEventListener('mouseenter',function(){ clearTimeout(hideT); clearTimeout(idleT); });
+  btn.addEventListener('mouseleave',function(){ hideT=setTimeout(hide,400); });
+  btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); if(cur) open(cur); });
+  ov.addEventListener('click', close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&ov.classList.contains('open')){ close(); e.stopPropagation(); } },true);
+  if(window.Reveal&&Reveal.on){ Reveal.on('slidechanged',function(){ hide(); close(); }); Reveal.on('fragmentshown',hide); Reveal.on('fragmenthidden',hide); }
+  window.addEventListener('resize',hide);
+})();
+</script>
+
+<script>
+(function () {
+  // 29 Sep 2026, Ryan: reveal's "?" panel only knew reveal's own keys. Every
+  // key the decks add (pen, timers, poll, speaker-view relays) is registered
+  // here so the panel is the one place to look. Rows depend on the window: the
+  // projector and speaker view get the instructor keys; a student's copy gets
+  // only what works for a student. Rows for features a deck lacks are skipped.
+  var q = location.search;
+  var receiver = /[?&]receiver(&|$)/.test(q), current = receiver && /postMessageEvents=true/.test(q);
+  var projector = /[?&]presenter(&|=|$)/.test(q) && !receiver;
+  if (receiver && !current) return;                         // the Upcoming pane is view-only
+  var inst = projector || current || /[?&]instructor(&|=|$)/.test(q);
+  // twice as many rows as reveal's own list: wider and tighter so it fits one screen
+  var css = document.createElement('style');
+  var H = '.reveal .overlay.overlay-help .viewport .viewport-inner';
+  css.textContent = H + '{width:min(1000px,94vw)!important;max-width:none!important;}' +
+    H + ' table{width:100%!important;}' +
+    H + ' table th,' + H + ' table td{padding:4px 12px!important;font-size:13px!important;line-height:1.3!important;}' +
+    H + ' table td:last-child{text-align:left!important;}' +
+    H + ' table th:first-child,' + H + ' table td:first-child{width:24%!important;}' +
+    H + ' .title{margin:0!important;}' + H + ' br{display:none;}' +
+    '.reveal .overlay.overlay-help .viewport{padding-top:0!important;}' + H + '{padding-top:18px!important;}';
+  document.head.appendChild(css);
+  function go() {
+    if (!Reveal.registerKeyboardShortcut) return;
+    var K = function (k, d) { Reveal.registerKeyboardShortcut(k, d); };
+    var hasTimer = !!document.getElementById('cd-wrap');
+    var hasPoll = !!document.querySelector('.poll-grid, [data-poll-voting]');
+    if (inst) {
+      K('F', 'Fullscreen &mdash; pressed in speaker view, it full-screens the <b>projector</b>');
+      K('ESC, O', 'Slide overview &mdash; from speaker view, on <b>both</b> screens (Enter or a click picks a slide)');
+      K('M', 'Move keyboard focus between the projector and speaker view (Cmd-` brings a window forward)');
+      if (hasTimer) K('1 &ndash; 9', 'Countdown timer for that many minutes (same number again hides it); starts on both screens');
+      if (hasPoll) K('T', 'Poll slide: open / close voting. In speaker view, clicking an option votes on the projector');
+    }
+    K('D', 'Pen on / off (Esc also leaves it)');
+    K('Pen: F L A R S Y', 'Free draw &middot; line &middot; arrow &middot; box &middot; shade &middot; triangle');
+    K('Pen: G N H E', 'Axis guides &middot; curve label &middot; shifted copy &middot; eraser');
+    K('Pen: [ ] Z X C P', 'Thinner &middot; thicker &middot; undo &middot; redo &middot; clear slide &middot; save as PNG');
+    K('?', 'This list');
+    // S is registered by reveal's notes plugin as a key BINDING ("Speaker notes
+    // view"), which the panel lists after these rows; a second S row would be a
+    // duplicate. Its description is not reachable through the API, so the row is
+    // amended when the panel is drawn.
+    if (inst) {
+      var wrap = document.querySelector('.reveal');
+      if (wrap && window.MutationObserver) new MutationObserver(function () {
+        var o = wrap.querySelector('.overlay-help');
+        if (!o || o.__tiS) return; o.__tiS = 1;
+        [].forEach.call(o.querySelectorAll('td'), function (td) {
+          if (td.textContent === 'Speaker notes view' && td.parentNode) td.parentNode.remove();   // v3: Ryan does not want the S row
+        });
+      }).observe(wrap, { childList: true });
+    }
+  }
+  if (window.Reveal && Reveal.isReady && Reveal.isReady()) go();
+  else if (window.Reveal && Reveal.on) Reveal.on('ready', go);
+})();
+</script>
+<script>
+(function () {
+  // public controls, cut from the presenter gate (v32) by strip_notes.py:
+  // what a student's copy of the deck always had (pen, full screen, home link). No speaker view in this build.
+  var current = false;
+  // ---- annotation: temporary marks on the slide -------------------------
+  // A whiteboard, not a document. Strokes live in memory only, keyed by
+  // slide, and are gone when the deck is closed -- asked for explicitly, so
+  // there is no storage anywhere in here.
+  //
+  // Points are kept in SLIDE units, the same 1280x720 space the laser dot
+  // uses. Canvas pixels would be wrong the moment the window is resized or
+  // the deck is thrown at a projector with a different aspect: the marks
+  // have to sit on the WORDS they were drawn on.
+  //
+  // The shape set is chosen for an economics board, not for drawing in
+  // general: a straight LINE for a budget line or a tangent, an ARROW for
+  // "demand shifts right", a RECT and a translucent SHADE for tax revenue and
+  // surplus boxes, a right TRIANGLE for deadweight loss, and GUIDES -- the
+  // dashed pair dropped from a point to the two axes, which is the single
+  // most-drawn mark in a micro lecture.
+  var Ink = (function () {
+    var PENS = [
+      { n: 'Red',    c: '#e11d48' },
+      { n: 'Blue',   c: '#2563eb' },
+      { n: 'Green',  c: '#059669' },
+      { n: 'Orange', c: '#ea580c' },
+      { n: 'Black',  c: '#111827' },
+      { n: 'Highlighter', c: 'rgba(250,204,21,.45)', hi: true }
+    ];
+    var SIZES = [2, 4, 8];            // thin / medium / thick, in slide units
+    var TOOLS = [
+      { k: 'free',  i: 'fa-pencil',           t: 'Freehand (f)' },
+      { k: 'line',  i: 'fa-slash',            t: 'Straight line (l)' },
+      { k: 'arrow', i: 'fa-arrow-right-long', t: 'Arrow — a shift (a)' },
+      { k: 'rect',  i: 'fa-square',           t: 'Rectangle (r)' },
+      { k: 'shade', i: 'fa-fill-drip',        t: 'Shaded area — revenue, surplus (s)' },
+      { k: 'tri',   i: 'fa-play',             t: 'Right triangle — deadweight loss (y)' },
+      { k: 'guide', i: 'fa-crosshairs',       t: 'Dashed guides to the axes (g)' },
+      { k: 'label', i: 'fa-font',             t: 'Curve label \u2014 D, S, MC, D\u2032 (n)' },
+      { k: 'ghost', i: 'fa-clone',            t: 'Shifted ghost of a curve \u2014 drag it across (h)' }
+    ];
+    var cv, ctx, active = false, erasing = false, pi = 0, si = 1, tool = 'free';
+    var ops = {}, undone = {}, cur = null, rcur = null, relay = null, bar = null, btn = null;
+
+    function skey() { var i = Reveal.getIndices(); return i.h + '.' + (i.v || 0); }
+    function box() { var s = document.querySelector('.reveal .slides'); return s ? s.getBoundingClientRect() : null; }
+    function width() { return PENS[pi].hi ? 24 : SIZES[si]; }
+
+    function ensure() {
+      if (cv) return;
+      cv = document.createElement('canvas');
+      cv.id = 'ti-ink';
+      cv.style.cssText = 'position:fixed;z-index:9990;pointer-events:none;touch-action:none';
+      document.body.appendChild(cv);
+      cv.addEventListener('pointerdown', down);
+      cv.addEventListener('pointermove', move);
+      window.addEventListener('pointerup', up);
+      window.addEventListener('pointercancel', up);
+      fit();
+    }
+    function fit() {
+      var r = box(); if (!r || !cv) return;
+      var dpr = window.devicePixelRatio || 1;
+      cv.style.left = r.left + 'px'; cv.style.top = r.top + 'px';
+      cv.style.width = r.width + 'px'; cv.style.height = r.height + 'px';
+      cv.width = Math.max(1, Math.round(r.width * dpr));
+      cv.height = Math.max(1, Math.round(r.height * dpr));
+      ctx = cv.getContext('2d');
+      render();
+    }
+    // Live strokes are DERIVED by replaying this slide's op log, so undo and
+    // redo are a cursor into that log and never have to reverse a partially
+    // erased stroke by hand.
+    function live() {
+      var list = [], o = ops[skey()] || [];
+      o.forEach(function (op) {
+        if (op.t === 'add') list.push(op.s);
+        else if (op.t === 'del' && op.ids) list = list.filter(function (s) { return op.ids.indexOf(s.id) < 0; });
+        else if (op.t === 'del') op.ss.forEach(function (s) {
+          var i = list.indexOf(s); if (i >= 0) list.splice(i, 1);
+        });
+      });
+      return list;
+    }
+    // One description of every shape, used for BOTH drawing and erasing, so
+    // the two can never disagree about where a mark is.
+    function paths(s) {
+      var p = s.pts, a = p[0], b = p[p.length - 1];
+      if (s.k === 'free' || !s.k) return [p];
+      if (s.k === 'line' || s.k === 'arrow') return [[a, b]];
+      if (s.k === 'rect' || s.k === 'shade')
+        return [[a, { x: b.x, y: a.y }, b, { x: a.x, y: b.y }, a]];
+      if (s.k === 'tri') return [[a, b, { x: b.x, y: a.y }, a]];
+      if (s.k === 'guide') return [[a, { x: b.x, y: a.y }], [a, { x: a.x, y: b.y }]];
+      if (s.k === 'text') return [];
+      return [p];
+    }
+    function render() {
+      if (!cv || !ctx) return;
+      var r = box(); if (!r) return;
+      var dpr = window.devicePixelRatio || 1, k = Reveal.getScale() * dpr;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      ctx.setTransform(k, 0, 0, k, 0, 0);
+      ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      var all = live(); if (rcur) all = all.concat([rcur]); if (cur) all = all.concat([cur]);
+      all.forEach(function (s) {
+        if (!s.pts.length) return;
+        ctx.save();
+        if (s.k === 'text') {
+          ctx.globalAlpha = s.ghost ? 0.6 : 1;
+          ctx.fillStyle = s.c;
+          // italic serif, because that is how a curve is labelled on a board
+          ctx.font = 'italic 700 ' + (s.size || 22) + 'px Georgia,"Times New Roman",serif';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(s.txt || '', s.pts[0].x, s.pts[0].y);
+          ctx.restore(); return;
+        }
+        ctx.strokeStyle = s.c; ctx.lineWidth = s.w;
+        if (s.ghost) { ctx.globalAlpha = 0.6; ctx.setLineDash([9, 7]); }
+        else ctx.setLineDash(s.k === 'guide' ? [7, 6] : []);
+        if (s.k === 'shade') {
+          ctx.save(); ctx.globalAlpha = 0.22; ctx.fillStyle = s.c;
+          var q = s.pts[0], z = s.pts[s.pts.length - 1];
+          ctx.fillRect(Math.min(q.x, z.x), Math.min(q.y, z.y), Math.abs(z.x - q.x), Math.abs(z.y - q.y));
+          ctx.restore();
+        }
+        paths(s).forEach(function (seg) {
+          if (seg.length < 1) return;
+          ctx.beginPath(); ctx.moveTo(seg[0].x, seg[0].y);
+          for (var i = 1; i < seg.length; i++) ctx.lineTo(seg[i].x, seg[i].y);
+          if (seg.length === 1) ctx.lineTo(seg[0].x + 0.01, seg[0].y + 0.01);
+          ctx.stroke();
+        });
+        if (s.k === 'arrow') {
+          var a = s.pts[0], b = s.pts[s.pts.length - 1];
+          var ang = Math.atan2(b.y - a.y, b.x - a.x), L = 9 + s.w * 2.2;
+          ctx.beginPath();
+          ctx.moveTo(b.x, b.y);
+          ctx.lineTo(b.x - L * Math.cos(ang - 0.42), b.y - L * Math.sin(ang - 0.42));
+          ctx.moveTo(b.x, b.y);
+          ctx.lineTo(b.x - L * Math.cos(ang + 0.42), b.y - L * Math.sin(ang + 0.42));
+          ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        ctx.restore();
+      });
+    }
+    function at(ev) {
+      var r = box(), k = Reveal.getScale() || 1;
+      return { x: (ev.clientX - r.left) / k, y: (ev.clientY - r.top) / k };
+    }
+    function push(op) {
+      if (op.t === 'add' && op.s && !op.s.id) op.s.id = Math.random().toString(36).slice(2, 10);
+      var k = skey(); (ops[k] = ops[k] || []).push(op); undone[k] = [];
+    }
+    // v25: the WHOLE log of one slide, so the other window can replace its own -- the two
+    // can then never disagree about which stroke an undo or an erase meant
+    function snap() {
+      var k = skey();
+      send({ k: 'snap', key: k, ops: JSON.parse(JSON.stringify(ops[k] || [])), undone: JSON.parse(JSON.stringify(undone[k] || [])) });
+    }
+    function snapAll() {
+      Object.keys(ops).forEach(function (k) {
+        if ((ops[k] || []).length || (undone[k] || []).length)
+          send({ k: 'snap', key: k, ops: JSON.parse(JSON.stringify(ops[k] || [])), undone: JSON.parse(JSON.stringify(undone[k] || [])) });
+      });
+    }
+    function send(m) { if (relay) relay(m); }
+    function sendMode() { send({ k: 'mode', on: active, pen: pi, size: si, tool: tool, erasing: erasing }); }
+
+    // erase whole strokes, not pixels: one op to undo, and it never leaves
+    // half a rubbed-out line behind
+    function eraseAt(p) {
+      var hit = [], R = 14;
+      live().forEach(function (s) {
+        if (s.k === 'text') {
+          var half = (s.size || 22) * 0.6, wide = (s.txt || '').length * (s.size || 22) * 0.34;
+          if (p.x > s.pts[0].x - 8 && p.x < s.pts[0].x + wide + 8 &&
+              p.y > s.pts[0].y - half && p.y < s.pts[0].y + half) hit.push(s);
+          return;
+        }
+        var segs = paths(s), i, j, pts;
+        for (i = 0; i < segs.length; i++) {
+          pts = segs[i];
+          for (j = 0; j < pts.length; j++) {
+            var dx = pts[j].x - p.x, dy = pts[j].y - p.y;
+            if (dx * dx + dy * dy < (R + s.w) * (R + s.w)) { hit.push(s); return; }
+          }
+          // a long straight edge has few vertices: walk it
+          for (j = 1; j < pts.length; j++) {
+            var A = pts[j - 1], B = pts[j], L = Math.hypot(B.x - A.x, B.y - A.y);
+            if (L < 1) continue;
+            var t = ((p.x - A.x) * (B.x - A.x) + (p.y - A.y) * (B.y - A.y)) / (L * L);
+            if (t < 0 || t > 1) continue;
+            var cx = A.x + t * (B.x - A.x), cy = A.y + t * (B.y - A.y);
+            if (Math.hypot(p.x - cx, p.y - cy) < R + s.w) { hit.push(s); return; }
+          }
+        }
+      });
+      if (hit.length) { push({ t: 'del', ids: hit.map(function (s) { return s.id; }) }); render(); paintBar(); return true; }
+    }
+    // nearest live stroke to a point, by the same segment walk the eraser uses
+    function nearest(p) {
+      var best = null, bd = 1e9;
+      live().forEach(function (s) {
+        paths(s).forEach(function (pts) {
+          for (var j = 1; j < pts.length; j++) {
+            var A = pts[j - 1], B = pts[j], L = Math.hypot(B.x - A.x, B.y - A.y);
+            var cx, cy, tt;
+            if (L < 1) { cx = A.x; cy = A.y; }
+            else {
+              tt = Math.max(0, Math.min(1, ((p.x - A.x) * (B.x - A.x) + (p.y - A.y) * (B.y - A.y)) / (L * L)));
+              cx = A.x + tt * (B.x - A.x); cy = A.y + tt * (B.y - A.y);
+            }
+            var d = Math.hypot(p.x - cx, p.y - cy);
+            if (d < bd) { bd = d; best = s; }
+          }
+        });
+      });
+      return bd < 40 ? best : null;
+    }
+    // A label is typed, not drawn, so it gets a real input at the click point
+    // rather than a prompt() -- a modal dialog in front of a projected slide is
+    // worse than the thing it is trying to collect.
+    function labelAt(p, ev) {
+      var r = box(), k = Reveal.getScale() || 1, size = 16 + si * 6;
+      var inp = document.createElement('input');
+      inp.type = 'text'; inp.placeholder = 'D\u2032';
+      inp.style.cssText = 'position:fixed;z-index:10004;left:' + (r.left + p.x * k - 6) + 'px;top:' +
+        (r.top + p.y * k - size * k * 0.75) + 'px;width:130px;font:italic 700 ' + Math.round(size * k) +
+        'px Georgia,serif;color:' + PENS[pi].c + ';background:rgba(255,255,255,.92);border:2px solid ' +
+        PENS[pi].c + ';border-radius:6px;padding:1px 5px;outline:none';
+      document.body.appendChild(inp);
+      // v27: the box grows with the text. At 130px fixed, a large italic label scrolled its
+      // start out of sight after four characters and Ryan could not see what he typed.
+      var meas = document.createElement('canvas').getContext('2d');
+      meas.font = 'italic 700 ' + Math.round(size * k) + 'px Georgia,serif';
+      var grow = function () {
+        var w = meas.measureText(inp.value || inp.placeholder).width;
+        inp.style.width = Math.max(60, Math.ceil(w + size * k * 0.9 + 14)) + 'px';
+      };
+      inp.addEventListener('input', grow); grow();
+      inp.focus();
+      var done = function (commit) {
+        var txt = inp.value.trim();
+        inp.remove();
+        if (!commit || !txt) return;
+        var s = { k: 'text', c: PENS[pi].c, w: SIZES[si], size: size, txt: txt, pts: [p] };
+        push({ t: 'add', s: s }); snap();
+        render(); paintBar();
+      };
+      inp.addEventListener('keydown', function (e) {
+        e.stopPropagation();                       // Reveal and Ink both listen on document
+        if (e.key === 'Enter') { e.preventDefault(); done(true); }
+        if (e.key === 'Escape') { e.preventDefault(); done(false); }
+      });
+      inp.addEventListener('blur', function () { done(true); });
+    }
+
+    function down(ev) {
+      if (!active) return;
+      ev.preventDefault(); ev.stopPropagation();
+      var p = at(ev);
+      if (erasing) { if (eraseAt(p)) snap(); return; }
+      if (tool === 'label') { labelAt(p, ev); return; }
+      if (tool === 'ghost') {
+        // copy the curve you pressed on, then drag the copy to where it shifted
+        var src = nearest(p);
+        if (!src) return;
+        var base = src.pts.map(function (q) { return { x: q.x, y: q.y }; });
+        cur = { k: src.k, c: src.c, w: src.w, size: src.size, txt: src.txt,
+                ghost: true, base: base, from: p, pts: base };
+        render(); return;
+      }
+      cur = { c: PENS[pi].c, w: width(), k: tool, pts: [p, p] };
+      send({ k: 'down', x: p.x, y: p.y, c: cur.c, w: cur.w, tool: tool });
+      render();
+    }
+    function move(ev) {
+      if (!active) return;
+      var p = at(ev);
+      if (erasing) {
+        if (ev.buttons && eraseAt(p)) snap();
+        return;
+      }
+      if (!cur) return;
+      ev.preventDefault();
+      if (cur.ghost) {
+        var dx = p.x - cur.from.x, dy = p.y - cur.from.y;
+        cur.pts = cur.base.map(function (q) { return { x: q.x + dx, y: q.y + dy }; });
+        render(); return;                          // relayed whole, on release
+      }
+      if (cur.k === 'free') cur.pts.push(p); else cur.pts[1] = p;
+      send({ k: 'move', x: p.x, y: p.y }); render();
+    }
+    function up() {
+      if (!cur) return;
+      // a shape needs two distinct corners; a tap is not a rectangle
+      var a = cur.pts[0], b = cur.pts[cur.pts.length - 1];
+      var ok = cur.ghost ? Math.hypot(b.x - a.x, b.y - a.y) >= 0
+             : cur.k === 'free' ? cur.pts.length > 1
+             : Math.hypot(b.x - a.x, b.y - a.y) > 4;
+      if (cur.ghost) {
+        var moved = cur.pts.length && cur.base.length &&
+                    Math.hypot(cur.pts[0].x - cur.base[0].x, cur.pts[0].y - cur.base[0].y) > 4;
+        if (moved) {
+          var g = { k: cur.k, c: cur.c, w: cur.w, size: cur.size, txt: cur.txt, ghost: true, pts: cur.pts };
+          push({ t: 'add', s: g }); snap();
+        }
+        cur = null; render(); paintBar(); return;
+      }
+      if (ok) { push({ t: 'add', s: cur }); cur = null; snap(); }
+      else { cur = null; send({ k: 'cancel' }); }
+      render(); paintBar();
+    }
+    // the projected window rebuilds the same stroke from the relayed points
+    function apply(m) {
+      if (!m) return;
+      ensure();
+      // v25: the other window's stroke in progress lives in rcur, never in cur, so a stroke
+      // drawn on each screen at once cannot merge into one
+      if (m.k === 'down') { rcur = { c: m.c, w: m.w, k: m.tool || 'free', pts: [{ x: m.x, y: m.y }, { x: m.x, y: m.y }] }; render(); return; }
+      if (m.k === 'move') { if (rcur) { if (rcur.k === 'free') rcur.pts.push({ x: m.x, y: m.y }); else rcur.pts[1] = { x: m.x, y: m.y }; render(); } return; }
+      if (m.k === 'cancel') { rcur = null; render(); return; }
+      if (m.k === 'snap') {
+        ops[m.key] = m.ops || []; undone[m.key] = m.undone || []; rcur = null;
+        render(); paintBar(); return;
+      }
+      if (m.k === 'req')  { snapAll(); sendMode(); return; }
+      // a window still on v24 or older sends these; keep them working during a mixed reload
+      if (m.k === 'up')   { if (rcur) push({ t: 'add', s: rcur }); rcur = null; render(); return; }
+      if (m.k === 'full') { if (m.s) { push({ t: 'add', s: m.s }); render(); } return; }
+      if (m.k === 'erase'){ eraseAt({ x: m.x, y: m.y }); return; }
+      if (m.k === 'undo') { undo(true); return; }
+      if (m.k === 'redo') { redo(true); return; }
+      if (m.k === 'clear'){ clear(true); return; }
+      if (m.k === 'mode') {
+        // v28: take the other window's pen setting (a v27 window sends none, so keep ours)
+        if (PENS[m.pen]) pi = m.pen;
+        if (SIZES[m.size] != null) si = m.size;
+        if (TOOLS.some(function (t) { return t.k === m.tool; })) tool = m.tool;
+        if (typeof m.erasing === 'boolean') erasing = m.erasing;
+        setActive(m.on, true); return;
+      }
+    }
+    function undo(q) {
+      var k = skey(), o = ops[k] || [];
+      if (!o.length) return;
+      (undone[k] = undone[k] || []).push(o.pop());
+      render(); paintBar(); if (!q) snap();
+    }
+    function redo(q) {
+      var k = skey(), u = undone[k] || [];
+      if (!u.length) return;
+      (ops[k] = ops[k] || []).push(u.pop());
+      render(); paintBar(); if (!q) snap();
+    }
+    function clear(q) {
+      var k = skey();
+      if (!(ops[k] || []).length) return;
+      undone[k] = (undone[k] || []).concat(ops[k]); ops[k] = [];
+      render(); paintBar(); if (!q) snap();
+    }
+    function setActive(v, q) {
+      active = !!v; ensure();
+      cv.style.pointerEvents = active ? 'auto' : 'none';
+      cv.style.cursor = active ? (erasing ? 'cell' : 'crosshair') : '';
+      if (bar) bar.style.display = active ? 'flex' : 'none';
+      if (btn) btn.style.opacity = active ? '1' : (current ? '.55' : '.18');
+      // v28: the pen setting travels with it, so both toolbars always show the same pick
+      paintBar(); if (!q) sendMode();
+    }
+
+    /* ---------- save a picture of the board ---------- */
+    // The slide is DOM, not a canvas, so the page cannot screenshot itself
+    // without help. html2canvas is fetched only when this is first pressed --
+    // no cost to a lecture that never uses it -- and if the CDN is unreachable
+    // the ink alone is still saved rather than nothing.
+    function stamp() {
+      var m = location.pathname.match(/\/([^\/]+)\/[^\/]*$/);
+      var n = document.querySelector('.reveal .slide-number');
+      return (m ? m[1] : 'slide') + '-' + (n ? n.textContent.replace(/\s+/g, '') : skey());
+    }
+    function download(blob) {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = stamp() + '.png';
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    }
+    function inkOnly() {
+      var out = document.createElement('canvas');
+      out.width = cv.width; out.height = cv.height;
+      var c = out.getContext('2d');
+      c.fillStyle = '#fff'; c.fillRect(0, 0, out.width, out.height);
+      c.drawImage(cv, 0, 0);
+      out.toBlob(download);
+    }
+    function savePng() {
+      var reveal = document.querySelector('.reveal');
+      var go = function () {
+        window.html2canvas(reveal, { backgroundColor: '#ffffff', scale: 2, logging: false })
+          .then(function (base) {
+            var out = document.createElement('canvas');
+            out.width = base.width; out.height = base.height;
+            var c = out.getContext('2d');
+            c.drawImage(base, 0, 0);
+            var rr = reveal.getBoundingClientRect(), cr = cv.getBoundingClientRect();
+            var k = base.width / rr.width;
+            c.drawImage(cv, (cr.left - rr.left) * k, (cr.top - rr.top) * k, cr.width * k, cr.height * k);
+            out.toBlob(download);
+          })
+          .catch(inkOnly);
+      };
+      if (window.html2canvas) { go(); return; }
+      var s = document.createElement('script');
+      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+      s.onload = go; s.onerror = inkOnly;
+      document.head.appendChild(s);
+    }
+
+    /* ---------- toolbar ---------- */
+    function paintBar() {
+      if (!bar) return;
+      [].forEach.call(bar.querySelectorAll('[data-pen]'), function (b) {
+        b.style.outline = (!erasing && +b.getAttribute('data-pen') === pi) ? '2px solid #111827' : '2px solid transparent';
+      });
+      [].forEach.call(bar.querySelectorAll('[data-size]'), function (b) {
+        var on = +b.getAttribute('data-size') === si;
+        b.style.background = on ? '#111827' : '#e5e7eb';
+        b.firstChild.style.background = on ? '#fff' : '#374151';
+      });
+      [].forEach.call(bar.querySelectorAll('[data-tool]'), function (b) {
+        var on = !erasing && b.getAttribute('data-tool') === tool;
+        b.style.background = on ? '#111827' : '#e5e7eb';
+        b.style.color = on ? '#fff' : '#374151';
+      });
+      var er = bar.querySelector('[data-a="erase"]');
+      if (er) { er.style.background = erasing ? '#111827' : '#e5e7eb'; er.style.color = erasing ? '#fff' : '#374151'; }
+      var k = skey();
+      var u = bar.querySelector('[data-a="undo"]'), rd = bar.querySelector('[data-a="redo"]'),
+          cl = bar.querySelector('[data-a="clear"]'), sv = bar.querySelector('[data-a="save"]');
+      if (u)  u.disabled  = !(ops[k] || []).length;
+      if (rd) rd.disabled = !(undone[k] || []).length;
+      if (cl) cl.disabled = !(ops[k] || []).length;
+      if (sv) sv.disabled = false;
+    }
+    function mount() {
+      if (bar) return;
+      btn = document.createElement('button');
+      btn.id = 'ti-pen'; btn.type = 'button'; btn.title = 'Draw on the slide (d)';
+      btn.innerHTML = '<i class="fa-solid fa-pen"></i>';
+      var rest = current ? '.55' : '.18';
+      btn.style.cssText = 'position:fixed;left:' + (current ? 14 : 94) + 'px;bottom:12px;' +
+        'z-index:10001;width:34px;height:34px;' +
+        'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+        'background:rgba(255,255,255,.9);color:#6b8ba4;border:1px solid #e5e7eb;cursor:pointer;' +
+        'font-size:14px;padding:0;opacity:' + rest + ';transition:opacity .2s';
+      btn.addEventListener('mouseenter', function () { btn.style.opacity = '1'; });
+      btn.addEventListener('mouseleave', function () { if (!active) btn.style.opacity = rest; });
+      btn.addEventListener('click', function (e) { e.preventDefault(); setActive(!active); });
+      document.body.appendChild(btn);
+
+      bar = document.createElement('div');
+      bar.id = 'ti-ink-bar';
+      bar.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:10px;z-index:10003;' +
+        'display:none;gap:6px;align-items:center;padding:7px 10px;border-radius:11px;' +
+        'background:rgba(255,255,255,.97);box-shadow:0 2px 12px rgba(0,0,0,.22);' +
+        'font:600 12px system-ui,sans-serif;max-width:96vw;flex-wrap:wrap;justify-content:center';
+      var sep = '<span style="width:1px;height:20px;background:#e5e7eb"></span>';
+      var btnCss = 'border:0;border-radius:6px;padding:5px 8px;cursor:pointer;background:#e5e7eb;color:#374151;font:inherit';
+      var html = '';
+      PENS.forEach(function (p, i) {
+        html += '<button data-pen="' + i + '" type="button" title="' + p.n + '" style="width:22px;height:22px;' +
+                'border-radius:50%;border:0;cursor:pointer;padding:0;background:' + p.c + ';' +
+                'outline:2px solid transparent;outline-offset:2px"></button>';
+      });
+      html += sep;
+      SIZES.forEach(function (w, i) {
+        var d = 4 + i * 4;
+        html += '<button data-size="' + i + '" type="button" title="Tip ' + w + '" style="width:26px;height:22px;' +
+                'border:0;border-radius:6px;cursor:pointer;background:#e5e7eb;display:inline-flex;' +
+                'align-items:center;justify-content:center;padding:0">' +
+                '<span style="display:block;width:' + d + 'px;height:' + d + 'px;border-radius:50%;background:#374151"></span></button>';
+      });
+      html += sep;
+      TOOLS.forEach(function (t) {
+        html += '<button data-tool="' + t.k + '" type="button" title="' + t.t + '" style="' + btnCss + '">' +
+                '<i class="fa-solid ' + t.i + '"></i></button>';
+      });
+      html += sep +
+        '<button data-a="erase" type="button" title="Eraser (e)" style="' + btnCss + '">Erase</button>' +
+        '<button data-a="undo" type="button" title="Undo (z)" style="' + btnCss + '">Undo</button>' +
+        '<button data-a="redo" type="button" title="Redo (x)" style="' + btnCss + '">Redo</button>' +
+        '<button data-a="clear" type="button" title="Clear this slide (c)" style="' + btnCss + '">Clear</button>' +
+        '<button data-a="save" type="button" title="Save this slide as a PNG (p)" style="' + btnCss + '">' +
+        '<i class="fa-solid fa-camera"></i></button>' + sep +
+        '<button data-a="done" type="button" title="Stop drawing (d or Esc)" style="' + btnCss +
+        ';background:#111827;color:#fff">Done</button>';
+      bar.innerHTML = html;
+      bar.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+      bar.addEventListener('click', function (e) {
+        var t = e.target.closest('button'); if (!t) return;
+        e.preventDefault(); e.stopPropagation();
+        if (t.hasAttribute('data-pen'))  { pi = +t.getAttribute('data-pen'); erasing = false; setActive(true); return; }
+        if (t.hasAttribute('data-size')) { si = +t.getAttribute('data-size'); setActive(true); return; }
+        if (t.hasAttribute('data-tool')) { tool = t.getAttribute('data-tool'); erasing = false; setActive(true); return; }
+        var a = t.getAttribute('data-a');
+        if (a === 'erase') { erasing = !erasing; setActive(true); }
+        else if (a === 'undo') undo();
+        else if (a === 'redo') redo();
+        else if (a === 'clear') clear();
+        else if (a === 'save') savePng();
+        else if (a === 'done') setActive(false);
+      });
+      document.body.appendChild(bar);
+      ensure();
+      Reveal.on('resize', fit);
+      window.addEventListener('resize', fit);
+      Reveal.on('slidechanged', function () { cur = null; rcur = null; fit(); paintBar(); });
+      paintBar();
+    }
+
+    function keys(e) {
+      // v26: the system shortcuts too, while the pen is on -- Cmd/Ctrl-Z undo,
+      // Cmd/Ctrl-Shift-Z or Ctrl-Y redo. With the pen off they pass through untouched.
+      if (active && (e.metaKey || e.ctrlKey) && !e.altKey) {
+        var kk = (e.key || '').toLowerCase();
+        if (kk === 'z' || kk === 'y') {
+          e.preventDefault(); e.stopPropagation();
+          if (kk === 'y' || e.shiftKey) redo(); else undo();
+          return;
+        }
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var t = e.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      var k = e.key;
+      if (k === 'd' || k === 'D') { e.preventDefault(); e.stopPropagation(); setActive(!active); return; }
+      if (!active) return;                    // every other key is scoped to draw mode
+      var stop = function () { e.preventDefault(); e.stopPropagation(); };
+      if (k === 'Escape') { stop(); setActive(false); return; }
+      if (k === 'e' || k === 'E') { stop(); erasing = !erasing; setActive(true); return; }
+      if (k === 'z' || k === 'Z') { stop(); undo(); return; }
+      if (k === 'x' || k === 'X') { stop(); redo(); return; }
+      if (k === 'c' || k === 'C') { stop(); clear(); return; }
+      if (k === 'p' || k === 'P') { stop(); savePng(); return; }
+      if (k === '[') { stop(); si = Math.max(0, si - 1); setActive(true); return; }
+      if (k === ']') { stop(); si = Math.min(SIZES.length - 1, si + 1); setActive(true); return; }
+      // NOT "t": that is the poll open/close key, and it has to keep working
+      // while the pen is armed so a poll slide can be annotated and still
+      // opened for voting. Triangle takes "y" instead.
+      var map = { f: 'free', l: 'line', a: 'arrow', r: 'rect', s: 'shade', y: 'tri', g: 'guide',
+                  n: 'label', h: 'ghost' };
+      var want = map[k.toLowerCase && k.toLowerCase()];
+      if (want) { stop(); tool = want; erasing = false; setActive(true); }
+    }
+
+    return {
+      mount: mount, apply: apply, fit: fit, keys: keys, ask: function () { send({ k: 'req' }); },
+      on: function () { return active; },
+      relayTo: function (fn) { relay = fn; }
+    };
+  })();
+
+  // ---- full screen ----------------------------------------------------
+  // requestFullscreen needs TRANSIENT user activation IN THE WINDOW THAT GOES
+  // FULL SCREEN, so only a click (or "f") inside the projected window can do
+  // it. The speaker-view button and the click-anywhere target that used to work
+  // around that are GONE: they worked, but two windows and two clicks to reach
+  // full screen was never worth it. "m" then "f" does the same job from the
+  // keyboard -- see swapFocus below.
+  function goFull() {
+    var el = document.documentElement;
+    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    try {
+      var p = el.requestFullscreen();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+
+  function fsButton() {                 // projector window: the one-click path
+    if (document.getElementById('ti-fs')) return;
+    var b = document.createElement('button');
+    b.id = 'ti-fs'; b.type = 'button'; b.title = 'Full screen (f)';
+    b.innerHTML = '<i class="fa-solid fa-expand"></i>';
+    b.style.cssText = 'position:fixed;left:54px;bottom:12px;z-index:10001;width:34px;height:34px;' +
+      'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+      'background:rgba(255,255,255,.9);color:#6b8ba4;border:1px solid #e5e7eb;cursor:pointer;' +
+      'font-size:14px;padding:0;opacity:.18;transition:opacity .2s';
+    b.addEventListener('mouseenter', function () { b.style.opacity = '1'; });
+    b.addEventListener('mouseleave', function () { b.style.opacity = '.18'; });
+    b.addEventListener('click', function (e) { e.preventDefault(); goFull(); });
+    document.addEventListener('fullscreenchange', function () {
+      b.innerHTML = document.fullscreenElement ? '<i class="fa-solid fa-compress"></i>'
+                                               : '<i class="fa-solid fa-expand"></i>';
+    });
+    document.body.appendChild(b);
+  }
+
+  function homeLink() {            // presenter only: a faint way back to the chapter list
+    if (document.getElementById('ti-home')) return;
+    var a = document.createElement('a');
+    a.id = 'ti-home'; a.href = '../index.html'; a.title = 'Chapter list';
+    a.innerHTML = '<i class="fa-solid fa-house"></i>';
+    a.style.cssText = 'position:fixed;left:14px;bottom:12px;z-index:10001;width:34px;height:34px;' +
+      'border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.9);' +
+      'color:#6b8ba4;border:1px solid #e5e7eb;text-decoration:none;font-size:15px;opacity:.18;transition:opacity .2s';
+    a.addEventListener('mouseenter', function () { a.style.opacity = '1'; });
+    a.addEventListener('mouseleave', function () { a.style.opacity = '.18'; });
+    document.body.appendChild(a);
+  }
+  function start() {
+    homeLink(); fsButton(); Ink.mount();
+    document.addEventListener('keydown', Ink.keys, true);
+  }
+  if (Reveal.isReady()) start(); else Reveal.on('ready', start);
+})();
+</script>
+
+<script>
+/* meeting 2: the room's own elasticity from meeting 1's willingness-to-pay answers (poll.js "pollnumbers"; no votes written) */
+(function(){
+  var PID='s27m01-econ2316-poll-wtp';
+  function nice(x){ if(x<=0) return 0; var m=Math.pow(10,Math.floor(Math.log10(x))), best=m;
+    [1,2,2.5,5,10].forEach(function(k){ if(Math.abs(k*m-x)<Math.abs(best-x)) best=k*m; }); return best; }
+  function draw(vals){
+    var el=document.getElementById('m02-room-elas'), bk=document.getElementById('m02-egg-backup'); if(!el) return;
+    var v=(vals||[]).filter(function(x){return isFinite(x)&&x>=0;}).sort(function(a,b){return a-b;});
+    var p1=v.length?nice(v[Math.floor(v.length/2)]):0, p2=p1*1.2;
+    var n1=v.filter(function(x){return x>=p1;}).length, n2=v.filter(function(x){return x>=p2;}).length;
+    if(v.length<10||p1<=0||n1===0){ el.innerHTML='<p style="text-align:center;font-size:16pt;color:#8C8580;margin-top:40px">Too few answers from meeting 1 (' + v.length + '): use the egg backup below.</p>'; if(bk) bk.style.display='block'; return; }
+    if(bk) bk.style.display='none';
+    var f=function(x){return '$'+Math.round(x).toLocaleString();}, e=((n2-n1)/n1)/0.2;
+    el.innerHTML='<p style="font-size:15pt;text-align:center;margin:0 0 10px">Meeting 1: the most you would pay for a ticket to see your favorite artist live (' + v.length + ' answers)</p>'
+      +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:900px;margin:0 auto">'
+      +'<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;font-size:19pt;text-align:center">At <b>'+f(p1)+'</b>: <b>'+n1+'</b> of you would buy</div>'
+      +'<div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;font-size:19pt;text-align:center">At <b>'+f(p2)+'</b> (20% more): <b>'+n2+'</b></div></div>'
+      +'<div class="fragment" style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;font-size:18pt;text-align:center;max-width:900px;margin:14px auto 0">'
+      +'('+n2+' &minus; '+n1+')/'+n1+' &divide; 20% = <b>'+e.toFixed(2)+'</b></div>';
+    if(window.Reveal&&Reveal.sync) try{Reveal.sync();}catch(x){}
+  }
+  document.addEventListener('pollnumbers',function(ev){ if(ev.detail&&ev.detail.pollId===PID) draw(ev.detail.data&&ev.detail.data.all); });
+  function show(){ var d=window.Poll&&Poll.numberData&&Poll.numberData(PID); draw(d&&d.data?d.data.all:(d&&d.all)||[]); }
+  if(window.Reveal) Reveal.on('slidechanged',function(e){ if(e.currentSlide&&e.currentSlide.id==='n3-room-elasticity') show(); });
+  if(document.readyState!=='loading') show(); else document.addEventListener('DOMContentLoaded',show);
+})();
+</script>
+</body>
+</html>

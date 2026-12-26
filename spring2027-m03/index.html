@@ -1,0 +1,1829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=0467d220e3e502aafbfd2dc4b40d9ff9">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Meeting 3: Who Reacts, and Who Pays? &mdash; ECON 2316</title>
+  <link href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+      svg: { fontCache: 'global' },
+      startup: { ready: () => { MathJax.startup.defaultReady(); } }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    .timer-badge { display: inline-block; background: #f0f5f8; color: var(--secondary-color); padding: 6px 14px; border-radius: 16px; font-size: 12pt; font-weight: 600; }
+    .timer-badge i { margin-right: 6px; }
+    .stat-card { background: #f8f6f3; border-radius: 10px; padding: 16px 14px; text-align: center; border-left: 4px solid var(--secondary-color); }
+    .stat-card .num { font-size: 30pt; font-weight: 800; color: var(--secondary-color); margin: 0; line-height: 1; }
+    .stat-card .lbl { font-size: 12pt; color: var(--muted-color); margin-top: 6px; }
+    .stat-card.accent { border-left-color: var(--accent-color); }
+    .stat-card.accent .num { color: var(--accent-color); }
+    .stat-card.sage { border-left-color: var(--success-color); }
+    .stat-card.sage .num { color: var(--success-color); }
+    .stat-card.rose { border-left-color: var(--danger-color); }
+    .stat-card.rose .num { color: var(--danger-color); }
+  </style>
+<style id="ti-claim-css">
+    /* Teaching-improvement pattern (TA/teaching-improvement/DESIGN.md s1, s4) */
+    .reveal .claim { margin: 4px 0 12px; padding: 8px 18px; border-left: 6px solid #C47B5A;
+      background: #FBF1EA; color: #2D2D2D; font-family: var(--body-font); font-size: 19pt;
+      font-weight: 700; line-height: 1.3; border-radius: 0 8px 8px 0; text-align: left; }
+    .reveal .claim .fa-pen { color: #C47B5A; font-size: 14pt; margin-right: 8px; }
+    .reveal .terms { position: absolute; left: 14px; bottom: 6px; font-family: var(--body-font);
+      font-size: 11pt; color: #8C8580; letter-spacing: 0.3px; }
+  </style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section id="m3-theme">
+
+<div style="display:flex;flex-direction:column;justify-content:center;height:600px;text-align:center"><p style="font-size:15pt;letter-spacing:3px;color:var(--muted-color);margin:0">ECON 2316 &middot; MEETING 3</p><h1 style="font-size:42pt;margin:18px 0 10px">Who reacts, and who pays?</h1><p style="font-size:20pt;margin:0 0 26px">Chapter 3: elasticity, revenue and taxes. Then Chapter 4 opens: what you like, as math.</p><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;max-width:860px;margin:0 auto;text-align:left"><b>As you arrive:</b> scan the code on your table stand, type your NUID, then answer the check-in on your phone.</div></div>
+</section>
+<section>
+<section id="n3-checkin-video">
+<h2>Check-in: three questions on the Chapter 3 video</h2>
+<p style="font-size:15.5pt;margin:10px 0 0"><b>1.</b> In the video, a 10% rise in the price of gas cuts gas buying by about:</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-video1" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) 1%</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) 10%</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) 25%</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Not at all</div></div><p style="font-size:15.5pt;margin:10px 0 0"><b>2.</b> So when gas goes from $3 to $4.50, drivers&#8217; total spending on gas:</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-video2" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Rises</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Falls</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Stays the same</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Can&#8217;t tell</div></div><p style="font-size:15.5pt;margin:10px 0 0"><b>3.</b> A $1 tax per gallon, collected from gas sellers. Drivers end up paying about:</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-video3" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:13.5pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) 10&cent;</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) 50&cent;</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) 90&cent;</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Nothing</div></div>
+</section>
+<section id="n3-checkin-minutes">
+<h2>One question for me</h2>
+<p style="font-size:19pt;text-align:center;margin:20px 0 6px">About how many <b>minutes</b> did the Chapter 2 work outside class take you?</p><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin:0 0 12px">Video, reading and the quiz together. A rough number is fine.</p><div class="poll-number" data-poll-id="s27m03-econ2316-poll-minutes" data-poll-voting data-min="0" data-max="600" data-unit="min"></div>
+</section>
+<section id="n3-checkin-answers">
+<h2>The video answers</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">1. answer A</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-video1" data-choices="A=1%|B=10%|C=25%|D=Not at all"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">2. answer A</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-video2" data-choices="A=Rises|B=Falls|C=Stays the same|D=Can&#8217;t tell"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Gas buyers barely react: a 10% price rise cuts buying by about 1%. So a higher price brings in <b>more</b> spending.</div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Question 3, who pays the tax, waits for the second half of Chapter 3.</div>
+</section>
+<section id="n3-checkin-minutes-result">
+<h2>Your Chapter 2 minutes</h2>
+<div class="poll-number-results" data-poll-id="s27m03-econ2316-poll-minutes" data-min="0" data-max="600" data-unit="min"></div>
+</section>
+</section>
+<section id="n3-most-missed">
+<h2>The step most of you missed</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:14px"><div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>A tax on sellers: they keep \(p - 1\).</b><br>\(405 - 10p = 105 + 90(p - 1)\)<br>\(390 = 100p\)<br>\(p = 3.90\): drivers pay <b>$3.90</b>.</div></div><div><div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>The slip:</b> adding the tax to the demand side, or to the price sellers keep, as if sellers received the full price.</div></div></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Write what the seller keeps first: the price minus the tax. Then set demand equal to supply at that price.</div>
+</section>
+<section>
+<section id="n3-qr1-vote1">
+<h2>Team poll: who reacts more? (1 of 2)</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">Which is more price-sensitive?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-qr11" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Gasoline, overall</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Gas at one station, on a street with four</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n3-qr1-vote2">
+<h2>Vote again, after your table</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">Which is more price-sensitive?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-qr12" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Gasoline, overall</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Gas at one station, on a street with four</div></div>
+</section>
+<section id="n3-qr1-reveal">
+<h2>Answer: B, the one station</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-qr11" data-choices="A=Gasoline|B=One station"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-qr12" data-choices="A=Gasoline|B=One station"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">At one station, drivers can just cross the street: <b>more substitutes, more elastic</b>. Gasoline as a whole has few substitutes next week.</div>
+</section>
+</section>
+<section>
+<section id="n3-qr2-vote1">
+<h2>Team poll: who reacts more? (2 of 2)</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">Gas jumps 50%. Who cuts back more?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-qr21" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Drivers, the next week</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Drivers, over five years</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n3-qr2-vote2">
+<h2>Vote again, after your table</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">Gas jumps 50%. Who cuts back more?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-qr22" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Drivers, the next week</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Drivers, over five years</div></div>
+</section>
+<section id="n3-qr2-reveal">
+<h2>Answer: B, over five years</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-qr21" data-choices="A=Next week|B=Five years"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-qr22" data-choices="A=Next week|B=Five years"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Given five years, drivers change cars, homes and commutes. <b>More time, more elastic.</b></div>
+</section>
+</section>
+<section id="n3-along-line">
+<h2>Elasticity changes along a straight demand line</h2>
+<div style="display:grid;grid-template-columns:1fr 1.05fr;gap:16px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">\(\varepsilon_D = \dfrac{dQ}{dp}\cdot\dfrac{p}{Q}\). On \(Q^d = 405 - 10p\), \(dQ/dp = -10\) at every price. Only \(p/Q\) moves.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">Near the bottom, \(p/Q\) is small: <b>inelastic</b>. Near the top, \(Q\) runs out: <b>elastic</b>.</div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">Halfway up, at \(p = a/2b = 20.25\), \(\varepsilon_D = -1\): <b>unit elastic</b>.</div></div></div><div><div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 560 360" width="560" height="360" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="78" y1="302.0" x2="536" y2="302.0" stroke="#3A3632" stroke-width="2"/><line x1="78" y1="302.0" x2="78" y2="34" stroke="#3A3632" stroke-width="2"/><text x="68" y="308.0" font-size="18" text-anchor="end" fill="#3A3632">$0</text><text x="68" y="244.1904761904762" font-size="18" text-anchor="end" fill="#3A3632">$10</text><text x="68" y="180.38095238095238" font-size="18" text-anchor="end" fill="#3A3632">$20</text><text x="68" y="116.57142857142857" font-size="18" text-anchor="end" fill="#3A3632">$30</text><text x="68" y="52.76190476190476" font-size="18" text-anchor="end" fill="#3A3632">$40</text><text x="78.0" y="326.0" font-size="18" text-anchor="middle" fill="#3A3632">0</text><text x="187.04761904761904" y="326.0" font-size="18" text-anchor="middle" fill="#3A3632">100</text><text x="296.0952380952381" y="326.0" font-size="18" text-anchor="middle" fill="#3A3632">200</text><text x="405.14285714285717" y="326.0" font-size="18" text-anchor="middle" fill="#3A3632">300</text><text x="514.1904761904761" y="326.0" font-size="18" text-anchor="middle" fill="#3A3632">400</text><text x="307.0" y="354" font-size="18" text-anchor="middle" fill="#3A3632">millions of gallons a day</text><text x="68" y="16" font-size="18" fill="#3A3632" text-anchor="end">price</text><line x1="519.6" y1="302.0" x2="80.0" y2="44.7" stroke="#2F6F8F" stroke-width="4"/><circle cx="486.9" cy="282.9" r="8" fill="#1F7A5A"/><text x="526.9" y="212.9" font-size="18" font-weight="700" fill="#1F7A5A" text-anchor="end">gas at $3: -0.08</text><circle cx="298.8" cy="172.8" r="8" fill="#B03A2E"/><text x="312.8" y="166.8" font-size="18" font-weight="700" fill="#B03A2E" text-anchor="start">&#8722;1 at $20.25</text></svg></div></div></div>
+</section>
+<section id="ch3-revenue-rule">
+      <h2><i class="fa-solid fa-sack-dollar" style="color: var(--accent-color);"></i> Revenue and the unit-elasticity rule</h2>
+      <p style="font-size: 12.5pt; color: var(--muted-color); font-style: italic; margin: 0 0 13px;">Revenue is price times quantity &mdash; a product, so differentiate it as one. Everything on this slide is about a <strong>revenue</strong>-maximizer.</p>
+      <div style="display: grid; grid-template-columns: 1fr 1.04fr; gap: 22px; align-items: start;">
+       <div>
+        <div class="fragment fade-up" data-fragment-index="1" style="background:#f6f8fa;border-left:3px solid var(--secondary-color);border-radius:7px;padding:15px 20px;margin:0 0 13px;">
+         <p style="margin:0;font-size:15pt;line-height:1.65;"><strong>1.</strong> Product rule on \(R(p)=p\cdot Q^d(p)\):<br>\(\dfrac{dR}{dp} = Q^d(p) + p\,\dfrac{dQ^d}{dp}\)</p>
+        </div>
+        <div class="fragment fade-up" data-fragment-index="2" style="background:#f6f8fa;border-left:3px solid var(--secondary-color);border-radius:7px;padding:15px 20px;margin:0 0 13px;">
+         <p style="margin:0;font-size:15pt;line-height:1.65;"><strong>2.</strong> Factor out \(Q^d\):<br>\(= Q^d(p)\left[\,1 + \dfrac{dQ^d}{dp}\dfrac{p}{Q^d}\,\right]\)</p>
+        </div>
+        <div class="fragment fade-up" data-fragment-index="3" style="background:#f0f5f0;border-left:4px solid var(--success-color);border-radius:7px;padding:15px 20px;margin:0 0 14px;">
+         <p style="margin:0;font-size:15pt;line-height:1.65;"><strong>3.</strong> That bracket is \(\varepsilon_D\):</p>
+         <p style="margin:9px 0 0;font-size:17pt;text-align:center;">\(\dfrac{dR}{dp} = Q^d(p)\,[\,1+\varepsilon_D\,]\)</p>
+        </div>
+        <p class="fragment fade-up" data-fragment-index="4" style="font-size:14pt;line-height:1.5;margin:6px 2px 0;color:var(--muted-color);">\(Q^d>0\) always &mdash; so the <strong>bracket alone</strong> decides the sign.</p>
+       </div>
+       <div>
+        <p class="fragment fade-up" data-fragment-index="5" style="font-size:12pt;text-transform:uppercase;letter-spacing:1.2px;color:var(--secondary-color);font-weight:700;margin:0 0 12px;">So where you sit decides what to do</p>
+        <div class="fragment fade-up" data-fragment-index="5" style="display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:baseline;background:#fbf3ee;border-left:4px solid var(--accent-color);border-radius:8px;padding:14px 19px;margin:0 0 12px;">
+         <p style="margin:0;font-size:14.5pt;"><strong>Inelastic</strong></p>
+         <p style="margin:0;font-size:14.5pt;">\(\varepsilon_D>-1\) &rArr; \(dR/dp>0\) &mdash; <span style="color:var(--accent-color);font-weight:700;">raise the price</span></p>
+        </div><div class="fragment fade-up" data-fragment-index="6" style="display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:baseline;background:#f0f5f0;border-left:4px solid var(--success-color);border-radius:8px;padding:14px 19px;margin:0 0 12px;">
+         <p style="margin:0;font-size:14.5pt;"><strong>Unit elastic</strong></p>
+         <p style="margin:0;font-size:14.5pt;">\(\varepsilon_D=-1\) &rArr; \(dR/dp=0\) &mdash; <span style="color:var(--success-color);font-weight:700;">revenue peaks</span></p>
+        </div><div class="fragment fade-up" data-fragment-index="7" style="display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:baseline;background:#f1f5f8;border-left:4px solid var(--secondary-color);border-radius:8px;padding:14px 19px;margin:0 0 12px;">
+         <p style="margin:0;font-size:14.5pt;"><strong>Elastic</strong></p>
+         <p style="margin:0;font-size:14.5pt;">\(\varepsilon_D&lt;-1\) &rArr; \(dR/dp&lt;0\) &mdash; <span style="color:var(--secondary-color);font-weight:700;">lower the price</span></p>
+        </div>
+        <div class="key-result fragment fade-up" data-fragment-index="8" style="margin:14px 0 0;">
+         <p style="margin:0;font-size:13.5pt;">Laffer logic for an excise tax: revenue climbs with the rate only until the market turns elastic &mdash; past that, a higher rate collects <em>less</em>.</p>
+        </div>
+        <div class="fragment fade-up" data-fragment-index="9" style="background:#fdf0f0;border-left:4px solid var(--danger-color);border-radius:8px;padding:11px 17px;margin:9px 0 0;">
+         <p style="font-size:11.5pt;color:var(--danger-color);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin:0;">Say it precisely</p>
+         <p style="margin:4px 0 0;font-size:12.5pt;line-height:1.5;">A <strong>revenue</strong>-maximizer stops at \(\varepsilon_D=-1\). A <strong>profit</strong>-maximizer with positive marginal cost stops <em>earlier</em>, in the <strong>elastic</strong> region \(|\varepsilon_D|&gt;1\), where marginal revenue is still positive and can equal \(MC\). Unit elasticity is the profit rule only in the special case \(MC=0\). Chs 9 and 11 do the profit version properly.</p>
+        </div></div>
+      </div>
+      
+</section>
+<section id="n3-1983-again">
+<h2>1983 again: units up, revenue flat</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">1983: units sold rose an estimated <b>33%</b>, and revenue stayed <b>flat</b>.</div><div class="fragment" data-fragment-index="1"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">Flat revenue with 33% more units means each unit sold for about <b>25% less</b> (\(1/1.33 \approx 0.75\)).</div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">If buyers simply slid down their demand curve, that is <b>unit elastic</b>: the price cut bought exactly enough extra sales to pay for itself, and no more. Revenue had stopped rising.</div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:6px">Time, October 17, 1983</p>
+</section>
+<section>
+<section id="n3-tp1-vote1">
+<h2>Team poll: the latte price</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">A cafe raises its latte price <b>10%</b> and sells <b>5%</b> fewer. Does its revenue go up or down?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-tp11" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Up</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Down</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Stays the same</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Can&#8217;t tell</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n3-tp1-vote2">
+<h2>Vote again, after your table</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">A cafe raises its latte price <b>10%</b> and sells <b>5%</b> fewer. Does its revenue go up or down?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-tp12" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Up</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Down</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Stays the same</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Can&#8217;t tell</div></div>
+</section>
+<section id="n3-tp1-reveal">
+<h2>Answer: A, up about 4.5%</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-tp11" data-choices="A=Up|B=Down|C=Same|D=Can't tell"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-tp12" data-choices="A=Up|B=Down|C=Same|D=Can't tell"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Revenue = price &times; quantity: \(1.10 \times 0.95 = 1.045\), so up about 4.5%. Quantity fell by a smaller percent than price rose: demand here is <b>inelastic</b>.</div>
+</section>
+</section>
+<section id="n3-job-tariffs">
+<h2>Job card: who really paid the 2018 tariffs?</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>The question.</b> In 2018 the US put new tariffs on hundreds of billions of dollars of imports. Did foreign sellers cut their prices, or did American buyers pay?</div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>The answer.</b> Import prices before the tariff did not fall: the tariff passed through <b>in full</b> to US buyers.</div></div></div><div><div class="fragment" data-fragment-index="2"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>The cost.</b> The lost trades, measured as a triangle like ours, came to about <b>$1.4 billion a month</b> by late 2018.</div></div><div class="fragment" data-fragment-index="3"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Who does this for a living:</b> tax and trade policy staff, at government agencies, central banks and consulting firms. Same formula, real data.</div></div></div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:6px">Amiti, Redding and Weinstein (2019), Journal of Economic Perspectives</p>
+</section>
+<section>
+<section id="n3-tp-cig-vote1">
+<h2>Team poll: a tax on cigarettes</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">A $1 tax per pack of cigarettes, collected from sellers. Who ends up paying most of it?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-tp-cig1" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Smokers</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Sellers</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Half each</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Whoever sends in the tax</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:10px">Vote alone first. No points.</p>
+</section>
+<section id="n3-tp-cig-vote2">
+<h2>Vote again, after your table</h2>
+<p style="font-size:20pt;text-align:center;margin:18px 0">A $1 tax per pack of cigarettes, collected from sellers. Who ends up paying most of it?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n3-tp-cig2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Smokers</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Sellers</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Half each</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Whoever sends in the tax</div></div>
+</section>
+<section id="n3-tp-cig-reveal">
+<h2>Answer: A, smokers</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-tp-cig1" data-choices="A=Smokers|B=Sellers|C=Half each|D=Whoever sends it"></div></div></div><div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m03-econ2316-poll-n3-tp-cig2" data-choices="A=Smokers|B=Sellers|C=Half each|D=Whoever sends it"></div></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Smokers&#8217; demand is not very price-sensitive, so most of the tax shows up in the price they pay. Drag <b>buyers</b> toward 0 and watch their share grow.</div><div id="m03-slider" class="mathjax_ignore tex2jax_ignore" style="max-width:980px;margin:6px auto 0;font-size:15pt"><div style="display:grid;grid-template-columns:1fr 1fr;gap:26px"><label>How much buyers react, |&epsilon;<sub>D</sub>|: <b id="m03-ed-v">0.40</b><br><input id="m03-ed" type="range" min="0.05" max="3" step="0.05" value="0.4" style="width:100%"></label><label>How much sellers react, &epsilon;<sub>S</sub>: <b id="m03-es-v">1.20</b><br><input id="m03-es" type="range" min="0.05" max="3" step="0.05" value="1.2" style="width:100%"></label></div><div style="display:flex;height:46px;margin:14px 0 4px;border-radius:6px;overflow:hidden;font-weight:700;color:#fff;font-size:15pt"><div id="m03-buy" style="background:#2F6F8F;display:flex;align-items:center;justify-content:center;width:75%">buyers 75%</div><div id="m03-sell" style="background:#C47B5A;display:flex;align-items:center;justify-content:center;width:25%">sellers 25%</div></div><p style="font-size:13pt;color:var(--muted-color);text-align:center;margin:0">Buyers&#8217; share of a tax = &epsilon;<sub>S</sub> &divide; (&epsilon;<sub>S</sub> + |&epsilon;<sub>D</sub>|). The settings are an illustration, not an estimate.</p></div>
+</section>
+</section>
+<section id="n3-gas-tax">
+<h2>The gas tax</h2>
+<div style="display:grid;grid-template-columns:1fr 1.05fr;gap:16px;"><div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Scene.</b> A $1-a-gallon tax, collected from gas sellers.</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">\(Q^d = 405 - 10p\)<br>\(Q^s = 105 + 90p\)</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Before the tax: <b>$3</b> a gallon and <b>375</b> million gallons a day.</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>Question:</b> who pays the dollar?</div></div><div><div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 520 330" width="520" height="330" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="78" y1="272.0" x2="496" y2="272.0" stroke="#3A3632" stroke-width="2"/><line x1="78" y1="272.0" x2="78" y2="34" stroke="#3A3632" stroke-width="2"/><text x="68" y="278.0" font-size="18" text-anchor="end" fill="#3A3632">$0</text><text x="68" y="230.4" font-size="18" text-anchor="end" fill="#3A3632">$1</text><text x="68" y="182.8" font-size="18" text-anchor="end" fill="#3A3632">$2</text><text x="68" y="135.2" font-size="18" text-anchor="end" fill="#3A3632">$3</text><text x="68" y="87.6" font-size="18" text-anchor="end" fill="#3A3632">$4</text><text x="68" y="40.0" font-size="18" text-anchor="end" fill="#3A3632">$5</text><text x="78.0" y="296.0" font-size="18" text-anchor="middle" fill="#3A3632">350</text><text x="170.88888888888889" y="296.0" font-size="18" text-anchor="middle" fill="#3A3632">360</text><text x="263.77777777777777" y="296.0" font-size="18" text-anchor="middle" fill="#3A3632">370</text><text x="356.6666666666667" y="296.0" font-size="18" text-anchor="middle" fill="#3A3632">380</text><text x="449.55555555555554" y="296.0" font-size="18" text-anchor="middle" fill="#3A3632">390</text><text x="287.0" y="324" font-size="18" text-anchor="middle" fill="#3A3632">millions of gallons a day</text><text x="68" y="16" font-size="18" fill="#3A3632" text-anchor="end">price</text><line x1="496.0" y1="224.4" x2="124.4" y2="34.0" stroke="#2F6F8F" stroke-width="4"/><text x="201.5" y="63.3" font-size="19" font-weight="700" fill="#2F6F8F" text-anchor="start">demand</text><line x1="80.3" y1="142.3" x2="477.4" y2="119.7" stroke="#C47B5A" stroke-width="4"/><text x="425.6" y="110.1" font-size="19" font-weight="700" fill="#C47B5A" text-anchor="end">supply</text><circle cx="310.2" cy="129.2" r="8" fill="#1F7A5A"/></svg></div></div></div>
+</section>
+<section id="ch3-wedge">
+  <h2>The tax wedge</h2>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 22px;">
+    <div style="background: #f8f6f3; padding: 18px 22px; border-radius: 10px; border-left: 4px solid var(--secondary-color);">
+      <p style="font-size: 13pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">The wedge</p>
+      <p style="font-size: 14pt; line-height: 1.65; margin-top: 8px;">
+        \(p_c\) = price buyer pays<br>
+        \(p_s\) = price seller receives<br>
+        <strong>\(p_c - p_s = t\)</strong>
+      </p>
+      <p style="font-size: 13pt; color: var(--muted-color); margin-top: 10px;">
+        Statutory incidence (whose paycheck the deduction shows up on) is <em>economically irrelevant</em>.
+      </p>
+    </div>
+    <div style="background: #f0f5f8; padding: 18px 22px; border-radius: 10px; border-left: 4px solid var(--accent-color);">
+      <p style="font-size: 13pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Equilibrium with tax</p>
+      <p style="font-size: 14pt; line-height: 1.65; margin-top: 8px;">
+        Statute on sellers:<br>
+        \(Q^d(p_c) = Q^s(p_c - t)\)
+      </p>
+      <p style="font-size: 13pt; color: var(--muted-color); margin-top: 10px;">
+        One equation in one unknown \(p_c\) for each \(t\). At \(t = 0\): \(p_c = p_s = p^*\).
+      </p>
+    </div>
+  </div>
+  <div class="key-result" style="margin-top: 14px;">
+    <p>The comparative-statics question: how do \(p_c\) and \(p_s\) move as \(t\) rises? <strong>Total differentiate.</strong></p>
+  </div>
+  
+</section>
+<section id="n3-gas-solved">
+<h2>Who pays the dollar, and what is lost</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">Sellers keep \(p - 1\): \(405 - 10p = 105 + 90(p - 1)\)<br>&rArr; drivers pay <b>$3.90</b>, sellers keep <b>$2.90</b>, \(Q = 366\).</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;">From the elasticities alone: \(\varepsilon_D = -0.08\), \(\varepsilon_S = 0.72\).<br>Drivers&#8217; share \(= \dfrac{0.72}{0.72 + 0.08} = 0.9\): <b>90&cent;</b> of the dollar.</div></div></div><div><div class="fragment" data-fragment-index="2"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>Raised:</b> \(1 \times 366 = \$366\) million a day.</div></div><div class="fragment" data-fragment-index="3"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15.5pt;line-height:1.5;"><b>Lost:</b> 9 million gallons a day no longer trade. Their lost gains are a triangle: \(\tfrac12 \times 1 \times 9 = \$4.5\) million a day.</div></div></div></div>
+</section>
+<section id="ch3-reading-formula">
+  <h2><i class="fa-solid fa-scale-balanced" style="color: var(--accent-color);"></i> Reading the formula</h2>
+  <p style="font-size:12.5pt;margin:0 0 12px;">\(\dfrac{dp_c}{dt}=\dfrac{\varepsilon_S}{\varepsilon_S-\varepsilon_D}\) &mdash; a ratio of one side's responsiveness to the total.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;">
+    <div style="background:#f0f5f0;border-left:4px solid var(--success-color);border-radius:8px;padding:12px 16px;">
+      <p style="font-size:11pt;text-transform:uppercase;letter-spacing:1.1px;color:var(--success-color);font-weight:700;margin:0 0 5px;">Demand inelastic</p>
+      <p style="font-size:12.5pt;line-height:1.55;margin:0;">\(\varepsilon_D\to 0 \Rightarrow dp_c/dt\to 1\)<br>Buyers pay it all. <em>Cigarettes, eggs, insulin.</em></p></div>
+    <div style="background:#fbf3ee;border-left:4px solid var(--accent-color);border-radius:8px;padding:12px 16px;">
+      <p style="font-size:11pt;text-transform:uppercase;letter-spacing:1.1px;color:var(--accent-color);font-weight:700;margin:0 0 5px;">Supply inelastic</p>
+      <p style="font-size:12.5pt;line-height:1.55;margin:0;">\(\varepsilon_S\to 0 \Rightarrow dp_c/dt\to 0\)<br>Sellers eat it. <em>Land, port slots, sports stars.</em></p></div>
+  </div>
+  <div class="key-result" style="margin-top:12px;">
+    <p style="font-size:13pt;margin:0;">The side that <strong>cannot walk away</strong> bears the tax.</p>
+  </div>
+  
+</section>
+<section id="ch3-statutory">
+  <h2><i class="fa-solid fa-triangle-exclamation" style="color: var(--danger-color);"></i> Heads Up 3.3 &mdash; Statutory incidence is irrelevant</h2>
+  <div class="misconception" style="margin-top: 14px;">
+    <p>
+      Whether the statute puts the tax on the buyer or the seller, the same \(dp_c/dt = \varepsilon_S/(\varepsilon_S - \varepsilon_D)\) emerges from total differentiation. <strong>Mathematical identity, not coincidence.</strong>
+    </p>
+  </div>
+  <div style="background: #fef9f3; padding: 16px 22px; border-radius: 10px; border-left: 4px solid var(--accent-color); margin-top: 14px;">
+    <p style="font-size: 13pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">What <em>is</em> conventional</p>
+    <p style="font-size: 14pt; line-height: 1.65; margin-top: 8px;">
+      The sign on \(\varepsilon_D\). If you let the absolute value slip and write \(\varepsilon_S + |\varepsilon_D|\) in the denominator, the formula still gives the right answer. <em>Mix the two conventions</em> and you'll compute negative shares.
+    </p>
+  </div>
+</section>
+<section id="n3-fair-compute">
+<h2>Fairness 1: a $2 delivery fee billed to the app</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Made-up numbers, close to real ones. About <b>400,000</b> orders a week in the Boston area, with the fee in place.</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Customers&#8217; demand: \(\varepsilon_D = -0.5\)</div></div><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">The sellers&#8217; side (the app, its drivers and the restaurants together): \(\varepsilon_S = 1.5\)</div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Step 1, at your table:</b> of the $2, how much do customers pay, and how much does the sellers&#8217; side lose per order? How much does the fee raise a week, and how much of that comes from customers?</div>
+</section>
+<section id="n3-fair-numbers">
+<h2>Fairness 1: the numbers</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Customers&#8217; share \(= \dfrac{1.5}{1.5 + 0.5} = 75\%\): <b>$1.50</b> of the $2.<br>The sellers&#8217; side keeps <b>$0.50</b> less per order.</div></div><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">The fee raises \(2 \times 400,000 =\) <b>$800,000</b> a week, <b>$600,000</b> of it from customers.</div></div></div><div class="fragment" data-fragment-index="1"><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Optional, the lost trades:</b> at about $30 an order there were about 410,000 orders before the fee, so about 10,000 a week are lost. Lost gains \(\approx \tfrac12 \times \$2 \times 10,000 = \$10,000\) a week.</div></div>
+</section>
+<section id="n3-fair-position">
+<h2>Fairness 1: take a position</h2>
+<div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">The model says the sellers&#8217; side keeps <b>$0.50</b> less per order. It does not say how that 50&cent; splits among the <b>app</b>, the <b>drivers</b> and the <b>restaurants</b>.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:19pt;line-height:1.5;"><b>Who should carry it, and why?</b> Three sentences at your table. Use at least one of the numbers.</div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>What gets credit:</b> the reasoning, not the side. A clear claim, a number that supports it, and one reason a fair-minded person on the other side could accept.</div></div>
+</section>
+<section data-visibility="hidden" id="ch3-rideshare-model">
+  <h2><i class="fa-solid fa-car-side" style="color: var(--accent-color);"></i> Try It &mdash; A \$5 tax on rideshare drivers</h2>
+  <div style="background:#f0f5f8;padding:7px 15px;border-radius:8px;border-left:4px solid var(--secondary-color);margin:4px 0 4px;">
+    <p style="font-size:12pt;line-height:1.5;margin:0;"><strong style="color:var(--secondary-color);">Problem.</strong> Rides: \(Q^d = 120 - 2p\), \(Q^s = 3p\) (\(Q\) in thousands/week, \(p\) in \$/ride). The city charges <strong>drivers</strong> \(t=\$5\) per ride. Find \(p_c\), \(p_s\), \(Q\), then CS, PS, tax revenue and DWL.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:1.05fr 1fr;gap:16px;align-items:start;">
+    <div>
+      <div class="fragment fade-in" data-fragment-index="1" style="background:#f8f6f3;padding:8px 14px;border-radius:8px;border-left:4px solid var(--muted-color);margin-top:7px;">
+        <p style="font-size:10pt;color:var(--muted-color);text-transform:uppercase;letter-spacing:1.1px;font-weight:700;margin:0 0 3px;">1 &middot; No tax</p>
+        <p style="font-size:12pt;line-height:1.55;margin:0;">\(120-2p = 3p \Rightarrow p^*=\$24,\ Q^*=72\)<br>CS \(=\tfrac12(60-24)(72)=1{,}296\) &nbsp; PS \(=\tfrac12(24)(72)=864\)</p>
+      </div>
+      <div class="fragment fade-in" data-fragment-index="2" style="background:#f0f5f8;padding:8px 14px;border-radius:8px;border-left:4px solid var(--secondary-color);margin-top:7px;">
+        <p style="font-size:10pt;color:var(--secondary-color);text-transform:uppercase;letter-spacing:1.1px;font-weight:700;margin:0 0 3px;">2 &middot; With the tax: \(p_s = p_c - 5\)</p>
+        <p style="font-size:12pt;line-height:1.55;margin:0;">\(120-2p_c = 3(p_c-5) \Rightarrow \mathbf{{p_c=\$27}}\)<br>\(\mathbf{{p_s=\$22}}\), \(\mathbf{{Q=120-2(27)=66}}\) &nbsp;<span style="color:var(--muted-color);">riders +\$3, drivers &minus;\$2</span></p>
+      </div>
+      <div class="fragment fade-in" data-fragment-index="3" style="background:#f0f5f0;padding:8px 14px;border-radius:8px;border-left:4px solid var(--success-color);margin-top:7px;">
+        <p style="font-size:10pt;color:var(--success-color);text-transform:uppercase;letter-spacing:1.1px;font-weight:700;margin:0 0 3px;">3 &middot; Surplus after the tax</p>
+        <p style="font-size:12pt;line-height:1.55;margin:0;">CS \(=\tfrac12(60-27)(66)=\mathbf{{1{,}089}}\)<br>PS \(=\tfrac12(22-0)(66)=\mathbf{{726}}\)</p>
+      </div>
+      <div class="fragment fade-in" data-fragment-index="4" style="background:#fbf3ee;padding:8px 14px;border-radius:8px;border-left:4px solid var(--accent-color);margin-top:7px;">
+        <p style="font-size:10pt;color:var(--accent-color);text-transform:uppercase;letter-spacing:1.1px;font-weight:700;margin:0 0 3px;">4 &middot; Revenue and DWL</p>
+        <p style="font-size:12pt;line-height:1.55;margin:0;">Revenue \(=t\cdot Q = 5(66)=\mathbf{{330}}\)<br>DWL \(=\tfrac12\cdot t\cdot\Delta Q=\tfrac12(5)(72-66)=\mathbf{{15}}\)</p>
+      </div>
+      <div class="key-result fragment fade-in" data-fragment-index="5" style="margin-top:7px;">
+        <p style="font-size:11.5pt;margin:0;"><strong>Check:</strong> \(2{,}160 = 1{,}089 + 726 + 330 + 15\) (\$K/week). The tax moves \$330K to the city and destroys \$15K.</p>
+      </div>
+    </div>
+    <div>
+      <svg viewBox="0 0 470 400" style="width:100%;height:auto;background:#fafaf7;border-radius:8px;border:1px solid #e5e7eb;" font-family="inherit">
+        <g class="fragment fade-in" data-fragment-index="3">
+          <polygon points="56.0,40.0 56.0,211.6 254.0,211.6" fill="rgba(107,139,164,0.35)"/>
+          <text x="98.0" y="175.2" font-size="14" font-weight="700" fill="#3f5f78">CS</text>
+          <polygon points="56.0,237.6 56.0,352.0 254.0,237.6" fill="rgba(106,142,107,0.35)"/>
+          <text x="98.0" y="284.4" font-size="14" font-weight="700" fill="#3f6b40">PS</text>
+        </g>
+        <g class="fragment fade-in" data-fragment-index="4">
+          <rect x="56.0" y="211.6" width="198.0" height="26.0" fill="rgba(217,119,6,0.45)"/>
+          <text x="155.0" y="228.6" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Tax revenue</text>
+          <polygon points="254.0,211.6 254.0,237.6 272.0,227.2" fill="rgba(220,38,38,0.75)"/>
+          <line x1="266.0" y1="235.0" x2="308.0" y2="294.8" stroke="#b91c1c" stroke-width="1"/>
+          <text x="311.0" y="310.4" font-size="13" font-weight="700" fill="#b91c1c">DWL</text>
+        </g>
+        <line x1="56.0" y1="352.0" x2="446.0" y2="352.0" stroke="#374151" stroke-width="1.4"/>
+        <line x1="56.0" y1="352.0" x2="56.0" y2="14.0" stroke="#374151" stroke-width="1.4"/>
+        <text x="446.0" y="382.0" text-anchor="end" font-size="11" fill="#374151">Q (thousand rides/week)</text>
+        <text x="61.0" y="24.0" font-size="11" fill="#374151">p (&#36;/ride)</text>
+        <line x1="56.0" y1="40.0" x2="416.0" y2="352.0" stroke="#2563eb" stroke-width="2.6"/>
+        <text x="368.0" y="289.6" font-size="13" font-weight="700" fill="#2563eb">D</text>
+        <line x1="56.0" y1="352.0" x2="431.0" y2="135.33333333333334" stroke="#15803d" stroke-width="2.6"/>
+        <text x="434.0" y="149.33333333333334" font-size="13" font-weight="700" fill="#15803d">S</text>
+        <g class="fragment fade-in" data-fragment-index="2">
+          <line x1="56.0" y1="326.0" x2="416.0" y2="118.0" stroke="#15803d" stroke-width="2" stroke-dasharray="7 5"/>
+          <text x="350.0" y="114.0" font-size="12" font-weight="700" fill="#15803d">S + t</text>
+          <line x1="56.0" y1="211.6" x2="254.0" y2="211.6" stroke="#374151" stroke-dasharray="3 3"/>
+          <line x1="56.0" y1="237.6" x2="254.0" y2="237.6" stroke="#374151" stroke-dasharray="3 3"/>
+          <line x1="254.0" y1="211.6" x2="254.0" y2="352.0" stroke="#374151" stroke-dasharray="3 3"/>
+          <circle cx="254.0" cy="211.6" r="4" fill="#374151"/><circle cx="254.0" cy="237.6" r="4" fill="#374151"/>
+          <text x="51.0" y="215.6" text-anchor="end" font-size="11" font-weight="700" fill="#374151">27</text>
+          <text x="51.0" y="245.6" text-anchor="end" font-size="11" font-weight="700" fill="#374151">22</text>
+          <text x="254.0" y="366.0" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">66</text>
+        </g>
+        <g class="fragment fade-in" data-fragment-index="1">
+          <circle cx="272.0" cy="227.2" r="4.5" fill="#7c3aed"/>
+          <text x="290.0" y="232.4" font-size="11" font-weight="700" fill="#7c3aed">(72, &#36;24)</text>
+        </g>
+        <text x="51.0" y="44.0" text-anchor="end" font-size="11" fill="#6b7280">60</text>
+        <text x="51.0" y="356.0" text-anchor="end" font-size="11" fill="#6b7280">0</text>
+        <text x="416.0" y="366.0" text-anchor="middle" font-size="11" fill="#6b7280">120</text>
+      </svg>
+    </div>
+  </div>
+  
+</section>
+<section>
+<section id="n4-opener">
+<h2>Chapter 4: which one do you like more, and can you prove it?</h2>
+<p style="font-size:19pt;text-align:center;margin:14px 0">A free evening. Which would you rather watch?</p><div class="poll-grid" data-poll-id="s27m03-econ2316-poll-taste" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;font-size:16pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) A new thriller series</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) A nature documentary</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) I like them the same</div></div><div class="fragment" data-fragment-index="1"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;margin-top:16px">Now prove it. No scanner prints what you want. A streaming service never sees the <b>liking</b>; it sees what you <b>choose</b>: watch, skip, replay.</div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;">Chapter 4 builds the bridge: four rules about choices, and a utility function that turns them into math.</div></div>
+</section>
+<section id="n4-opener-results">
+<h2>The room&#8217;s taste</h2>
+<div class="poll-results-chart" data-poll-id="s27m03-econ2316-poll-taste" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:150px;margin:12px 60px 34px;"></div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">&ldquo;The same&rdquo; is a real answer too. You will see why in a minute.</div>
+</section>
+</section>
+<section id="ch4-completeness">
+  <h2>Axiom 1 &mdash; Completeness</h2>
+  <div style="display: flex; gap: 8px; align-items: center; margin: 0 0 10px;"><span style="background: var(--secondary-color); color: #fff; border: 1.5px solid var(--secondary-color); border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 700;">1. Completeness</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">2. Transitivity</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">3. Monotonicity</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">4. Convexity</span><span style="font-size: 11pt; color: var(--muted-color); margin-left: 6px;">rules about the <em>ranking</em>, not about psychology</span></div>
+  <div class="claim"><i class="fa-solid fa-pen"></i>Completeness: any two bundles can be ranked, and indifferent counts.</div>
+  <p style="font-size: 14pt; margin: 0 0 8px;">Vote now: which do you prefer?</p>
+  <div style="display: grid; grid-template-columns: 1.35fr 1fr; column-gap: 22px; row-gap: 12px; align-items: stretch;">
+    <div>
+      <div class="poll-grid" data-poll-id="s27m03-econ2316-ch04-completeness" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 6px;">
+        <div class="poll-option" data-choice="A" style="background: #f3f4f6; padding: 10px 8px; border-radius: 10px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; text-align: center;"><p style="font-size: 15pt; margin: 0;"><i class="fa-brands fa-apple" style="color: #374151;"></i> <strong>A</strong> iOS</p><p class="poll-pct" data-poll-id="s27m03-econ2316-ch04-completeness" data-choice="A" style="font-size: 20pt; font-weight: 800; margin: 4px 0 0; color: #374151;">&mdash;</p></div>
+        <div class="poll-option" data-choice="B" style="background: #ecfdf5; padding: 10px 8px; border-radius: 10px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; text-align: center;"><p style="font-size: 15pt; margin: 0;"><i class="fa-brands fa-android" style="color: #16a34a;"></i> <strong>B</strong> Android</p><p class="poll-pct" data-poll-id="s27m03-econ2316-ch04-completeness" data-choice="B" style="font-size: 20pt; font-weight: 800; margin: 4px 0 0; color: #16a34a;">&mdash;</p></div>
+        <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 10px 8px; border-radius: 10px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; text-align: center;"><p style="font-size: 15pt; margin: 0;"><i class="fa-solid fa-equals" style="color: var(--secondary-color);"></i> Don't care</p><p class="poll-pct" data-poll-id="s27m03-econ2316-ch04-completeness" data-choice="C" style="font-size: 20pt; font-weight: 800; margin: 4px 0 0; color: var(--secondary-color);">&mdash;</p></div>
+      </div>
+    </div>
+    <div style="background: #f0f5f8; padding: 12px 18px; border-radius: 10px; border-left: 4px solid var(--secondary-color); box-sizing: border-box; height: 100%;">
+        <p style="font-size: 11.5pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px;">Notation</p>
+        <p style="font-size: 13.5pt; line-height: 1.6; margin: 0;">\(\succsim\) at least as good as<br>\(\succ\) strictly preferred to<br>\(\sim\) indifferent to</p>
+      </div>
+    <div>
+      <div class="fragment fade-in" style="display: flex; flex-direction: column; gap: 4px;">
+        <p style="font-size: 12pt; color: var(--success-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0;">Allowed answers</p>
+        <div style="background: #f0fdf4; border-radius: 8px; padding: 4px 12px; display: flex; align-items: center; gap: 10px;"><span style="font-size: 15pt; min-width: 70px; text-align: center;">\(A \succ B\)</span><span style="font-size: 13pt;">I prefer iOS</span></div>
+        <div style="background: #f0fdf4; border-radius: 8px; padding: 4px 12px; display: flex; align-items: center; gap: 10px;"><span style="font-size: 15pt; min-width: 70px; text-align: center;">\(B \succ A\)</span><span style="font-size: 13pt;">I prefer Android</span></div>
+        <div style="background: #f0fdf4; border-radius: 8px; padding: 4px 12px; display: flex; align-items: center; gap: 10px;"><span style="font-size: 15pt; min-width: 70px; text-align: center;">\(A \sim B\)</span><span style="font-size: 13pt;">Don't care: <strong>a real answer</strong>, same satisfaction</span></div>
+      </div>
+      <div class="fragment fade-in" style="background: #fef2f2; border-radius: 8px; padding: 8px 12px; margin-top: 8px; border-left: 4px solid var(--danger-color);">
+        <p style="font-size: 13.5pt; margin: 0;"><i class="fa-solid fa-ban" style="color: var(--danger-color);"></i> <strong>Ruled out:</strong> &ldquo;I don't know&rdquo; or &ldquo;they can't be compared.&rdquo;</p>
+      </div>
+    </div>
+    <div class="fragment fade-in" style="background: #f8f6f3; padding: 12px 18px; border-radius: 10px; box-sizing: border-box; height: 100%;">
+        <p style="font-size: 11.5pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px;">Formally</p>
+        <p style="font-size: 14pt; line-height: 1.5; margin: 0;">For any bundles \(A, B\):<br>\(A \succsim B\), or \(B \succsim A\), or both.</p>
+        <p style="font-size: 12pt; color: var(--muted-color); margin: 6px 0 0;">&ldquo;Both&rdquo; is exactly \(A \sim B\).</p>
+      </div>
+  </div>
+  
+</section>
+<section id="ch4-transitivity">
+  <h2>Axiom 2 &mdash; Transitivity</h2>
+  <div style="display: flex; gap: 8px; align-items: center; margin: 0 0 10px;"><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">1. Completeness</span><span style="background: var(--secondary-color); color: #fff; border: 1.5px solid var(--secondary-color); border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 700;">2. Transitivity</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">3. Monotonicity</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">4. Convexity</span><span style="font-size: 11pt; color: var(--muted-color); margin-left: 6px;">rules about the <em>ranking</em>, not about psychology</span></div>
+  <div class="claim"><i class="fa-solid fa-pen"></i>Transitivity: rankings cannot loop. A loop turns you into a money pump.</div>
+  <p style="font-size: 14pt; margin: 4px 0 8px;">The rule of <strong>logical consistency</strong>:</p>
+  <div style="display: grid; grid-template-columns: 1.35fr 1fr; column-gap: 22px; row-gap: 12px; align-items: stretch;">
+    <div style="display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 8px; align-items: center;">
+        <div style="background: #fff; border-radius: 10px; padding: 12px 6px; text-align: center; border: 1.5px solid #e7e5e4;"><p style="font-size: 32pt; margin: 0; line-height: 1.1;">&#127843;</p><p style="font-size: 13pt; margin: 2px 0 0;"><strong>Sushi</strong></p></div><p style="font-size: 20pt; margin: 0; color: var(--secondary-color); font-weight: 700;">&succ;</p><div style="background: #fff; border-radius: 10px; padding: 12px 6px; text-align: center; border: 1.5px solid #e7e5e4;"><p style="font-size: 32pt; margin: 0; line-height: 1.1;">&#127837;</p><p style="font-size: 13pt; margin: 2px 0 0;"><strong>Pasta</strong></p></div><p style="font-size: 20pt; margin: 0; color: var(--secondary-color); font-weight: 700;">&succ;</p><div style="background: #fff; border-radius: 10px; padding: 12px 6px; text-align: center; border: 1.5px solid #e7e5e4;"><p style="font-size: 32pt; margin: 0; line-height: 1.1;">&#127829;</p><p style="font-size: 13pt; margin: 2px 0 0;"><strong>Pizza</strong></p></div>
+      </div>
+    <div style="background: #f8f6f3; padding: 12px 18px; border-radius: 10px; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+        <p style="font-size: 11.5pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px;">Formally</p>
+        <p style="font-size: 14pt; line-height: 1.5; margin: 0;">If \(A \succsim B\) and \(B \succsim C\),<br>then \(A \succsim C\).</p>
+      </div>
+    <div style="grid-column: 1 / -1;"><div class="fragment fade-in" style="background: #ecfdf5; border-radius: 10px; padding: 8px 14px; margin-top: 0; border-left: 4px solid var(--success-color);">
+        <p style="font-size: 15pt; margin: 0;">&rArr; you <strong>must</strong> prefer sushi to pizza. The transitive property from algebra, applied to desire: \(a &gt; b,\ b &gt; c \Rightarrow a &gt; c\).</p>
+      </div></div>
+    <div style="grid-column: 1 / -1;"><div class="fragment fade-in" style="background: #fef2f2; border-radius: 10px; padding: 8px 14px; margin-top: 0; border-left: 4px solid var(--danger-color);">
+        <p style="font-size: 15pt; margin: 0;"><strong>Now break it:</strong> \(A \succ B\), \(B \succ C\), but \(C \succ A\). A loop, and nothing is best. <em>Next: what it costs.</em></p>
+      </div></div>
+  </div>
+  
+</section>
+<section id="ch4-monotonicity">
+  <h2>Axiom 3 &mdash; Monotonicity</h2>
+  <div style="display: flex; gap: 8px; align-items: center; margin: 0 0 10px;"><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">1. Completeness</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">2. Transitivity</span><span style="background: var(--secondary-color); color: #fff; border: 1.5px solid var(--secondary-color); border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 700;">3. Monotonicity</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">4. Convexity</span><span style="font-size: 11pt; color: var(--muted-color); margin-left: 6px;">rules about the <em>ranking</em>, not about psychology</span></div>
+  <div class="claim"><i class="fa-solid fa-pen"></i>Monotonicity: more is better, so indifference curves slope downward.</div>
+  <div style="display: grid; grid-template-columns: 1.2fr 1fr; column-gap: 22px; row-gap: 12px; align-items: stretch; margin-top: 4px;">
+    <div style="background: #ecfdf5; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--success-color); box-sizing: border-box; height: 100%;">
+      <p style="font-size: 11pt; color: var(--success-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 5px;">More is better</p>
+      <p style="font-size: 14pt; line-height: 1.5; margin: 0;">&#127822;&#127818; Someone hands you <strong>3 more apples</strong>: you are better off. To bring you back to where you were, I have to <strong>take away oranges</strong>.</p>
+      <p class="fragment fade-in" style="font-size: 13.5pt; line-height: 1.5; margin: 8px 0 0;">So to keep you <strong>exactly as happy</strong>, more of one good has to come with <strong>less of the other</strong>: a trade-off. <span style="color: var(--muted-color);">(In &sect;4.3 this becomes a downward-sloping curve.)</span></p>
+    </div>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--secondary-color); box-sizing: border-box; height: 100%;">
+      <p style="font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 5px;">Formally</p>
+      <p style="font-size: 13.5pt; line-height: 1.5; margin: 0;">\(A\) has at least as much of every good as \(B\), and strictly more of one \(\Rightarrow A \succ B\).</p>
+      <p style="font-size: 13.5pt; line-height: 1.5; margin: 6px 0 0;">Equivalently \(MU_1 &gt; 0\) and \(MU_2 &gt; 0\) wherever we work.</p>
+    </div>
+    <div class="fragment fade-in" style="background: #fef9f3; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--accent-color); box-sizing: border-box; height: 100%;">
+      <p style="font-size: 11pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 5px;">The 43rd taco</p>
+      <div style="display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center;">
+        <p style="font-size: 13.5pt; line-height: 1.5; margin: 0;">&#127790; The 1st is joy, the 5th is filling, the 43rd is suffering. That peak is a <strong>bliss point</strong>. We work <em>before</em> it: <strong>local non-satiation</strong>, where the next unit still helps.</p>
+        
+      </div>
+      <p style="font-size: 11.5pt; color: var(--muted-color); margin: 4px 0 0;">Same idea: free textbooks at $0, and the pile still sits.</p>
+    </div>
+    <div class="fragment fade-in" style="background: #fef2f2; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--danger-color); box-sizing: border-box; height: 100%;">
+      <p style="font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 5px;">Not goods: bads</p>
+      <p style="font-size: 13.5pt; line-height: 1.5; margin: 0;">Pollution, toxic waste, commuting time: more of them <strong>lowers</strong> utility. Monotonicity is about <strong>goods</strong>; flip a bad into a good (clean air, time at home) and the framework works again (&sect;4.5).</p>
+    </div>
+  </div>
+  
+</section>
+<section id="ch4-convexity">
+  <h2>Axiom 4 &mdash; Convexity</h2>
+  <div style="display: flex; gap: 8px; align-items: center; margin: 0 0 10px;"><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">1. Completeness</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">2. Transitivity</span><span style="background: #fff; color: var(--muted-color); border: 1.5px solid #d6d3d1; border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 400;">3. Monotonicity</span><span style="background: var(--secondary-color); color: #fff; border: 1.5px solid var(--secondary-color); border-radius: 16px; padding: 3px 12px; font-size: 11.5pt; font-weight: 700;">4. Convexity</span><span style="font-size: 11pt; color: var(--muted-color); margin-left: 6px;">rules about the <em>ranking</em>, not about psychology</span></div>
+  <div class="claim"><i class="fa-solid fa-pen"></i>Convexity: a mix is at least as good as the extremes, so curves bow toward the origin.</div>
+  <div style="display: grid; grid-template-columns: 1.05fr 1fr; column-gap: 22px; row-gap: 12px; align-items: stretch; margin-top: 4px;">
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--secondary-color); box-sizing: border-box; height: 100%;">
+      <p style="font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 5px;">Breakfast for a week: vote</p>
+      <div class="poll-grid" data-poll-id="s27m03-econ2316-ch04-convexity" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 4px;">
+        <div class="poll-option" data-choice="A" style="background: #fff; padding: 6px 6px; border-radius: 10px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; text-align: center;"><p style="font-size: 13.5pt; margin: 0;"><strong>A</strong> &nbsp;&#9749;10 &#129391;0</p><p class="poll-pct" data-poll-id="s27m03-econ2316-ch04-convexity" data-choice="A" style="font-size: 16pt; font-weight: 800; margin: 0; color: #7e3a52;">&mdash;</p></div>
+        <div class="poll-option" data-choice="B" style="background: #fff; padding: 6px 6px; border-radius: 10px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; text-align: center;"><p style="font-size: 13.5pt; margin: 0;"><strong>B</strong> &nbsp;&#9749;0 &#129391;10</p><p class="poll-pct" data-poll-id="s27m03-econ2316-ch04-convexity" data-choice="B" style="font-size: 16pt; font-weight: 800; margin: 0; color: #7e3a52;">&mdash;</p></div>
+        <div class="poll-option" data-choice="M" style="background: #ecfdf5; padding: 6px 6px; border-radius: 10px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; text-align: center;"><p style="font-size: 13.5pt; margin: 0;"><strong>M</strong> &nbsp;&#9749;5 &#129391;5</p><p class="poll-pct" data-poll-id="s27m03-econ2316-ch04-convexity" data-choice="M" style="font-size: 16pt; font-weight: 800; margin: 0; color: var(--success-color);">&mdash;</p></div>
+      </div>
+      <p style="font-size: 13.5pt; line-height: 1.45; margin: 0;">Suppose you like both and \(A \sim B\).</p>
+      <p class="fragment fade-in" data-fragment-index="1" style="font-size: 14pt; line-height: 1.45; margin: 6px 0 0;">\((5,5) \succsim (10,0)\): the <strong>average</strong> is at least as good. If M won the vote, that is convexity: people crave <strong>variety</strong>.</p>
+      <p class="fragment fade-in" data-fragment-index="4" style="font-size: 12.5pt; line-height: 1.45; margin: 6px 0 0; color: var(--muted-color);"><strong>Formally:</strong> for \(A \succsim B\), \(\lambda \in [0,1]\): \(\lambda A + (1-\lambda)B \succsim B\).</p>
+    </div>
+    <div class="fragment fade-in" data-fragment-index="2" style="text-align: center;">
+      <img alt="Three bundles on coffee and bagel axes: A = (10, 0), B = (0, 10), and the mix M = (5, 5) halfway along the dashed line between them. No indifference curves." class="figure" src="figures/convexity_bundles.png" style="max-width: 100%; max-height: 185px; border-radius: 6px;">
+      <p style="font-size: 11.5pt; color: var(--muted-color); margin: 3px 0 0;">Three bundles. The mix M sits halfway between the extremes.</p>
+    </div>
+    <div class="fragment fade-in" data-fragment-index="3" style="grid-column: 1 / -1; background: #fef2f2; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--danger-color); box-sizing: border-box; height: 100%;">
+      <p style="font-size: 11pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 5px;">The big exception, later (&sect;4.5.5)</p>
+      <p style="font-size: 13pt; line-height: 1.45; margin: 0;">Lock-in: all-Apple or all-Android beats a 50/50 mix. <em>U.S. v. Apple</em> (2024) argues about exactly this shape.</p>
+    </div>
+  </div>
+  
+</section>
+<section id="ch4-four-rules">
+  <h2><i class="fa-solid fa-calculator" style="color: var(--secondary-color);"></i> Four rules in, one function out</h2>
+  <div class="claim"><i class="fa-solid fa-pen"></i>The four rules let us write a utility function U(x&#8321;, x&#8322;). The number it prints is made up.</div>
+  <div style="display: flex; align-items: center; justify-content: center; gap: 9px; margin-top: 10px;">
+    <div style="background: #fff; border: 2px solid #d6d3d1; border-radius: 8px; padding: 12px 8px; width: 128px; text-align: center; font-size: 13.5pt;"><span style="color: var(--success-color);">&#10003;</span> Completeness</div><span style="font-size: 24pt; font-weight: 800; color: var(--primary-color);">+</span><div style="background: #fff; border: 2px solid #d6d3d1; border-radius: 8px; padding: 12px 8px; width: 128px; text-align: center; font-size: 13.5pt;"><span style="color: var(--success-color);">&#10003;</span> Transitivity</div><span style="font-size: 24pt; font-weight: 800; color: var(--primary-color);">+</span><div style="background: #fff; border: 2px solid #d6d3d1; border-radius: 8px; padding: 12px 8px; width: 128px; text-align: center; font-size: 13.5pt;"><span style="color: var(--success-color);">&#10003;</span> Monotonicity</div><span style="font-size: 24pt; font-weight: 800; color: var(--primary-color);">+</span><div style="background: #fff; border: 2px solid #d6d3d1; border-radius: 8px; padding: 12px 8px; width: 128px; text-align: center; font-size: 13.5pt;"><span style="color: var(--success-color);">&#10003;</span> Convexity</div><span style="font-size: 24pt; font-weight: 800; color: var(--primary-color);">=</span>
+    <div style="background: #f0f5f8; border: 3px solid var(--primary-color); border-radius: 8px; padding: 8px 16px; text-align: center;">
+      <p style="font-size: 19pt; font-weight: 800; margin: 0;">\(U(x_1, x_2)\)</p>
+      <p style="font-size: 12pt; margin: 2px 0 0; color: var(--muted-color);">a utility score</p>
+    </div>
+  </div>
+  <div class="fragment fade-in" style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 14px;">
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 11px 18px; border-left: 4px solid var(--secondary-color);">
+      <p style="font-size: 11pt; color: var(--secondary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px;">What goes in: a bundle</p>
+      <p style="font-size: 14.5pt; line-height: 1.5; margin: 0;">\(x_1\) = coffees a week<br>\(x_2\) = bagels a week</p>
+      <p style="font-size: 12.5pt; color: var(--muted-color); margin: 6px 0 0;">Quantities of goods and services. A bundle is just a list of amounts.</p>
+    </div>
+    <div style="background: #f0f5f8; border-radius: 10px; padding: 11px 18px; border-left: 4px solid var(--accent-color);">
+      <p style="font-size: 11pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px;">Plug in: one made-up \(U\)</p>
+      <p style="font-size: 14.5pt; line-height: 1.5; margin: 0;">\(U(x_1, x_2) = x_1 \cdot x_2\)<br>\(U(2, 3) = 2 \cdot 3 = 6\)<br>\(U(1, 4) = 1 \cdot 4 = 4\)</p>
+      <p style="font-size: 13pt; margin: 6px 0 0;">\(6 > 4\), so \((2, 3) \succ (1, 4)\).</p>
+    </div>
+  </div>
+  <div class="misconception fragment fade-in" style="margin-top: 12px;">
+    <p style="margin: 0 0 3px;"><strong>The twist: the number is made up.</strong> On its own it has no physical or psychological meaning.</p>
+    <p style="font-size: 13.5pt; line-height: 1.45; margin: 0;">\(U(\text{pizza}) = 100\), \(U(\text{salad}) = 50\). Is pizza <strong>twice</strong> as good? <span class="fragment fade-in"><strong>No.</strong> All you may say is that pizza beats salad. Why? Next.</span></p>
+  </div>
+  <div class="terms">utility function · bundle</div>
+  
+</section>
+<section id="ch4-ranking">
+  <h2>Utility &mdash; A Ranking System</h2>
+      <div class="claim"><i class="fa-solid fa-pen"></i>U(A) = 100 and U(B) = 50 says only that A beats B. Not twice as good.</div>
+  <div class="key-result" style="margin: 4px 0 12px;">
+    <p style="font-size: 14.5pt; margin: 0;"><strong>Utility</strong> measures the satisfaction from goods and services. The numbers are bookkeeping; the <em>ranking</em> is the economics.</p>
+  </div>
+  <div class="fragment fade-in" style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+    <div style="background: #f8f6f3; border-radius: 8px; padding: 12px 20px; border-left: 4px solid var(--secondary-color);">
+      <p style="font-size: 12.5pt; font-weight: 700; color: var(--secondary-color); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 5px;">Total utility</p>
+      <p style="font-size: 13.5pt; line-height: 1.5; margin: 0;">The total satisfaction from a whole <strong>bundle</strong>. This is what \(U(x_1, x_2)\) reports.</p>
+    </div>
+    <div style="background: #fff7ed; border-radius: 8px; padding: 12px 20px; border-left: 4px solid var(--accent-color);">
+      <p style="font-size: 12.5pt; font-weight: 700; color: var(--accent-color); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 5px;">Marginal utility</p>
+      <p style="font-size: 13.5pt; line-height: 1.5; margin: 0;">The change in total utility from <strong>one more unit</strong>. Computed in &sect;4.2; the ingredient the MRS is built from.</p>
+    </div>
+  </div>
+  <div class="misconception fragment fade-in" style="margin-top: 9px;">
+    <p style="margin: 0 0 4px;"><strong>Misconception &mdash; &ldquo;utility is measured in exact units.&rdquo;</strong></p>
+    <p style="font-size: 13pt; line-height: 1.5; margin: 0;">
+      Hicks (1934): we only ever need an <em>ordinal</em> ranking. Total utils are an analytical fiction; the relative ranking is what's real.</p><p style="font-size: 13pt; line-height: 1.5; margin: 7px 0 0; border-top: 1px solid var(--line-color); padding-top: 7px;"><strong>And the number is not the goal.</strong> A Duolingo streak is a real utility function &mdash; 370 days of mine says so. It ranked my days perfectly and never once measured whether I could speak Spanish.</p>
+  </div>
+  
+  <div class="terms">total utility · marginal utility (MU)</div>
+      
+</section>
+<section>
+<section id="n4-tp1-vote1">
+    <h2><i class="fa-solid fa-chart-bar" style="color: var(--accent-color);"></i> Poll #1: What exactly are \(x_1\) and \(x_2\)?</h2>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 13px 20px;">
+      <p style="font-size: 14pt; line-height: 1.6; margin: 0;">
+        Take the utility function we just wrote, \(U(x_1, x_2) = x_1 x_2\), and the bundle
+        <strong>2 coffees and 3 bagels</strong>. Then \(U(2,3) = 6\).
+      </p>
+      <p style="font-size: 14.5pt; line-height: 1.6; margin: 8px 0 0;">
+        In \(U(x_1, x_2)\), what do <strong>\(x_1\)</strong> and <strong>\(x_2\)</strong> stand for?
+      </p>
+    </div>
+    <div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n4-tp11" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; font-size: 14pt;">
+      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) The <strong>prices</strong> of the two goods</div>
+      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) The <strong>quantities</strong> of the two goods in the bundle</div>
+      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) The <strong>utility</strong> from each good separately</div>
+      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) The <strong>dollars spent</strong> on each good</div>
+    </div>
+    <p style="text-align: center; margin-top: 12px;"><span class="timer-badge"><i class="fa-solid fa-clock"></i> Vote 60s</span></p>
+    
+</section>
+<section id="n4-tp1-vote2">
+    <h2>Vote again, after your table</h2>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 13px 20px;">
+      <p style="font-size: 14pt; line-height: 1.6; margin: 0;">
+        Take the utility function we just wrote, \(U(x_1, x_2) = x_1 x_2\), and the bundle
+        <strong>2 coffees and 3 bagels</strong>. Then \(U(2,3) = 6\).
+      </p>
+      <p style="font-size: 14.5pt; line-height: 1.6; margin: 8px 0 0;">
+        In \(U(x_1, x_2)\), what do <strong>\(x_1\)</strong> and <strong>\(x_2\)</strong> stand for?
+      </p>
+    </div>
+    <div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n4-tp12" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; font-size: 14pt;">
+      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) The <strong>prices</strong> of the two goods</div>
+      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) The <strong>quantities</strong> of the two goods in the bundle</div>
+      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) The <strong>utility</strong> from each good separately</div>
+      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 14px 20px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) The <strong>dollars spent</strong> on each good</div>
+    </div>
+    <p style="text-align: center; margin-top: 12px;"><span class="timer-badge"><i class="fa-solid fa-clock"></i> Vote 60s</span></p>
+    
+</section>
+<section data-poll-results="s27m03-econ2316-poll-n4-tp12" id="n4-tp1-reveal" style="display: flex; flex-direction: column;">
+    <h2><i class="fa-solid fa-check-circle" style="color: var(--success-color);"></i> B &mdash; quantities, and nothing else</h2>
+    <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+      <div class="poll-results-chart" data-poll-id="s27m03-econ2316-poll-n4-tp12" style="display: flex; gap: 20px; align-items: flex-end; justify-content: center; height: 130px; margin: 12px 60px;"></div>
+      <div style="padding: 14px 50px 0;">
+        <p style="font-size: 15pt; line-height: 1.7;">
+          \(x_1\) and \(x_2\) are <strong>how much of each good is in the bundle</strong> &mdash; here 2 cups and 3 bagels.
+          \(U\) reads that pair and returns one number for the <em>whole</em> bundle. Nothing about money has entered the model yet.
+        </p>
+        <div style="background: #fef2f2; border-left: 4px solid var(--danger-color); padding: 14px 22px; border-radius: 8px; margin: 16px 0;">
+          <p style="font-size: 13.5pt; margin: 0 0 6px;"><strong>Trap (A) prices.</strong> Prices are \(p_1, p_2\) and they arrive in Chapter 5. If \(x_1\) were a price, \(U\) would <em>rise</em> when coffee got more expensive.</p>
+          <p style="font-size: 13.5pt; margin: 0 0 6px;"><strong>Trap (C) utility per good.</strong> There is no &ldquo;utility from coffee&rdquo; sitting inside \(U\). Utility is a property of the bundle, not a sum of parts &mdash; \(U(2,3)=6\) is one number for the pair.</p>
+          <p style="font-size: 13.5pt; margin: 0;"><strong>Trap (D) dollars spent.</strong> Spending on good 1 is \(p_1 x_1\). That is the budget line, next chapter. \(x_1\) on its own is just a count.</p>
+        </div>
+      </div>
+    </div>
+    
+</section>
+</section>
+<section id="ch4-utility-to-ic">
+  <h2><i class="fa-solid fa-chart-line" style="color: var(--secondary-color);"></i> From a Utility Function to an Indifference Map</h2>
+  <div style="background: #f8f6f3; border-radius: 8px; padding: 5px 16px; margin: 0 0 8px; text-align: center;">
+    <p style="font-size: 15pt; margin: 0;">\(U = x_1 + x_2\) &nbsp;&mdash;&nbsp; <span style="font-size: 12pt; color: var(--muted-color);">\(x_1\) = strawberries &#127827;, &nbsp;\(x_2\) = blueberries &#129744;</span></p>
+  </div>
+  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px;">
+    <div class="iv-card">
+      <p class="iv-cap"><span class="iv-num">Step 1</span> &mdash; three bundles that each give \(U = 7\)</p>
+      <svg viewBox="0 0 340 272" preserveaspectratio="xMidYMid meet" style="width: auto; height: 228px; max-width: 100%; display: block; margin: 0 auto;">
+        <line x1="52" y1="238" x2="318" y2="238" stroke="#6b7280" stroke-width="1.5"></line>
+        <line x1="52" y1="238" x2="52" y2="34" stroke="#6b7280" stroke-width="1.5"></line>
+        <line x1="117" y1="238" x2="117" y2="243" stroke="#6b7280"></line><text x="117" y="255" font-size="15.9" text-anchor="middle" fill="#6b7280">2</text>
+        <line x1="214.5" y1="238" x2="214.5" y2="243" stroke="#6b7280"></line><text x="214.5" y="255" font-size="15.9" text-anchor="middle" fill="#6b7280">5</text>
+        <line x1="247" y1="238" x2="247" y2="243" stroke="#6b7280"></line><text x="247" y="255" font-size="15.9" text-anchor="middle" fill="#6b7280">6</text>
+        <line x1="47" y1="213" x2="52" y2="213" stroke="#6b7280"></line><text x="43" y="217" font-size="15.9" text-anchor="end" fill="#6b7280">1</text>
+        <line x1="47" y1="188" x2="52" y2="188" stroke="#6b7280"></line><text x="43" y="192" font-size="15.9" text-anchor="end" fill="#6b7280">2</text>
+        <line x1="47" y1="113" x2="52" y2="113" stroke="#6b7280"></line><text x="43" y="117" font-size="15.9" text-anchor="end" fill="#6b7280">5</text>
+        <text x="185" y="269" font-size="17.4" font-weight="600" text-anchor="middle" fill="#6b7280">Strawberries (x&#8321;)</text>
+        <text x="15" y="136" font-size="17.4" font-weight="600" text-anchor="middle" fill="#6b7280" transform="rotate(-90 15 136)">Blueberries (x&#8322;)</text>
+        <circle cx="117" cy="113" r="5.5" fill="#2563eb"></circle><text x="126" y="109" font-size="17.4" font-weight="700" fill="#2563eb">(2, 5)</text>
+        <circle cx="214.5" cy="188" r="5.5" fill="#2563eb"></circle><text x="223" y="184" font-size="17.4" font-weight="700" fill="#2563eb">(5, 2)</text>
+        <circle cx="247" cy="213" r="5.5" fill="#2563eb"></circle><text x="256" y="209" font-size="17.4" font-weight="700" fill="#2563eb">(6, 1)</text>
+      </svg>
+    </div>
+    <div class="iv-card fragment fade-in">
+      <p class="iv-cap"><span class="iv-num">Step 2</span> &mdash; connect them \(\rightarrow\) one curve, \(\bar U = 7\)</p>
+      <svg viewBox="0 0 340 272" preserveaspectratio="xMidYMid meet" style="width: auto; height: 228px; max-width: 100%; display: block; margin: 0 auto;">
+        <line x1="52" y1="238" x2="318" y2="238" stroke="#6b7280" stroke-width="1.5"></line>
+        <line x1="52" y1="238" x2="52" y2="34" stroke="#6b7280" stroke-width="1.5"></line>
+        <line x1="117" y1="238" x2="117" y2="243" stroke="#6b7280"></line><text x="117" y="255" font-size="15.9" text-anchor="middle" fill="#6b7280">2</text>
+        <line x1="214.5" y1="238" x2="214.5" y2="243" stroke="#6b7280"></line><text x="214.5" y="255" font-size="15.9" text-anchor="middle" fill="#6b7280">5</text>
+        <line x1="247" y1="238" x2="247" y2="243" stroke="#6b7280"></line><text x="247" y="255" font-size="15.9" text-anchor="middle" fill="#6b7280">6</text>
+        <line x1="47" y1="213" x2="52" y2="213" stroke="#6b7280"></line><text x="43" y="217" font-size="15.9" text-anchor="end" fill="#6b7280">1</text>
+        <line x1="47" y1="188" x2="52" y2="188" stroke="#6b7280"></line><text x="43" y="192" font-size="15.9" text-anchor="end" fill="#6b7280">2</text>
+        <line x1="47" y1="113" x2="52" y2="113" stroke="#6b7280"></line><text x="43" y="117" font-size="15.9" text-anchor="end" fill="#6b7280">5</text>
+        <text x="185" y="269" font-size="17.4" font-weight="600" text-anchor="middle" fill="#6b7280">Strawberries (x&#8321;)</text>
+        <text x="15" y="136" font-size="17.4" font-weight="600" text-anchor="middle" fill="#6b7280" transform="rotate(-90 15 136)">Blueberries (x&#8322;)</text>
+        <line x1="52" y1="63" x2="279.5" y2="238" stroke="#dc2626" stroke-width="2.5"></line>
+        <circle cx="117" cy="113" r="5.5" fill="#2563eb"></circle>
+        <circle cx="214.5" cy="188" r="5.5" fill="#2563eb"></circle>
+        <circle cx="247" cy="213" r="5.5" fill="#2563eb"></circle>
+        <text x="232" y="150" font-size="18.8" font-weight="700" fill="#dc2626">U = 7</text>
+      </svg>
+    </div>
+    <div class="iv-card fragment fade-in">
+      <p class="iv-cap"><span class="iv-num">Step 3</span> &mdash; one curve per level \(\rightarrow\) the <strong>map</strong></p>
+      <svg viewBox="0 0 340 272" preserveaspectratio="xMidYMid meet" style="width: auto; height: 228px; max-width: 100%; display: block; margin: 0 auto;">
+        <defs>
+          <marker id="icmap-arrow" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto">
+            <path d="M0,0 L6.5,3 L0,6 Z" fill="#16a34a"></path>
+          </marker>
+        </defs>
+        <line x1="52" y1="238" x2="318" y2="238" stroke="#6b7280" stroke-width="1.5"></line>
+        <line x1="52" y1="238" x2="52" y2="34" stroke="#6b7280" stroke-width="1.5"></line>
+        <line x1="104" y1="238" x2="104" y2="243" stroke="#6b7280"></line><text x="104" y="255" font-size="14.5" text-anchor="middle" fill="#6b7280">2</text>
+        <line x1="156" y1="238" x2="156" y2="243" stroke="#6b7280"></line><text x="156" y="255" font-size="14.5" text-anchor="middle" fill="#6b7280">4</text>
+        <line x1="208" y1="238" x2="208" y2="243" stroke="#6b7280"></line><text x="208" y="255" font-size="14.5" text-anchor="middle" fill="#6b7280">6</text>
+        <line x1="260" y1="238" x2="260" y2="243" stroke="#6b7280"></line><text x="260" y="255" font-size="14.5" text-anchor="middle" fill="#6b7280">8</text>
+        <line x1="312" y1="238" x2="312" y2="243" stroke="#6b7280"></line><text x="312" y="255" font-size="14.5" text-anchor="middle" fill="#6b7280">10</text>
+        <line x1="47" y1="198" x2="52" y2="198" stroke="#6b7280"></line><text x="43" y="202" font-size="14.5" text-anchor="end" fill="#6b7280">2</text>
+        <line x1="47" y1="158" x2="52" y2="158" stroke="#6b7280"></line><text x="43" y="162" font-size="14.5" text-anchor="end" fill="#6b7280">4</text>
+        <line x1="47" y1="118" x2="52" y2="118" stroke="#6b7280"></line><text x="43" y="122" font-size="14.5" text-anchor="end" fill="#6b7280">6</text>
+        <line x1="47" y1="78" x2="52" y2="78" stroke="#6b7280"></line><text x="43" y="82" font-size="14.5" text-anchor="end" fill="#6b7280">8</text>
+        <line x1="47" y1="38" x2="52" y2="38" stroke="#6b7280"></line><text x="43" y="42" font-size="14.5" text-anchor="end" fill="#6b7280">10</text>
+        <text x="185" y="269" font-size="16.7" font-weight="600" text-anchor="middle" fill="#6b7280">Strawberries (x&#8321;)</text>
+        <text x="15" y="136" font-size="16.7" font-weight="600" text-anchor="middle" fill="#6b7280" transform="rotate(-90 15 136)">Blueberries (x&#8322;)</text>
+        <line x1="52" y1="178" x2="130" y2="238" stroke="#2563eb" stroke-width="2"></line>
+        <line x1="52" y1="138" x2="182" y2="238" stroke="#2563eb" stroke-width="2"></line>
+        <line x1="52" y1="58" x2="286" y2="238" stroke="#2563eb" stroke-width="2"></line>
+        <line x1="52" y1="98" x2="234" y2="238" stroke="#dc2626" stroke-width="3"></line>
+        <text x="133" y="232" font-size="13.5" font-weight="700" fill="#2563eb">U=3</text>
+        <text x="185" y="232" font-size="13.5" font-weight="700" fill="#2563eb">U=5</text>
+        <text x="237" y="232" font-size="13.5" font-weight="700" fill="#dc2626">U=7</text>
+        <text x="289" y="232" font-size="13.5" font-weight="700" fill="#2563eb">U=9</text>
+        <circle cx="104" cy="138" r="5" fill="#2563eb"></circle>
+        <circle cx="182" cy="198" r="5" fill="#2563eb"></circle>
+        <circle cx="208" cy="218" r="5" fill="#2563eb"></circle>
+        <line x1="72" y1="222" x2="138" y2="158" stroke="#16a34a" stroke-width="2.5" marker-end="url(#icmap-arrow)"></line>
+        <text x="105" y="184" font-size="12" font-weight="700" fill="#16a34a" text-anchor="middle" transform="rotate(-44.1 105 184)">higher utility</text>
+      </svg>
+    </div>
+  </div>
+  <div class="fragment fade-in" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 10px;">
+    <div class="key-result" style="margin: 0;">
+      <p style="font-size: 12.5pt; margin: 0;">An <strong>indifference curve</strong> is the set of all bundles giving the <em>same</em> utility: \((2,5)\), \((5,2)\), \((6,1)\) all yield \(U = 7\).</p>
+    </div>
+    <div style="background: #eef2f0; border-radius: 8px; padding: 10px 16px; border-left: 4px solid var(--success-color);">
+      <p style="font-size: 12.5pt; line-height: 1.5; margin: 0;">An <strong>indifference map</strong> stacks them &mdash; one curve per utility level. Farther from the origin = <strong>higher utility</strong> = preferred.</p>
+    </div>
+  </div>
+  <p class="fragment fade-in" style="font-size: 12pt; color: var(--muted-color); text-align: center; margin: 9px 0 0;">
+    This utility is <em>additive</em>, so every curve is a straight line of slope \(-1\) &mdash; the <strong>perfect-substitutes</strong> case we formalize in &sect;4.5. Cobb-Douglas curves bow.
+  </p>
+  <div class="terms">indifference curve · indifference map</div>
+      
+</section>
+<section id="ch4-ic-features">
+  <h2><i class="fa-solid fa-list-check" style="color: var(--accent-color);"></i> Characteristics of Indifference Curves</h2>
+  <p style="font-size: 12.5pt; color: var(--muted-color); margin: 0 0 8px;">
+    All four properties stem directly from the four assumptions about consumer preferences.
+  </p>
+  <div class="key-result" style="margin: 0 0 10px;">
+    <p style="text-align: center; font-size: 14.5pt; margin: 0;">\[\mathrm{IC}(\bar U) = \{(x_1, x_2) \in \mathbb{R}^2_{+} : U(x_1, x_2) = \bar U\}\]</p>
+  </div>
+  <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; align-items: start;">
+    <div style="display: flex; flex-direction: column; gap: 9px;">
+      <div style="background: #f8f6f3; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13.5pt; font-weight: 700; margin: 0;">They can be drawn</p>
+        <p style="font-size: 11.5pt; color: var(--muted-color); margin: 2px 0 0;"><i class="fa-solid fa-arrow-left-long"></i> <strong>Completeness</strong> &amp; rankability</p>
+      </div>
+      <div style="background: #f8f6f3; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13.5pt; font-weight: 700; margin: 0;">Slope downward; farther from origin = higher utility</p>
+        <p style="font-size: 11.5pt; color: var(--muted-color); margin: 2px 0 0;"><i class="fa-solid fa-arrow-left-long"></i> <strong>Monotonicity</strong> &mdash; more is better</p>
+      </div>
+      <div style="background: #f8f6f3; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13.5pt; font-weight: 700; margin: 0;">Curves never cross</p>
+        <p style="font-size: 11.5pt; color: var(--muted-color); margin: 2px 0 0;"><i class="fa-solid fa-arrow-left-long"></i> <strong>Transitivity</strong></p>
+      </div>
+      <div style="background: #f8f6f3; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13.5pt; font-weight: 700; margin: 0;">Convex (bowed) toward the origin</p>
+        <p style="font-size: 11.5pt; color: var(--muted-color); margin: 2px 0 0;"><i class="fa-solid fa-arrow-left-long"></i> <strong>Convexity</strong> &mdash; consumers like variety / diminishing MRS</p>
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <svg viewBox="0 0 360 280" preserveAspectRatio="xMidYMid meet" style="width: auto; height: 246px; max-width: 100%; display: block; margin: 0 auto;"><line x1="54.0" y1="232.0" x2="340.0" y2="232.0" stroke="#6b7280" stroke-width="1.6"/><line x1="54.0" y1="232.0" x2="54.0" y2="20.0" stroke="#6b7280" stroke-width="1.6"/><text x="197.0" y="266.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632">Fries (baskets)</text><text x="16" y="126.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632" transform="rotate(-90 16 126.0)">Burgers</text><polyline points="78.3,32.5 79.5,41.8 80.7,50.3 81.9,58.0 83.1,65.1 84.3,71.7 85.4,77.8 86.6,83.4 87.8,88.6 89.0,93.5 90.2,98.0 91.4,102.3 92.6,106.3 93.8,110.0 95.0,113.6 96.2,116.9 97.3,120.1 98.5,123.1 99.7,125.9 100.9,128.6 102.1,131.2 103.3,133.6 104.5,135.9 105.7,138.1 106.9,140.2 108.0,142.3 109.2,144.2 110.4,146.0 111.6,147.8 112.8,149.5 114.0,151.2 115.2,152.7 116.4,154.2 117.6,155.7 118.8,157.1 119.9,158.4 121.1,159.7 122.3,161.0 123.5,162.2 124.7,163.4 125.9,164.5 127.1,165.6 128.3,166.7 129.5,167.7 130.6,168.7 131.8,169.7 133.0,170.6 134.2,171.5 135.4,172.4 136.6,173.3 137.8,174.1 139.0,174.9 140.2,175.7 141.4,176.5 142.5,177.2 143.7,177.9 144.9,178.7 146.1,179.3 147.3,180.0 148.5,180.7 149.7,181.3 150.9,181.9 152.1,182.5 153.2,183.1 154.4,183.7 155.6,184.3 156.8,184.8 158.0,185.4 159.2,185.9 160.4,186.4 161.6,186.9 162.8,187.4 164.0,187.9 165.1,188.4 166.3,188.8 167.5,189.3 168.7,189.7 169.9,190.1 171.1,190.6 172.3,191.0 173.5,191.4 174.7,191.8 175.8,192.2 177.0,192.6 178.2,193.0 179.4,193.3 180.6,193.7 181.8,194.0 183.0,194.4 184.2,194.7 185.4,195.1 186.6,195.4 187.7,195.7 188.9,196.1 190.1,196.4 191.3,196.7 192.5,197.0 193.7,197.3 194.9,197.6 196.1,197.9 197.3,198.1 198.4,198.4 199.6,198.7 200.8,199.0 202.0,199.2 203.2,199.5 204.4,199.7 205.6,200.0 206.8,200.3 208.0,200.5 209.2,200.7 210.3,201.0 211.5,201.2 212.7,201.4 213.9,201.7 215.1,201.9 216.3,202.1 217.5,202.3 218.7,202.5 219.9,202.8 221.1,203.0 222.2,203.2 223.4,203.4 224.6,203.6 225.8,203.8 227.0,204.0 228.2,204.2 229.4,204.3 230.6,204.5 231.8,204.7 232.9,204.9 234.1,205.1 235.3,205.2 236.5,205.4 237.7,205.6 238.9,205.8 240.1,205.9 241.3,206.1 242.5,206.3 243.7,206.4 244.8,206.6 246.0,206.7 247.2,206.9 248.4,207.0 249.6,207.2 250.8,207.4 252.0,207.5 253.2,207.6 254.4,207.8 255.5,207.9 256.7,208.1 257.9,208.2 259.1,208.4 260.3,208.5 261.5,208.6 262.7,208.8 263.9,208.9 265.1,209.0 266.3,209.1 267.4,209.3 268.6,209.4 269.8,209.5 271.0,209.6 272.2,209.8 273.4,209.9 274.6,210.0 275.8,210.1 277.0,210.2 278.1,210.4 279.3,210.5 280.5,210.6 281.7,210.7 282.9,210.8 284.1,210.9 285.3,211.0 286.5,211.1 287.7,211.2 288.9,211.3 290.0,211.5 291.2,211.6 292.4,211.7 293.6,211.8 294.8,211.9 296.0,212.0 297.2,212.1 298.4,212.2 299.6,212.2 300.7,212.3 301.9,212.4 303.1,212.5 304.3,212.6 305.5,212.7 306.7,212.8 307.9,212.9 309.1,213.0 310.3,213.1 311.5,213.2 312.6,213.2 313.8,213.3 315.0,213.4 316.2,213.5 317.4,213.6 318.6,213.7 319.8,213.7 321.0,213.8 322.2,213.9 323.3,214.0 324.5,214.1 325.7,214.1 326.9,214.2 328.1,214.3 329.3,214.4 330.5,214.5 331.7,214.5 332.9,214.6 334.1,214.7 335.2,214.8 336.4,214.8 337.6,214.9 338.8,215.0 340.0,215.0" fill="none" stroke="#7e3a52" stroke-width="2.6"/><polyline points="112.6,25.2 113.7,28.8 114.7,32.2 115.7,35.6 116.8,38.8 117.8,41.9 118.8,45.0 119.9,47.9 120.9,50.7 121.9,53.5 123.0,56.2 124.0,58.8 125.0,61.3 126.1,63.7 127.1,66.1 128.1,68.4 129.2,70.7 130.2,72.9 131.2,75.0 132.3,77.1 133.3,79.1 134.3,81.0 135.4,83.0 136.4,84.8 137.4,86.7 138.5,88.4 139.5,90.2 140.5,91.9 141.6,93.5 142.6,95.1 143.6,96.7 144.7,98.3 145.7,99.8 146.7,101.2 147.8,102.7 148.8,104.1 149.8,105.5 150.9,106.8 151.9,108.1 152.9,109.4 154.0,110.7 155.0,111.9 156.0,113.2 157.1,114.3 158.1,115.5 159.1,116.7 160.2,117.8 161.2,118.9 162.2,120.0 163.3,121.0 164.3,122.1 165.3,123.1 166.4,124.1 167.4,125.1 168.4,126.0 169.5,127.0 170.5,127.9 171.5,128.8 172.6,129.7 173.6,130.6 174.6,131.5 175.7,132.3 176.7,133.2 177.7,134.0 178.8,134.8 179.8,135.6 180.8,136.4 181.9,137.2 182.9,137.9 183.9,138.7 185.0,139.4 186.0,140.1 187.0,140.9 188.1,141.6 189.1,142.2 190.1,142.9 191.2,143.6 192.2,144.3 193.2,144.9 194.3,145.6 195.3,146.2 196.3,146.8 197.4,147.4 198.4,148.0 199.4,148.6 200.5,149.2 201.5,149.8 202.5,150.4 203.6,150.9 204.6,151.5 205.6,152.0 206.7,152.6 207.7,153.1 208.7,153.6 209.8,154.2 210.8,154.7 211.8,155.2 212.9,155.7 213.9,156.2 214.9,156.7 216.0,157.1 217.0,157.6 218.0,158.1 219.1,158.5 220.1,159.0 221.1,159.5 222.2,159.9 223.2,160.3 224.2,160.8 225.3,161.2 226.3,161.6 227.3,162.0 228.4,162.5 229.4,162.9 230.4,163.3 231.5,163.7 232.5,164.1 233.5,164.5 234.6,164.8 235.6,165.2 236.6,165.6 237.7,166.0 238.7,166.4 239.8,166.7 240.8,167.1 241.8,167.4 242.9,167.8 243.9,168.1 244.9,168.5 246.0,168.8 247.0,169.2 248.0,169.5 249.1,169.8 250.1,170.2 251.1,170.5 252.2,170.8 253.2,171.1 254.2,171.4 255.3,171.7 256.3,172.1 257.3,172.4 258.4,172.7 259.4,173.0 260.4,173.3 261.5,173.5 262.5,173.8 263.5,174.1 264.6,174.4 265.6,174.7 266.6,175.0 267.7,175.2 268.7,175.5 269.7,175.8 270.8,176.1 271.8,176.3 272.8,176.6 273.9,176.8 274.9,177.1 275.9,177.4 277.0,177.6 278.0,177.9 279.0,178.1 280.1,178.4 281.1,178.6 282.1,178.8 283.2,179.1 284.2,179.3 285.2,179.6 286.3,179.8 287.3,180.0 288.3,180.2 289.4,180.5 290.4,180.7 291.4,180.9 292.5,181.1 293.5,181.4 294.5,181.6 295.6,181.8 296.6,182.0 297.6,182.2 298.7,182.4 299.7,182.6 300.7,182.9 301.8,183.1 302.8,183.3 303.8,183.5 304.9,183.7 305.9,183.9 306.9,184.1 308.0,184.3 309.0,184.4 310.0,184.6 311.1,184.8 312.1,185.0 313.1,185.2 314.2,185.4 315.2,185.6 316.2,185.8 317.3,185.9 318.3,186.1 319.3,186.3 320.4,186.5 321.4,186.7 322.4,186.8 323.5,187.0 324.5,187.2 325.5,187.3 326.6,187.5 327.6,187.7 328.6,187.8 329.7,188.0 330.7,188.2 331.7,188.3 332.8,188.5 333.8,188.7 334.8,188.8 335.9,189.0 336.9,189.1 337.9,189.3 339.0,189.4 340.0,189.6" fill="none" stroke="#7e3a52" stroke-width="2.6"/><text x="246.8" y="197.3" font-size="16" font-weight="700" text-anchor="start" fill="#7e3a52">U&#8321;</text><text x="152.7" y="89.2" font-size="16" font-weight="700" text-anchor="start" fill="#7e3a52">U&#8322;</text><circle cx="139.8" cy="175.5" r="5" fill="#2563eb"/><text x="117.8" y="169.5" font-size="16" font-weight="700" text-anchor="start" fill="#2563eb">A</text><circle cx="139.8" cy="90.7" r="5" fill="#16a34a"/><text x="117.8" y="84.7" font-size="16" font-weight="700" text-anchor="start" fill="#16a34a">B</text></svg>
+      <p style="font-size: 11.5pt; color: var(--muted-color); font-style: italic; margin-top: 6px;">Bundle \(B\) has the same fries as \(A\) but more burgers &mdash; and every bundle on \(U_2\) beats every bundle on \(U_1\).</p>
+    </div>
+  </div>
+  
+</section>
+<section id="ch4-no-crossing">
+  <h2><i class="fa-solid fa-ban" style="color: var(--danger-color);"></i> Why Indifference Curves Cannot Cross</h2>
+      <div class="claim"><i class="fa-solid fa-pen"></i>Transitivity is what rules out crossing: two distinct indifference curves can never meet.</div>
+  <div style="display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; align-items: start;">
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <div style="background: #f0f5f8; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13pt; margin: 0;"><strong>1.</strong> \(D = (4, 2)\) and \(F = (2, 4)\) lie on the same curve \(U_1\) &rArr; Joe is <strong>indifferent</strong>: \(D \sim F\).</p>
+      </div>
+      <div style="background: #f0f5f8; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13pt; margin: 0;"><strong>2.</strong> Suppose a second curve \(U_2\) crosses \(U_1\) at \(F\) and also passes through \(E = (5, 2.5)\) &rArr; \(F \sim E\).</p>
+      </div>
+      <div style="background: #f0f5f8; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 13pt; margin: 0;"><strong>3.</strong> <strong>Transitivity:</strong> \(D \sim F\) and \(F \sim E\) \(\Rightarrow D \sim E\).</p>
+      </div>
+      <div style="background: #f0fdf4; border-radius: 8px; padding: 9px 16px; border-left: 4px solid var(--success-color);">
+        <p style="font-size: 13pt; margin: 0;"><strong>4.</strong> But \(E = (5, 2.5)\) has <strong>more of both</strong> than \(D = (4, 2)\) &mdash; one more basket of fries <em>and</em> half a burger &rArr; <strong>more is better</strong> &rArr; \(E \succ D\).</p>
+      </div>
+      <div style="background: #fef2f2; border-radius: 8px; padding: 10px 16px; border-left: 4px solid var(--danger-color);">
+        <p style="font-size: 13.5pt; margin: 0;"><strong>Contradiction.</strong> \(D \sim E\) and \(E \succ D\) cannot both hold &mdash; so the curves <strong>cannot cross</strong>.</p>
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <svg viewBox="0 0 360 280" preserveAspectRatio="xMidYMid meet" style="width: auto; height: 250px; max-width: 100%; display: block; margin: 0 auto;"><line x1="54.0" y1="232.0" x2="340.0" y2="232.0" stroke="#6b7280" stroke-width="1.6"/><line x1="54.0" y1="232.0" x2="54.0" y2="20.0" stroke="#6b7280" stroke-width="1.6"/><text x="197.0" y="266.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632">Fries (baskets)</text><text x="16" y="126.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632" transform="rotate(-90 16 126.0)">Burgers</text><polyline points="77.5,25.2 78.6,35.2 79.8,44.3 81.0,52.6 82.2,60.2 83.4,67.1 84.6,73.5 85.8,79.5 87.0,85.0 88.2,90.1 89.4,94.9 90.6,99.4 91.8,103.6 93.0,107.5 94.2,111.2 95.4,114.7 96.5,118.0 97.7,121.1 98.9,124.0 100.1,126.8 101.3,129.5 102.5,132.0 103.7,134.4 104.9,136.7 106.1,138.9 107.3,141.0 108.5,143.0 109.7,144.9 110.9,146.7 112.1,148.5 113.3,150.1 114.4,151.8 115.6,153.3 116.8,154.8 118.0,156.2 119.2,157.6 120.4,159.0 121.6,160.3 122.8,161.5 124.0,162.7 125.2,163.9 126.4,165.0 127.6,166.1 128.8,167.1 130.0,168.1 131.2,169.1 132.3,170.1 133.5,171.0 134.7,171.9 135.9,172.8 137.1,173.6 138.3,174.5 139.5,175.3 140.7,176.1 141.9,176.8 143.1,177.6 144.3,178.3 145.5,179.0 146.7,179.7 147.9,180.3 149.1,181.0 150.2,181.6 151.4,182.2 152.6,182.8 153.8,183.4 155.0,184.0 156.2,184.5 157.4,185.1 158.6,185.6 159.8,186.2 161.0,186.7 162.2,187.2 163.4,187.7 164.6,188.1 165.8,188.6 167.0,189.1 168.2,189.5 169.3,189.9 170.5,190.4 171.7,190.8 172.9,191.2 174.1,191.6 175.3,192.0 176.5,192.4 177.7,192.8 178.9,193.2 180.1,193.5 181.3,193.9 182.5,194.2 183.7,194.6 184.9,194.9 186.1,195.3 187.2,195.6 188.4,195.9 189.6,196.2 190.8,196.5 192.0,196.9 193.2,197.2 194.4,197.5 195.6,197.7 196.8,198.0 198.0,198.3 199.2,198.6 200.4,198.9 201.6,199.1 202.8,199.4 204.0,199.7 205.1,199.9 206.3,200.2 207.5,200.4 208.7,200.7 209.9,200.9 211.1,201.1 212.3,201.4 213.5,201.6 214.7,201.8 215.9,202.0 217.1,202.3 218.3,202.5 219.5,202.7 220.7,202.9 221.9,203.1 223.0,203.3 224.2,203.5 225.4,203.7 226.6,203.9 227.8,204.1 229.0,204.3 230.2,204.5 231.4,204.7 232.6,204.8 233.8,205.0 235.0,205.2 236.2,205.4 237.4,205.5 238.6,205.7 239.8,205.9 240.9,206.1 242.1,206.2 243.3,206.4 244.5,206.5 245.7,206.7 246.9,206.9 248.1,207.0 249.3,207.2 250.5,207.3 251.7,207.5 252.9,207.6 254.1,207.8 255.3,207.9 256.5,208.0 257.7,208.2 258.8,208.3 260.0,208.5 261.2,208.6 262.4,208.7 263.6,208.9 264.8,209.0 266.0,209.1 267.2,209.2 268.4,209.4 269.6,209.5 270.8,209.6 272.0,209.7 273.2,209.9 274.4,210.0 275.6,210.1 276.7,210.2 277.9,210.3 279.1,210.5 280.3,210.6 281.5,210.7 282.7,210.8 283.9,210.9 285.1,211.0 286.3,211.1 287.5,211.2 288.7,211.3 289.9,211.4 291.1,211.5 292.3,211.6 293.5,211.7 294.7,211.8 295.8,211.9 297.0,212.0 298.2,212.1 299.4,212.2 300.6,212.3 301.8,212.4 303.0,212.5 304.2,212.6 305.4,212.7 306.6,212.8 307.8,212.9 309.0,213.0 310.2,213.1 311.4,213.2 312.6,213.2 313.7,213.3 314.9,213.4 316.1,213.5 317.3,213.6 318.5,213.7 319.7,213.7 320.9,213.8 322.1,213.9 323.3,214.0 324.5,214.1 325.7,214.1 326.9,214.2 328.1,214.3 329.3,214.4 330.5,214.5 331.6,214.5 332.8,214.6 334.0,214.7 335.2,214.8 336.4,214.8 337.6,214.9 338.8,215.0 340.0,215.0" fill="none" stroke="#7e3a52" stroke-width="2.6"/><polyline points="54.0,90.7 55.3,92.8 56.6,94.8 57.9,96.8 59.2,98.7 60.5,100.6 61.8,102.4 63.1,104.2 64.4,105.9 65.7,107.6 67.0,109.3 68.3,110.9 69.6,112.4 70.9,113.9 72.2,115.4 73.5,116.8 74.8,118.2 76.1,119.6 77.4,121.0 78.7,122.3 80.0,123.5 81.3,124.8 82.6,126.0 83.9,127.2 85.2,128.4 86.5,129.5 87.8,130.6 89.1,131.7 90.4,132.8 91.7,133.8 93.0,134.8 94.3,135.8 95.6,136.8 96.9,137.8 98.2,138.7 99.5,139.6 100.8,140.5 102.1,141.4 103.4,142.3 104.7,143.2 106.0,144.0 107.3,144.8 108.6,145.6 109.9,146.4 111.2,147.2 112.5,148.0 113.8,148.7 115.1,149.5 116.4,150.2 117.7,150.9 119.0,151.6 120.3,152.3 121.6,152.9 122.9,153.6 124.2,154.3 125.5,154.9 126.8,155.5 128.1,156.2 129.4,156.8 130.7,157.4 132.0,158.0 133.3,158.6 134.6,159.1 135.9,159.7 137.2,160.2 138.5,160.8 139.8,161.3 141.1,161.9 142.4,162.4 143.7,162.9 145.0,163.4 146.3,163.9 147.6,164.4 148.9,164.9 150.2,165.4 151.5,165.8 152.8,166.3 154.1,166.8 155.4,167.2 156.7,167.7 158.0,168.1 159.3,168.5 160.6,169.0 161.9,169.4 163.2,169.8 164.5,170.2 165.8,170.6 167.1,171.0 168.4,171.4 169.7,171.8 171.0,172.2 172.3,172.6 173.6,173.0 174.9,173.3 176.2,173.7 177.5,174.1 178.8,174.4 180.1,174.8 181.4,175.1 182.7,175.5 184.0,175.8 185.3,176.1 186.6,176.5 187.9,176.8 189.2,177.1 190.5,177.5 191.8,177.8 193.1,178.1 194.4,178.4 195.7,178.7 197.0,179.0 198.3,179.3 199.6,179.6 200.9,179.9 202.2,180.2 203.5,180.5 204.8,180.7 206.1,181.0 207.4,181.3 208.7,181.6 210.0,181.8 211.3,182.1 212.6,182.4 213.9,182.6 215.2,182.9 216.5,183.2 217.8,183.4 219.1,183.7 220.4,183.9 221.7,184.2 223.0,184.4 224.3,184.6 225.6,184.9 226.9,185.1 228.2,185.4 229.5,185.6 230.8,185.8 232.1,186.0 233.4,186.3 234.7,186.5 236.0,186.7 237.3,186.9 238.6,187.2 239.9,187.4 241.2,187.6 242.5,187.8 243.8,188.0 245.1,188.2 246.4,188.4 247.7,188.6 249.0,188.8 250.3,189.0 251.6,189.2 252.9,189.4 254.2,189.6 255.5,189.8 256.8,190.0 258.1,190.2 259.4,190.4 260.7,190.5 262.0,190.7 263.3,190.9 264.6,191.1 265.9,191.3 267.2,191.4 268.5,191.6 269.8,191.8 271.1,192.0 272.4,192.1 273.7,192.3 275.0,192.5 276.3,192.6 277.6,192.8 278.9,193.0 280.2,193.1 281.5,193.3 282.8,193.5 284.1,193.6 285.4,193.8 286.7,193.9 288.0,194.1 289.3,194.2 290.6,194.4 291.9,194.5 293.2,194.7 294.5,194.8 295.8,195.0 297.1,195.1 298.4,195.3 299.7,195.4 301.0,195.6 302.3,195.7 303.6,195.8 304.9,196.0 306.2,196.1 307.5,196.3 308.8,196.4 310.1,196.5 311.4,196.7 312.7,196.8 314.0,196.9 315.3,197.1 316.6,197.2 317.9,197.3 319.2,197.5 320.5,197.6 321.8,197.7 323.1,197.8 324.4,198.0 325.7,198.1 327.0,198.2 328.3,198.3 329.6,198.4 330.9,198.6 332.2,198.7 333.5,198.8 334.8,198.9 336.1,199.0 337.4,199.2 338.7,199.3 340.0,199.4" fill="none" stroke="#a4657f" stroke-width="2.6"/><text x="95.0" y="66.0" font-size="16" font-weight="700" text-anchor="start" fill="#7e3a52">U&#8321;</text><text x="70.0" y="103.0" font-size="16" font-weight="700" text-anchor="start" fill="#a4657f">U&#8322;</text><circle cx="111.2" cy="147.2" r="5" fill="#3a3632"/><text x="121.2" y="139.2" font-size="14.5" font-weight="700" text-anchor="start" fill="#3a3632">F (2, 4)</text><circle cx="168.4" cy="189.6" r="5" fill="#3a3632"/><text x="160.4" y="211.6" font-size="14.5" font-weight="700" text-anchor="start" fill="#3a3632">D (4, 2)</text><circle cx="197.0" cy="179.0" r="5" fill="#3a3632"/><text x="205.0" y="170.0" font-size="14.5" font-weight="700" text-anchor="start" fill="#3a3632">E (5, 2.5)</text></svg>
+      <p style="font-size: 11.5pt; color: var(--muted-color); font-style: italic; margin-top: 6px;">The (impossible) case: \(D\) on \(U_1\), \(E\) on \(U_2\), both &ldquo;tied&rdquo; with \(F\). But \(E\) has more fries <em>and</em> more burgers than \(D\).</p>
+    </div>
+  </div>
+  
+</section>
+<section id="ch4-mrs">
+  <h2><i class="fa-solid fa-arrows-left-right-to-line" style="color: var(--accent-color);"></i> The Marginal Rate of Substitution</h2>
+      <div class="claim"><i class="fa-solid fa-pen"></i>The MRS is how much of Y you give up for one more X and stay equally well off.</div>
+  <div style="display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 24px; align-items: start;">
+    <div>
+      <p style="font-size: 13.5pt; line-height: 1.55; margin: 0 0 8px;">
+        Indifference curves describe <strong>tradeoffs</strong>. How much of one good will you give up for <em>one more unit</em> of another and stay equally well off? The <strong>slope</strong> answers it.
+      </p>
+      <div class="key-result" style="margin: 0 0 10px;">
+        <p style="text-align: center; font-size: 20pt;">\[\mathrm{MRS}_{XY} = -\frac{dY}{dX}\]</p>
+        <p style="text-align: center; font-size: 11.5pt; color: var(--muted-color); margin: 2px 0 0;">&mdash; the slope of the indifference curve at a point</p>
+      </div>
+      <div style="background: #f0f5f8; border-radius: 8px; padding: 11px 18px; border-left: 4px solid var(--accent-color);">
+        <p style="font-size: 11.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--secondary-color); margin: 0 0 5px;">What the equation says, in words</p>
+        <p style="font-size: 13pt; line-height: 1.5; margin: 0;">
+          <em>&ldquo;How many <strong>burgers</strong> will she hand over to get <strong>one more basket of fries</strong> &mdash; right at this bundle &mdash; and end up neither happier nor unhappier?&rdquo;</em>
+        </p>
+      </div>
+      </div>
+    <div style="text-align: center;">
+      <svg viewBox="0 0 360 280" preserveAspectRatio="xMidYMid meet" style="width: auto; height: 252px; max-width: 100%; display: block; margin: 0 auto;"><line x1="54.0" y1="232.0" x2="340.0" y2="232.0" stroke="#6b7280" stroke-width="1.6"/><line x1="54.0" y1="232.0" x2="54.0" y2="20.0" stroke="#6b7280" stroke-width="1.6"/><text x="197.0" y="266.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632">Fries (baskets)</text><text x="16" y="126.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632" transform="rotate(-90 16 126.0)">Burgers</text><polyline points="81.2,53.5 82.3,60.9 83.5,67.7 84.7,74.0 85.9,79.8 87.1,85.2 88.2,90.3 89.4,95.0 90.6,99.4 91.8,103.5 92.9,107.4 94.1,111.1 95.3,114.5 96.5,117.8 97.6,120.9 98.8,123.8 100.0,126.5 101.2,129.2 102.3,131.7 103.5,134.1 104.7,136.3 105.9,138.5 107.1,140.6 108.2,142.6 109.4,144.5 110.6,146.3 111.8,148.0 112.9,149.7 114.1,151.3 115.3,152.9 116.5,154.3 117.6,155.8 118.8,157.2 120.0,158.5 121.2,159.8 122.3,161.0 123.5,162.2 124.7,163.4 125.9,164.5 127.1,165.6 128.2,166.7 129.4,167.7 130.6,168.7 131.8,169.6 132.9,170.6 134.1,171.5 135.3,172.3 136.5,173.2 137.6,174.0 138.8,174.8 140.0,175.6 141.2,176.4 142.3,177.1 143.5,177.8 144.7,178.5 145.9,179.2 147.1,179.9 148.2,180.5 149.4,181.2 150.6,181.8 151.8,182.4 152.9,183.0 154.1,183.5 155.3,184.1 156.5,184.7 157.6,185.2 158.8,185.7 160.0,186.2 161.2,186.7 162.3,187.2 163.5,187.7 164.7,188.2 165.9,188.6 167.1,189.1 168.2,189.5 169.4,190.0 170.6,190.4 171.8,190.8 172.9,191.2 174.1,191.6 175.3,192.0 176.5,192.4 177.6,192.8 178.8,193.1 180.0,193.5 181.2,193.9 182.3,194.2 183.5,194.6 184.7,194.9 185.9,195.2 187.1,195.5 188.2,195.9 189.4,196.2 190.6,196.5 191.8,196.8 192.9,197.1 194.1,197.4 195.3,197.7 196.5,198.0 197.6,198.2 198.8,198.5 200.0,198.8 201.2,199.0 202.3,199.3 203.5,199.6 204.7,199.8 205.9,200.1 207.1,200.3 208.2,200.6 209.4,200.8 210.6,201.0 211.8,201.3 212.9,201.5 214.1,201.7 215.3,201.9 216.5,202.1 217.6,202.4 218.8,202.6 220.0,202.8 221.2,203.0 222.3,203.2 223.5,203.4 224.7,203.6 225.9,203.8 227.1,204.0 228.2,204.2 229.4,204.3 230.6,204.5 231.8,204.7 232.9,204.9 234.1,205.1 235.3,205.2 236.5,205.4 237.6,205.6 238.8,205.8 240.0,205.9 241.2,206.1 242.4,206.2 243.5,206.4 244.7,206.6 245.9,206.7 247.1,206.9 248.2,207.0 249.4,207.2 250.6,207.3 251.8,207.5 252.9,207.6 254.1,207.8 255.3,207.9 256.5,208.0 257.6,208.2 258.8,208.3 260.0,208.5 261.2,208.6 262.4,208.7 263.5,208.9 264.7,209.0 265.9,209.1 267.1,209.2 268.2,209.4 269.4,209.5 270.6,209.6 271.8,209.7 272.9,209.8 274.1,210.0 275.3,210.1 276.5,210.2 277.6,210.3 278.8,210.4 280.0,210.5 281.2,210.6 282.4,210.8 283.5,210.9 284.7,211.0 285.9,211.1 287.1,211.2 288.2,211.3 289.4,211.4 290.6,211.5 291.8,211.6 292.9,211.7 294.1,211.8 295.3,211.9 296.5,212.0 297.6,212.1 298.8,212.2 300.0,212.3 301.2,212.4 302.4,212.5 303.5,212.6 304.7,212.7 305.9,212.7 307.1,212.8 308.2,212.9 309.4,213.0 310.6,213.1 311.8,213.2 312.9,213.3 314.1,213.4 315.3,213.4 316.5,213.5 317.6,213.6 318.8,213.7 320.0,213.8 321.2,213.8 322.4,213.9 323.5,214.0 324.7,214.1 325.9,214.2 327.1,214.2 328.2,214.3 329.4,214.4 330.6,214.5 331.8,214.5 332.9,214.6 334.1,214.7 335.3,214.8 336.5,214.8 337.6,214.9 338.8,215.0 340.0,215.0" fill="none" stroke="#7e3a52" stroke-width="2.6"/><text x="322.1" y="207.6" font-size="16" font-weight="700" text-anchor="start" fill="#7e3a52">U</text><line x1="77.7" y1="129.6" x2="192.1" y2="214.4" stroke="#2563eb" stroke-width="2.4"/><circle cx="134.9" cy="172.0" r="6" fill="#3a3632"/><text x="214.0" y="140.0" font-size="15" font-weight="700" fill="#2563eb" stroke="#fff" stroke-width="3.5" paint-order="stroke">slope = MRS</text><g stroke="#1d4ed8" fill="#1d4ed8"><line x1="134.9" y1="172.0" x2="190.9" y2="172.0" stroke-width="3"/><polygon points="190.9,172.0 181.9,167.0 181.9,177.0" stroke="none"/><line x1="190.9" y1="172.0" x2="190.9" y2="216.0" stroke-width="3"/><polygon points="190.9,216.0 185.9,207.0 195.9,207.0" stroke="none"/><text x="162.9" y="164.0" font-size="15" font-weight="700" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#1d4ed8" stroke="#fff" stroke-width="3.5" paint-order="stroke">+dX</text><text x="201.9" y="201.0" font-size="15" font-weight="700" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#1d4ed8" stroke="#fff" stroke-width="3.5" paint-order="stroke">&#8722;dY</text></g></svg>
+      <p style="font-size: 11.5pt; color: var(--muted-color); font-style: italic; margin-top: 6px;">The slope of the curve at that point <em>is</em> the MRS.</p>
+      <div style="background: #f8f6f3; border-radius: 8px; padding: 10px 18px; margin-top: 12px;">
+        <p style="font-size: 12.5pt; line-height: 1.65; margin: 0;">
+          \(dX\) &nbsp;&mdash;&nbsp; one more unit of \(X\) (a basket of fries)<br>
+          \(dY\) &nbsp;&mdash;&nbsp; the units of \(Y\) given up (burgers) &mdash; <em>negative</em> along the curve
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="terms">marginal rate of substitution (MRS)</div>
+      
+</section>
+<section id="ch4-slope-mrs">
+  <h2><i class="fa-solid fa-chart-line" style="color: var(--secondary-color);"></i> The Slope of an Indifference Curve <em>is</em> the MRS</h2>
+  <div style="display: grid; grid-template-columns: 0.74fr 1.26fr; gap: 22px; align-items: start;">
+    <div style="display: flex; flex-direction: column; gap: 11px;">
+      <div style="background: #f8f6f3; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--secondary-color);">
+        <p style="font-size: 14pt; font-weight: 700; margin: 0;">At \(A = (2,\, 4)\)</p>
+        <p style="font-size: 12.5pt; line-height: 1.45; margin: 4px 0 0;">slope \(= -2\), so \(\mathrm{MRS}_{FB} = 2\).<br><strong>Steep</strong> &mdash; few fries, so one more basket is worth <strong>2 burgers</strong>.</p>
+      </div>
+      <div style="background: #f0f5f8; border-radius: 10px; padding: 11px 16px; border-left: 4px solid var(--accent-color);">
+        <p style="font-size: 14pt; font-weight: 700; margin: 0;">At \(B = (4,\, 2)\)</p>
+        <p style="font-size: 12.5pt; line-height: 1.45; margin: 4px 0 0;">slope \(= -0.5\), so \(\mathrm{MRS}_{FB} = 0.5\).<br><strong>Shallow</strong> &mdash; fries are plentiful, so the same basket costs only <strong>half a burger</strong>.</p>
+      </div>
+      <div class="key-result" style="margin: 0;">
+        <p style="font-size: 12.5pt; margin: 0;">Move <strong>down and right</strong> along the curve and the slope flattens. That declining trade-off rate is the <strong>diminishing MRS</strong> &mdash; and it is exactly what &ldquo;bowed toward the origin&rdquo; means.</p>
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <svg viewBox="0 0 360 280" preserveAspectRatio="xMidYMid meet" style="width: auto; height: 300px; max-width: 100%; display: block; margin: 0 auto;"><line x1="54.0" y1="232.0" x2="340.0" y2="232.0" stroke="#6b7280" stroke-width="1.6"/><line x1="54.0" y1="232.0" x2="54.0" y2="20.0" stroke="#6b7280" stroke-width="1.6"/><text x="197.0" y="266.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632">Fries (baskets)</text><text x="16" y="126.0" font-size="15" font-weight="600" text-anchor="middle" fill="#3a3632" transform="rotate(-90 16 126.0)">Burgers</text><polyline points="81.2,53.5 82.3,60.9 83.5,67.7 84.7,74.0 85.9,79.8 87.1,85.2 88.2,90.3 89.4,95.0 90.6,99.4 91.8,103.5 92.9,107.4 94.1,111.1 95.3,114.5 96.5,117.8 97.6,120.9 98.8,123.8 100.0,126.5 101.2,129.2 102.3,131.7 103.5,134.1 104.7,136.3 105.9,138.5 107.1,140.6 108.2,142.6 109.4,144.5 110.6,146.3 111.8,148.0 112.9,149.7 114.1,151.3 115.3,152.9 116.5,154.3 117.6,155.8 118.8,157.2 120.0,158.5 121.2,159.8 122.3,161.0 123.5,162.2 124.7,163.4 125.9,164.5 127.1,165.6 128.2,166.7 129.4,167.7 130.6,168.7 131.8,169.6 132.9,170.6 134.1,171.5 135.3,172.3 136.5,173.2 137.6,174.0 138.8,174.8 140.0,175.6 141.2,176.4 142.3,177.1 143.5,177.8 144.7,178.5 145.9,179.2 147.1,179.9 148.2,180.5 149.4,181.2 150.6,181.8 151.8,182.4 152.9,183.0 154.1,183.5 155.3,184.1 156.5,184.7 157.6,185.2 158.8,185.7 160.0,186.2 161.2,186.7 162.3,187.2 163.5,187.7 164.7,188.2 165.9,188.6 167.1,189.1 168.2,189.5 169.4,190.0 170.6,190.4 171.8,190.8 172.9,191.2 174.1,191.6 175.3,192.0 176.5,192.4 177.6,192.8 178.8,193.1 180.0,193.5 181.2,193.9 182.3,194.2 183.5,194.6 184.7,194.9 185.9,195.2 187.1,195.5 188.2,195.9 189.4,196.2 190.6,196.5 191.8,196.8 192.9,197.1 194.1,197.4 195.3,197.7 196.5,198.0 197.6,198.2 198.8,198.5 200.0,198.8 201.2,199.0 202.3,199.3 203.5,199.6 204.7,199.8 205.9,200.1 207.1,200.3 208.2,200.6 209.4,200.8 210.6,201.0 211.8,201.3 212.9,201.5 214.1,201.7 215.3,201.9 216.5,202.1 217.6,202.4 218.8,202.6 220.0,202.8 221.2,203.0 222.3,203.2 223.5,203.4 224.7,203.6 225.9,203.8 227.1,204.0 228.2,204.2 229.4,204.3 230.6,204.5 231.8,204.7 232.9,204.9 234.1,205.1 235.3,205.2 236.5,205.4 237.6,205.6 238.8,205.8 240.0,205.9 241.2,206.1 242.4,206.2 243.5,206.4 244.7,206.6 245.9,206.7 247.1,206.9 248.2,207.0 249.4,207.2 250.6,207.3 251.8,207.5 252.9,207.6 254.1,207.8 255.3,207.9 256.5,208.0 257.6,208.2 258.8,208.3 260.0,208.5 261.2,208.6 262.4,208.7 263.5,208.9 264.7,209.0 265.9,209.1 267.1,209.2 268.2,209.4 269.4,209.5 270.6,209.6 271.8,209.7 272.9,209.8 274.1,210.0 275.3,210.1 276.5,210.2 277.6,210.3 278.8,210.4 280.0,210.5 281.2,210.6 282.4,210.8 283.5,210.9 284.7,211.0 285.9,211.1 287.1,211.2 288.2,211.3 289.4,211.4 290.6,211.5 291.8,211.6 292.9,211.7 294.1,211.8 295.3,211.9 296.5,212.0 297.6,212.1 298.8,212.2 300.0,212.3 301.2,212.4 302.4,212.5 303.5,212.6 304.7,212.7 305.9,212.7 307.1,212.8 308.2,212.9 309.4,213.0 310.6,213.1 311.8,213.2 312.9,213.3 314.1,213.4 315.3,213.4 316.5,213.5 317.6,213.6 318.8,213.7 320.0,213.8 321.2,213.8 322.4,213.9 323.5,214.0 324.7,214.1 325.9,214.2 327.1,214.2 328.2,214.3 329.4,214.4 330.6,214.5 331.8,214.5 332.9,214.6 334.1,214.7 335.3,214.8 336.5,214.8 337.6,214.9 338.8,215.0 340.0,215.0" fill="none" stroke="#7e3a52" stroke-width="2.6"/><text x="322.1" y="207.6" font-size="16" font-weight="700" text-anchor="start" fill="#7e3a52">U</text><line x1="78.3" y1="98.4" x2="144.1" y2="196.0" stroke="#2563eb" stroke-width="2.2"/><line x1="111.2" y1="168.4" x2="225.6" y2="210.8" stroke="#2563eb" stroke-width="2.2"/><line x1="111.2" y1="147.2" x2="111.2" y2="171.4" stroke="#e8a33d" stroke-width="2.2"/><line x1="111.2" y1="171.4" x2="134.1" y2="171.4" stroke="#e8a33d" stroke-width="2.2"/><text x="106.2" y="163.3" font-size="12" font-weight="700" text-anchor="end" fill="#e8a33d">&#916;B</text><text x="122.6" y="186.4" font-size="12" font-weight="700" text-anchor="middle" fill="#e8a33d">&#916;F</text><line x1="168.4" y1="189.6" x2="168.4" y2="201.7" stroke="#e8a33d" stroke-width="2.2"/><line x1="168.4" y1="201.7" x2="214.2" y2="201.7" stroke="#e8a33d" stroke-width="2.2"/><text x="163.4" y="199.7" font-size="12" font-weight="700" text-anchor="end" fill="#e8a33d">&#916;B</text><text x="191.3" y="216.7" font-size="12" font-weight="700" text-anchor="middle" fill="#e8a33d">&#916;F</text><circle cx="111.2" cy="147.2" r="5" fill="#3a3632"/><text x="122.2" y="138.2" font-size="15" font-weight="700" text-anchor="start" fill="#3a3632">A (2, 4)</text><circle cx="168.4" cy="189.6" r="5" fill="#3a3632"/><text x="180.4" y="181.6" font-size="15" font-weight="700" text-anchor="start" fill="#3a3632">B (4, 2)</text><rect x="154.1" y="95.0" width="80" height="20" rx="4" fill="#ffffff"/><text x="158.1" y="109.0" font-size="13.5" font-weight="700" fill="#2563eb">Slope = &#8722;2</text><rect x="205.6" y="141.7" width="92" height="20" rx="4" fill="#ffffff"/><text x="209.6" y="155.7" font-size="13.5" font-weight="700" fill="#2563eb">Slope = &#8722;0.5</text></svg><p style="font-size: 11.5pt; color: var(--muted-color); font-style: italic; margin-top: 4px;">The orange legs are the trade itself: \(\Delta B\) burgers surrendered per \(\Delta F\) baskets gained.</p>
+    </div>
+  </div>
+  
+</section>
+<section>
+<section id="n4-tp2-vote1">
+    <h2><i class="fa-solid fa-chart-bar" style="color: var(--accent-color);"></i> Poll #3: Which number has she just told you?</h2>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 18px 26px; text-align: center;">
+      <p style="font-size: 21pt; line-height: 1.5; margin: 0;"><em>&ldquo;I&rsquo;d hand over <strong>2 bobas</strong> to get one more coffee.&rdquo;</em></p>
+      <p style="font-size: 13pt; color: var(--muted-color); margin: 8px 0 0;">&mdash; Lucia, in plain speech. No formula, no calculus.</p>
+    </div>
+    <div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n4-tp21" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; font-size: 15pt;">
+      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Her <strong>MRS</strong></div>
+      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) Her <strong>marginal utility of coffee</strong></div>
+      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) Her <strong>marginal utility of boba</strong></div>
+      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) Her <strong>total utility</strong> this week</div>
+    </div>
+    <div class="terms">MRS &middot; marginal utility &middot; units</div>
+    
+</section>
+<section id="n4-tp2-vote2">
+    <h2>Vote again, after your table</h2>
+    <div style="background: #f8f6f3; border-radius: 10px; padding: 18px 26px; text-align: center;">
+      <p style="font-size: 21pt; line-height: 1.5; margin: 0;"><em>&ldquo;I&rsquo;d hand over <strong>2 bobas</strong> to get one more coffee.&rdquo;</em></p>
+      <p style="font-size: 13pt; color: var(--muted-color); margin: 8px 0 0;">&mdash; Lucia, in plain speech. No formula, no calculus.</p>
+    </div>
+    <div class="poll-grid" data-poll-id="s27m03-econ2316-poll-n4-tp22" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; font-size: 15pt;">
+      <div class="poll-option" data-choice="A" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">A) Her <strong>MRS</strong></div>
+      <div class="poll-option" data-choice="B" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">B) Her <strong>marginal utility of coffee</strong></div>
+      <div class="poll-option" data-choice="C" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">C) Her <strong>marginal utility of boba</strong></div>
+      <div class="poll-option" data-choice="D" style="background: #f0f5f8; padding: 16px 22px; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 3px solid transparent;">D) Her <strong>total utility</strong> this week</div>
+    </div>
+    <div class="terms">MRS &middot; marginal utility &middot; units</div>
+    
+</section>
+<section data-poll-results="s27m03-econ2316-poll-n4-tp22" id="n4-tp2-reveal" style="display: flex; flex-direction: column;">
+    <h2><i class="fa-solid fa-check-circle" style="color: var(--success-color);"></i> A &mdash; that sentence <em>is</em> an MRS</h2>
+    <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+      <div class="poll-results-chart" data-poll-id="s27m03-econ2316-poll-n4-tp22" style="display: flex; gap: 20px; align-items: flex-end; justify-content: center; height: 118px; margin: 6px 60px;"></div>
+      <div style="padding: 10px 44px 0;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+          <div style="background: #f0f5f8; border-left: 4px solid var(--secondary-color); border-radius: 8px; padding: 12px 18px;">
+            <p style="font-size: 13.5pt; font-weight: 700; color: var(--secondary-color); margin: 0 0 5px;">Marginal utility</p>
+            <p style="font-size: 13pt; line-height: 1.45; margin: 0;">&ldquo;How much <strong>happier</strong> does one more coffee make her?&rdquo;<br>Measured in <strong>utils</strong> &mdash; which is why she could never say it out loud.</p>
+          </div>
+          <div style="background: #ecfdf5; border-left: 4px solid var(--success-color); border-radius: 8px; padding: 12px 18px;">
+            <p style="font-size: 13.5pt; font-weight: 700; color: var(--success-color); margin: 0 0 5px;">MRS</p>
+            <p style="font-size: 13pt; line-height: 1.45; margin: 0;">&ldquo;How many <strong>bobas</strong> will she swap for one more coffee?&rdquo;<br>Measured in <strong>bobas per coffee</strong> &mdash; goods for goods. You can hear it, and you can watch her do it.</p>
+          </div>
+        </div>
+        <div class="key-result" style="margin: 14px 0 0;">
+          <p style="text-align: center; font-size: 17pt; margin: 0;">\[\mathrm{MRS} = \frac{MU_1}{MU_2}\]</p>
+          <p style="font-size: 13pt; text-align: center; margin: 6px 0 0;">The utils cancel. Marginal utility is the <strong>ingredient</strong>; the MRS is the <strong>trade</strong> &mdash; so B and C are real numbers, just not the one she said. And D is a <em>level</em>, not a rate: total utility cannot answer &ldquo;what would you swap?&rdquo;</p>
+        </div>
+      </div>
+    </div>
+    <div class="terms">MRS &middot; marginal utility &middot; ordinal</div>
+    
+</section>
+</section>
+<section id="n4-close">
+<h2>One line before you go</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:19pt;line-height:1.5;">&ldquo;Name something you chose this week, and what it says about what you like.&rdquo; One line on your paper, or to your table.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">Watch the Chapter 4 video before we go on with Chapter 4.</div>
+</section>
+
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    keyboard: { 33: function(){ Reveal.prev(); }, 34: function(){ Reveal.next(); } },
+    hash: true,
+    controls: true,
+  controlsLayout: 'edges',
+    progress: true,
+    slideNumber: 'all',
+    showSlideNumber: 'all',
+    transition: 'slide',
+    width: 1280,
+    height: 720,
+    margin: 0.04,
+    minScale: 0.2,
+    maxScale: 2.0
+  });
+  // Mark section-divider slides so the CSS hook in styles.css can swap the bg
+  Reveal.on('slidechanged', e => {
+    const v = document.querySelector('.reveal-viewport') || document.body;
+    if (e.currentSlide.classList.contains('section-divider')) v.classList.add('is-section-divider');
+    else v.classList.remove('is-section-divider');
+  });
+</script>
+
+<style>
+ .cd-wrap{position:fixed;top:0;left:50%;transform:translateX(-50%) translateY(-100%);z-index:9999;transition:transform .4s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+ .cd-wrap.visible{transform:translateX(-50%) translateY(0)}
+ .cd-wrap.hiding{transform:translateX(-50%) translateY(-100%)}
+ .cd-pill{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#1e3a5f,#2a5a8a);color:#fff;padding:10px 24px;border-radius:0 0 16px 16px;box-shadow:0 4px 20px rgba(0,0,0,.3);font-family:'SF Mono',Menlo,monospace;pointer-events:auto}
+ .cd-pill .cd-time{font-size:32px;font-weight:700;letter-spacing:2px;min-width:80px;text-align:center}
+ .cd-pill .cd-label{font-size:11px;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1px}
+ .cd-pill .cd-bar{width:120px;height:4px;background:rgba(255,255,255,.15);border-radius:2px;overflow:hidden}
+ .cd-pill .cd-fill{height:100%;background:#4ade80;border-radius:2px;transition:width 1s linear,background-color .5s}
+ .cd-pill.cd-warn{background:linear-gradient(135deg,#854d0e,#a16207)}.cd-pill.cd-warn .cd-fill{background:#fbbf24}
+ .cd-pill.cd-danger{background:linear-gradient(135deg,#991b1b,#dc2626)}.cd-pill.cd-danger .cd-fill{background:#ef4444}
+ .cd-pill.cd-done{animation:cdF .5s ease 3;background:linear-gradient(135deg,#166534,#22c55e)}
+ @keyframes cdF{0%,100%{opacity:1}50%{opacity:.4}}
+</style>
+<div class="cd-wrap" id="cd-wrap">
+ <div class="cd-pill" id="cd-pill">
+  <div>
+   <div class="cd-label">Activity Timer</div>
+   <div class="cd-time" id="cd-time">0:00</div>
+  </div>
+  <div class="cd-bar"><div class="cd-fill" id="cd-fill"></div></div>
+ </div>
+</div>
+<script>
+ (function(){
+  var w=document.getElementById('cd-wrap'),p=document.getElementById('cd-pill'),t=document.getElementById('cd-time'),f=document.getElementById('cd-fill');
+  var iv=null,rem=0,total=0;
+  function upd(){var m=Math.floor(rem/60),s=rem%60;t.textContent=m+':'+(s<10?'0':'')+s;f.style.width=((rem/total)*100)+'%';}
+  function hide(){w.classList.remove('visible');w.classList.add('hiding');setTimeout(function(){w.classList.remove('hiding');p.classList.remove('cd-done','cd-warn','cd-danger');},500);}
+  function done(){p.classList.remove('cd-warn','cd-danger');p.classList.add('cd-done');t.textContent='0:00';f.style.width='100%';setTimeout(hide,4000);}
+  function start(min){if(iv){clearInterval(iv);iv=null;}total=min*60;rem=total;p.classList.remove('cd-done','cd-warn','cd-danger');w.classList.remove('hiding');w.classList.add('visible');upd();
+    iv=setInterval(function(){rem--;if(rem<=0){rem=0;clearInterval(iv);iv=null;upd();done();return;}upd();
+      var pct=rem/total;if(pct<=.15){p.classList.add('cd-danger');p.classList.remove('cd-warn');}else if(pct<=.33){p.classList.add('cd-warn');p.classList.remove('cd-danger');}},1000);}
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA')return;
+    if(e.key>='1'&&e.key<='9'&&!e.metaKey&&!e.ctrlKey&&!e.altKey){start(parseInt(e.key));}
+  });
+ })();
+</script>
+
+<style>
+ .poll-option:hover{background:#dbeafe!important;border-color:#3b82f6!important}
+ .poll-option.voted{background:#dbeafe!important;border-color:#2563eb!important;font-weight:600}
+ .poll-option.voted::after{content:" \2713";color:#2563eb}
+ .poll-option.disabled{pointer-events:none;opacity:.6}
+ .poll-bar-wrap{display:flex;flex-direction:column;align-items:center;flex:1}
+ .poll-bar{width:60px;border-radius:6px 6px 0 0;transition:height .5s ease;min-height:4px}
+ .poll-bar-label{font-size:13px;font-weight:700;margin-top:6px}
+ .poll-bar-count{font-size:20px;font-weight:700;margin-bottom:4px}
+ .poll-vote-count{text-align:center;font-size:13px;color:#888;margin-top:10px}
+ .reset-btn{display:none}body.instructor-mode .reset-btn{display:inline-block}
+</style>
+<script src="../poll.js" data-checkin></script>
+<script>
+ (function(){
+  var SU="https://dpntbrsorgbivmntwmod.supabase.co",SK="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRwbnRicnNvcmdiaXZtbnR3bW9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4NjY5NzksImV4cCI6MjA5MTQ0Mjk3OX0.7__ja5Sq2AB__iFXhj-CKZJ0l7SjUerf8mpGQlo2bxI";
+  var VID="v_"+Math.random().toString(36).slice(2,10),voted={},CL={A:"#3b82f6",B:"#22c55e",C:"#f97316",D:"#a855f7"};
+  var localCounts={};
+  var isLocal=window.location.protocol==="file:";
+  if(window.location.search.indexOf("instructor")!==-1)document.body.classList.add("instructor-mode");
+  function sf(m,p,b){var o={method:m,headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Content-Type":"application/json","Cache-Control":"no-cache, no-store","Pragma":"no-cache"}};if(b)o.body=JSON.stringify(b);return fetch(SU+"/rest/v1/"+p,o);}
+  function vote(pid,ch){if(voted[pid])return;voted[pid]=ch;var g=document.querySelector('.poll-grid[data-poll-id="'+pid+'"]');if(g)g.querySelectorAll(".poll-option").forEach(function(o){o.classList.add("disabled");if(o.dataset.choice===ch)o.classList.add("voted");});
+    if(!localCounts[pid])localCounts[pid]={};localCounts[pid][ch]=(localCounts[pid][ch]||0)+1;render(pid,localCounts[pid]);
+    if(!isLocal){sf("POST","poll_votes",(window.Poll?Poll.stamp(pid,ch):{poll_id:pid,choice:ch,voter_id:VID})).then(function(){fetchR(pid);}).catch(function(){});}}
+  function render(pid,ct){var t=0,ch=["A","B","C","D"];ch.forEach(function(k){t+=(ct[k]||0);});var c=document.querySelector('.poll-results-chart[data-poll-id="'+pid+'"]');if(c){var mx=Math.max.apply(null,ch.map(function(k){return ct[k]||0;}));if(mx===0)mx=1;var avail=Math.max(28,(c.clientHeight||parseFloat(getComputedStyle(c).height)||110)-46);var h="";ch.forEach(function(k){var n=ct[k]||0,ht=Math.max(4,(n/mx)*avail);h+='<div class="poll-bar-wrap"><div class="poll-bar-count">'+n+'</div><div class="poll-bar" style="height:'+ht+'px;background:'+CL[k]+';"></div><div class="poll-bar-label">'+k+'</div></div>';});if(t>0)h+='<div style="position:absolute;bottom:-25px;width:100%;text-align:center;font-size:12px;color:#888;">'+t+' vote'+(t!==1?"s":"")+'</div>';c.style.position="relative";if((parseFloat(getComputedStyle(c).marginBottom)||0)<28)c.style.marginBottom="28px";c.innerHTML=h;}var ce=document.querySelector('.poll-vote-count[data-poll-id="'+pid+'"]');if(ce)ce.textContent=t>0?t+" vote"+(t!==1?"s":"")+" so far":"";}
+  function fetchR(pid){if(!pid)return;if(isLocal){if(localCounts[pid])render(pid,localCounts[pid]);return;}sf("GET","poll_votes?poll_id=eq."+pid+"&select=choice"+(window.Poll?Poll.q():"")).then(function(r){return r.json();}).then(function(rows){var ct={};rows.forEach(function(r){ct[r.choice]=(ct[r.choice]||0)+1;});localCounts[pid]=ct;render(pid,ct);}).catch(function(){if(localCounts[pid])render(pid,localCounts[pid]);});}
+  window.clearPoll=function(pid){if(!confirm("Clear TODAY's votes for this poll? Earlier meetings are not touched."))return;localCounts[pid]={};render(pid,{});delete voted[pid];var g=document.querySelector('.poll-grid[data-poll-id="'+pid+'"]');if(g)g.querySelectorAll(".poll-option").forEach(function(o){o.classList.remove("disabled","voted");});if(!isLocal)sf("DELETE","poll_votes?poll_id=eq."+pid+(window.Poll?Poll.q():"")+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})());};
+  document.querySelectorAll(".poll-grid").forEach(function(g){var pid=g.dataset.pollId;if(!pid)return;g.querySelectorAll(".poll-option").forEach(function(o){o.addEventListener("click",function(){var go=function(){vote(pid,o.dataset.choice);};if(window.Poll){Poll.ready(pid,go);}else{go();}});});if(!g.parentNode.querySelector(".poll-vote-count")){var ce=document.createElement("div");ce.className="poll-vote-count";ce.dataset.pollId=pid;g.parentNode.insertBefore(ce,g.nextSibling);}fetchR(pid);if(!isLocal)setInterval(function(){if(document.hidden)return;var s=g.closest("section");if(s&&!s.classList.contains("present"))return;fetchR(pid);},5000);});
+ })();
+</script>
+<script>
+(function(){
+  var svg = document.getElementById('acmc-svg');
+  if(!svg) return;
+  var NS = 'http://www.w3.org/2000/svg';
+
+  // Cubic total cost: TC(q) = 100 + 20q - 1.5q^2 + 0.05q^3
+  //   AC(q) = TC/q          (U-shaped)
+  //   MC(q) = 20 - 3q + 0.15q^2
+  // AC is minimised where MC = AC, at q* = 18.07 (AC = MC = 14.77).
+  function TC(q){ return 100 + 20*q - 1.5*q*q + 0.05*q*q*q; }
+  function AC(q){ return TC(q)/q; }
+  function MC(q){ return 20 - 3*q + 0.15*q*q; }
+
+  var QMIN = 4, QMAX = 25, VMAX = 42;
+  var L = 52, R = 546, T = 14, B = 292;           // plot frame in viewBox units
+  function X(q){ return L + (q-QMIN)/(QMAX-QMIN)*(R-L); }
+  function Y(v){ return B - Math.max(0,Math.min(v,VMAX))/VMAX*(B-T); }
+
+  // q* where MC = AC  (solve numerically once)
+  var QSTAR = (function(){ var lo=10, hi=25;
+    for(var i=0;i<80;i++){ var m=(lo+hi)/2; if(MC(m)-AC(m) < 0) lo=m; else hi=m; }
+    return (lo+hi)/2; })();
+
+  function el(name, attrs){ var e=document.createElementNS(NS,name);
+    for(var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function path(fn, color, width){
+    var d='', n=240;
+    for(var i=0;i<=n;i++){ var q=QMIN+(QMAX-QMIN)*i/n;
+      d += (i?' L ':'M ') + X(q).toFixed(2) + ' ' + Y(fn(q)).toFixed(2); }
+    return el('path',{d:d, fill:'none', stroke:color, 'stroke-width':width,
+                      'stroke-linejoin':'round', 'stroke-linecap':'round'});
+  }
+
+  // ---------- static layer ----------
+  var g = el('g',{});
+  [0,10,20,30,40].forEach(function(v){
+    g.appendChild(el('line',{x1:L,y1:Y(v),x2:R,y2:Y(v),stroke:'#E0DCD7','stroke-width':0.8}));
+    var tx=el('text',{x:L-7,y:Y(v)+3.5,'text-anchor':'end','font-size':9,fill:'#6b6b6b'});
+    tx.textContent='$'+v; g.appendChild(tx);
+  });
+  [5,10,15,20,25].forEach(function(q){
+    var tx=el('text',{x:X(q),y:B+15,'text-anchor':'middle','font-size':9,fill:'#6b6b6b'});
+    tx.textContent=q; g.appendChild(tx);
+  });
+  g.appendChild(el('line',{x1:L,y1:T,x2:L,y2:B,stroke:'#2D2D2D','stroke-width':1.2}));
+  g.appendChild(el('line',{x1:L,y1:B,x2:R,y2:B,stroke:'#2D2D2D','stroke-width':1.2}));
+  var xl=el('text',{x:(L+R)/2,y:B+30,'text-anchor':'middle','font-size':10,fill:'#2D2D2D','font-style':'italic'});
+  xl.textContent='Quantity  q'; g.appendChild(xl);
+
+  g.appendChild(path(MC,'#C72A2A',2.4));
+  g.appendChild(path(AC,'#C47B5A',2.4));
+
+  // minimum-AC marker
+  g.appendChild(el('line',{x1:X(QSTAR),y1:Y(AC(QSTAR)),x2:X(QSTAR),y2:B,
+                           stroke:'#6B8BA4','stroke-width':1,'stroke-dasharray':'3 3',opacity:0.7}));
+  g.appendChild(el('circle',{cx:X(QSTAR),cy:Y(AC(QSTAR)),r:5,fill:'none',stroke:'#1F7A3A','stroke-width':2}));
+  var st=el('text',{x:X(QSTAR),y:Y(AC(QSTAR))-11,'text-anchor':'middle','font-size':9,
+                    fill:'#1F7A3A','font-weight':'700'});
+  st.textContent='MC = AC  (AC min)'; g.appendChild(st);
+
+  // labels on the curves
+  var la=el('text',{x:X(24.2),y:Y(AC(24.2))-8,'text-anchor':'end','font-size':11,fill:'#C47B5A','font-weight':'800'});
+  la.textContent='AC'; g.appendChild(la);
+  var lm=el('text',{x:X(23.0),y:Y(MC(23.0))-8,'text-anchor':'end','font-size':11,fill:'#C72A2A','font-weight':'800'});
+  lm.textContent='MC'; g.appendChild(lm);
+  svg.appendChild(g);
+
+  // ---------- dynamic layer ----------
+  var dyn = el('g',{});
+  var vline = el('line',{stroke:'#2D2D2D','stroke-width':1,'stroke-dasharray':'4 3',opacity:0.55});
+  var gap   = el('line',{stroke:'#4A6B85','stroke-width':7,opacity:0.30,'stroke-linecap':'round'});
+  var dAC   = el('circle',{r:5.5,fill:'#C47B5A',stroke:'#fff','stroke-width':1.6});
+  var dMC   = el('circle',{r:5.5,fill:'#C72A2A',stroke:'#fff','stroke-width':1.6});
+  var gtxt  = el('text',{'text-anchor':'middle','font-size':9.5,fill:'#4A6B85','font-weight':'800'});
+  [vline,gap,dAC,dMC,gtxt].forEach(function(n){ dyn.appendChild(n); });
+  svg.appendChild(dyn);
+
+  var slider = document.getElementById('acmc-q');
+  var oQ = document.getElementById('acmc-qval'), oAC = document.getElementById('acmc-ac');
+  var oMC = document.getElementById('acmc-mc'), oGap = document.getElementById('acmc-gap');
+  var msg = document.getElementById('acmc-msg');
+
+  function render(){
+    var q = parseFloat(slider.value);
+    // Snap onto the exact crossing. q* = 18.0644 is not a multiple of the slider
+    // step, so without this the marker can only straddle it (gap +0.16 or -0.09)
+    // and the readout would contradict the "MC = AC" message.
+    if(Math.abs(q - QSTAR) <= 0.06) q = QSTAR;
+    var a = AC(q), m = MC(q), d = a - m;
+    var xq = X(q), ya = Y(a), ym = Y(m);
+    vline.setAttribute('x1',xq); vline.setAttribute('x2',xq);
+    vline.setAttribute('y1',T);  vline.setAttribute('y2',B);
+    gap.setAttribute('x1',xq); gap.setAttribute('x2',xq);
+    gap.setAttribute('y1',ya); gap.setAttribute('y2',ym);
+    dAC.setAttribute('cx',xq); dAC.setAttribute('cy',ya);
+    dMC.setAttribute('cx',xq); dMC.setAttribute('cy',ym);
+    gtxt.setAttribute('x', xq + (q > 21 ? -26 : 26));
+    gtxt.setAttribute('y', (ya+ym)/2 + 3);
+    gtxt.textContent = (Math.abs(d) < 0.005 ? '' : 'gap ' + d.toFixed(2));
+
+    oQ.textContent  = q.toFixed(2);
+    oAC.textContent = '$' + a.toFixed(2);
+    oMC.textContent = '$' + m.toFixed(2);
+    oGap.textContent= (Math.abs(d) < 0.005 ? '' : (d > 0 ? '+' : '\u2212')) + '$' + Math.abs(d).toFixed(2);
+
+    if(Math.abs(d) < 0.005){
+      msg.style.color = '#1F7A3A';
+      msg.innerHTML = 'MC = AC \u2192 AC is flat &mdash; this is <strong>AC\u2019s minimum</strong>.';
+    } else if(d > 0){
+      msg.style.color = '#C47B5A';
+      msg.innerHTML = 'MC &lt; AC \u2192 the next unit costs less than the running average, so <strong>AC is falling</strong>.';
+    } else {
+      msg.style.color = '#C72A2A';
+      msg.innerHTML = 'MC &gt; AC \u2192 the next unit costs more than the running average, so <strong>AC is rising</strong>.';
+    }
+  }
+  slider.addEventListener('input', render);
+  render();
+})();
+</script>
+
+<script>
+(function(){
+  document.addEventListener('keydown', function(e){
+    if(typeof Reveal==='undefined') return;
+    if(!e.ctrlKey || e.metaKey || e.altKey) return;
+    var tag=((e.target&&e.target.tagName)||'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||tag==='select') return;
+    if(e.code==='KeyH' || e.keyCode===72){ Reveal.prev();  e.preventDefault(); }
+    else if(e.code==='KeyL' || e.keyCode===76){ Reveal.next(); e.preventDefault(); }
+  }, true);
+})();
+</script>
+
+<style>
+ #lb-ov{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.92);display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:2vh 2vw;}
+ #lb-ov.open{display:flex;}
+ #lb-ov img{max-width:96vw;max-height:92vh;background:#fff;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,0.6);}
+ #lb-hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;color:rgba(255,255,255,0.65);font-size:13px;letter-spacing:0.04em;}
+ #lb-btn{position:fixed;z-index:9999;display:none;padding:5px 11px;border:0;border-radius:6px;background:rgba(31,41,55,0.85);color:#fff;font:600 13px/1.2 "Source Sans 3",system-ui,sans-serif;cursor:zoom-in;box-shadow:0 2px 8px rgba(0,0,0,.25);}
+ #lb-btn:hover{background:rgba(37,99,235,0.95);}
+ #lb-btn.on{display:block;}
+</style>
+<div id="lb-ov"><img id="lb-img" alt="Enlarged image"><div id="lb-hint">Click anywhere (or press Esc) to close</div></div>
+<button id="lb-btn" type="button" aria-label="Enlarge image">&#128269; Enlarge</button>
+<script>
+(function(){
+  if(/[?&](receiver|print-pdf|export)/.test(location.search)) return;   // speaker-view previews, PDF export
+  var ov=document.getElementById('lb-ov'), im=document.getElementById('lb-img'), btn=document.getElementById('lb-btn');
+  if(!ov||!btn) return;
+  var cur=null, hideT=null, idleT=null;
+  function skip(z){ return z.closest('#title,.yt-facade,.poll-option,a,button,[data-no-zoom]'); }
+  function hide(){ clearTimeout(hideT); clearTimeout(idleT); btn.classList.remove('on'); cur=null; }
+  function open(z){ im.src=z.currentSrc||z.src; im.alt=z.alt||'Enlarged image'; ov.classList.add('open'); hide(); }
+  function close(){ ov.classList.remove('open'); }
+  function shown(z){                           // the visible picture, not the box: object-fit:contain letterboxes it
+    var b=z.getBoundingClientRect(), fit=getComputedStyle(z).objectFit, nw=z.naturalWidth, nh=z.naturalHeight;
+    if(!(fit==='contain'||fit==='scale-down')||!nw||!nh||!b.width||!b.height) return b;
+    var s=Math.min(b.width/nw,b.height/nh); if(fit==='scale-down') s=Math.min(s,1);
+    var w=nw*s, hh=nh*s;
+    return {left:b.left+(b.width-w)/2, top:b.top+(b.height-hh)/2, right:b.left+(b.width+w)/2, width:w, height:hh};
+  }
+  function show(z){
+    if(ov.classList.contains('open')) return;
+    var r=shown(z);
+    if(r.width<120||r.height<80) return;       // icons and emoji are not worth enlarging
+    clearTimeout(hideT); clearTimeout(idleT); cur=z;
+    btn.classList.add('on');
+    btn.style.top=Math.max(4,r.top+6)+'px';
+    btn.style.left=Math.max(4,r.right-btn.offsetWidth-6)+'px';
+    idleT=setTimeout(hide,2500);               // a resting pointer does not leave a button on the projector
+  }
+  document.querySelectorAll('.reveal .slides section img').forEach(function(z){
+    if(skip(z)) return;
+    z.addEventListener('mouseenter',function(){ show(z); });
+    z.addEventListener('mousemove',function(){ if(cur!==z||!btn.classList.contains('on')) show(z); else { clearTimeout(idleT); idleT=setTimeout(hide,2500); } });
+    z.addEventListener('mouseleave',function(){ hideT=setTimeout(hide,400); });
+    z.addEventListener('dblclick',function(e){ e.preventDefault(); e.stopPropagation(); open(z); });
+  });
+  btn.addEventListener('mouseenter',function(){ clearTimeout(hideT); clearTimeout(idleT); });
+  btn.addEventListener('mouseleave',function(){ hideT=setTimeout(hide,400); });
+  btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); if(cur) open(cur); });
+  ov.addEventListener('click', close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&ov.classList.contains('open')){ close(); e.stopPropagation(); } },true);
+  if(window.Reveal&&Reveal.on){ Reveal.on('slidechanged',function(){ hide(); close(); }); Reveal.on('fragmentshown',hide); Reveal.on('fragmenthidden',hide); }
+  window.addEventListener('resize',hide);
+})();
+</script>
+
+<script>
+(function () {
+  // 29 Sep 2026, Ryan: reveal's "?" panel only knew reveal's own keys. Every
+  // key the decks add (pen, timers, poll, speaker-view relays) is registered
+  // here so the panel is the one place to look. Rows depend on the window: the
+  // projector and speaker view get the instructor keys; a student's copy gets
+  // only what works for a student. Rows for features a deck lacks are skipped.
+  var q = location.search;
+  var receiver = /[?&]receiver(&|$)/.test(q), current = receiver && /postMessageEvents=true/.test(q);
+  var projector = /[?&]presenter(&|=|$)/.test(q) && !receiver;
+  if (receiver && !current) return;                         // the Upcoming pane is view-only
+  var inst = projector || current || /[?&]instructor(&|=|$)/.test(q);
+  // twice as many rows as reveal's own list: wider and tighter so it fits one screen
+  var css = document.createElement('style');
+  var H = '.reveal .overlay.overlay-help .viewport .viewport-inner';
+  css.textContent = H + '{width:min(1000px,94vw)!important;max-width:none!important;}' +
+    H + ' table{width:100%!important;}' +
+    H + ' table th,' + H + ' table td{padding:4px 12px!important;font-size:13px!important;line-height:1.3!important;}' +
+    H + ' table td:last-child{text-align:left!important;}' +
+    H + ' table th:first-child,' + H + ' table td:first-child{width:24%!important;}' +
+    H + ' .title{margin:0!important;}' + H + ' br{display:none;}' +
+    '.reveal .overlay.overlay-help .viewport{padding-top:0!important;}' + H + '{padding-top:18px!important;}';
+  document.head.appendChild(css);
+  function go() {
+    if (!Reveal.registerKeyboardShortcut) return;
+    var K = function (k, d) { Reveal.registerKeyboardShortcut(k, d); };
+    var hasTimer = !!document.getElementById('cd-wrap');
+    var hasPoll = !!document.querySelector('.poll-grid, [data-poll-voting]');
+    if (inst) {
+      K('F', 'Fullscreen &mdash; pressed in speaker view, it full-screens the <b>projector</b>');
+      K('ESC, O', 'Slide overview &mdash; from speaker view, on <b>both</b> screens (Enter or a click picks a slide)');
+      K('M', 'Move keyboard focus between the projector and speaker view (Cmd-` brings a window forward)');
+      if (hasTimer) K('1 &ndash; 9', 'Countdown timer for that many minutes (same number again hides it); starts on both screens');
+      if (hasPoll) K('T', 'Poll slide: open / close voting. In speaker view, clicking an option votes on the projector');
+    }
+    K('D', 'Pen on / off (Esc also leaves it)');
+    K('Pen: F L A R S Y', 'Free draw &middot; line &middot; arrow &middot; box &middot; shade &middot; triangle');
+    K('Pen: G N H E', 'Axis guides &middot; curve label &middot; shifted copy &middot; eraser');
+    K('Pen: [ ] Z X C P', 'Thinner &middot; thicker &middot; undo &middot; redo &middot; clear slide &middot; save as PNG');
+    K('?', 'This list');
+    // S is registered by reveal's notes plugin as a key BINDING ("Speaker notes
+    // view"), which the panel lists after these rows; a second S row would be a
+    // duplicate. Its description is not reachable through the API, so the row is
+    // amended when the panel is drawn.
+    if (inst) {
+      var wrap = document.querySelector('.reveal');
+      if (wrap && window.MutationObserver) new MutationObserver(function () {
+        var o = wrap.querySelector('.overlay-help');
+        if (!o || o.__tiS) return; o.__tiS = 1;
+        [].forEach.call(o.querySelectorAll('td'), function (td) {
+          if (td.textContent === 'Speaker notes view' && td.parentNode) td.parentNode.remove();   // v3: Ryan does not want the S row
+        });
+      }).observe(wrap, { childList: true });
+    }
+  }
+  if (window.Reveal && Reveal.isReady && Reveal.isReady()) go();
+  else if (window.Reveal && Reveal.on) Reveal.on('ready', go);
+})();
+</script>
+<script>
+(function () {
+  // public controls, cut from the presenter gate (v32) by strip_notes.py:
+  // what a student's copy of the deck always had (pen, full screen, home link). No speaker view in this build.
+  var current = false;
+  // ---- annotation: temporary marks on the slide -------------------------
+  // A whiteboard, not a document. Strokes live in memory only, keyed by
+  // slide, and are gone when the deck is closed -- asked for explicitly, so
+  // there is no storage anywhere in here.
+  //
+  // Points are kept in SLIDE units, the same 1280x720 space the laser dot
+  // uses. Canvas pixels would be wrong the moment the window is resized or
+  // the deck is thrown at a projector with a different aspect: the marks
+  // have to sit on the WORDS they were drawn on.
+  //
+  // The shape set is chosen for an economics board, not for drawing in
+  // general: a straight LINE for a budget line or a tangent, an ARROW for
+  // "demand shifts right", a RECT and a translucent SHADE for tax revenue and
+  // surplus boxes, a right TRIANGLE for deadweight loss, and GUIDES -- the
+  // dashed pair dropped from a point to the two axes, which is the single
+  // most-drawn mark in a micro lecture.
+  var Ink = (function () {
+    var PENS = [
+      { n: 'Red',    c: '#e11d48' },
+      { n: 'Blue',   c: '#2563eb' },
+      { n: 'Green',  c: '#059669' },
+      { n: 'Orange', c: '#ea580c' },
+      { n: 'Black',  c: '#111827' },
+      { n: 'Highlighter', c: 'rgba(250,204,21,.45)', hi: true }
+    ];
+    var SIZES = [2, 4, 8];            // thin / medium / thick, in slide units
+    var TOOLS = [
+      { k: 'free',  i: 'fa-pencil',           t: 'Freehand (f)' },
+      { k: 'line',  i: 'fa-slash',            t: 'Straight line (l)' },
+      { k: 'arrow', i: 'fa-arrow-right-long', t: 'Arrow — a shift (a)' },
+      { k: 'rect',  i: 'fa-square',           t: 'Rectangle (r)' },
+      { k: 'shade', i: 'fa-fill-drip',        t: 'Shaded area — revenue, surplus (s)' },
+      { k: 'tri',   i: 'fa-play',             t: 'Right triangle — deadweight loss (y)' },
+      { k: 'guide', i: 'fa-crosshairs',       t: 'Dashed guides to the axes (g)' },
+      { k: 'label', i: 'fa-font',             t: 'Curve label \u2014 D, S, MC, D\u2032 (n)' },
+      { k: 'ghost', i: 'fa-clone',            t: 'Shifted ghost of a curve \u2014 drag it across (h)' }
+    ];
+    var cv, ctx, active = false, erasing = false, pi = 0, si = 1, tool = 'free';
+    var ops = {}, undone = {}, cur = null, rcur = null, relay = null, bar = null, btn = null;
+
+    function skey() { var i = Reveal.getIndices(); return i.h + '.' + (i.v || 0); }
+    function box() { var s = document.querySelector('.reveal .slides'); return s ? s.getBoundingClientRect() : null; }
+    function width() { return PENS[pi].hi ? 24 : SIZES[si]; }
+
+    function ensure() {
+      if (cv) return;
+      cv = document.createElement('canvas');
+      cv.id = 'ti-ink';
+      cv.style.cssText = 'position:fixed;z-index:9990;pointer-events:none;touch-action:none';
+      document.body.appendChild(cv);
+      cv.addEventListener('pointerdown', down);
+      cv.addEventListener('pointermove', move);
+      window.addEventListener('pointerup', up);
+      window.addEventListener('pointercancel', up);
+      fit();
+    }
+    function fit() {
+      var r = box(); if (!r || !cv) return;
+      var dpr = window.devicePixelRatio || 1;
+      cv.style.left = r.left + 'px'; cv.style.top = r.top + 'px';
+      cv.style.width = r.width + 'px'; cv.style.height = r.height + 'px';
+      cv.width = Math.max(1, Math.round(r.width * dpr));
+      cv.height = Math.max(1, Math.round(r.height * dpr));
+      ctx = cv.getContext('2d');
+      render();
+    }
+    // Live strokes are DERIVED by replaying this slide's op log, so undo and
+    // redo are a cursor into that log and never have to reverse a partially
+    // erased stroke by hand.
+    function live() {
+      var list = [], o = ops[skey()] || [];
+      o.forEach(function (op) {
+        if (op.t === 'add') list.push(op.s);
+        else if (op.t === 'del' && op.ids) list = list.filter(function (s) { return op.ids.indexOf(s.id) < 0; });
+        else if (op.t === 'del') op.ss.forEach(function (s) {
+          var i = list.indexOf(s); if (i >= 0) list.splice(i, 1);
+        });
+      });
+      return list;
+    }
+    // One description of every shape, used for BOTH drawing and erasing, so
+    // the two can never disagree about where a mark is.
+    function paths(s) {
+      var p = s.pts, a = p[0], b = p[p.length - 1];
+      if (s.k === 'free' || !s.k) return [p];
+      if (s.k === 'line' || s.k === 'arrow') return [[a, b]];
+      if (s.k === 'rect' || s.k === 'shade')
+        return [[a, { x: b.x, y: a.y }, b, { x: a.x, y: b.y }, a]];
+      if (s.k === 'tri') return [[a, b, { x: b.x, y: a.y }, a]];
+      if (s.k === 'guide') return [[a, { x: b.x, y: a.y }], [a, { x: a.x, y: b.y }]];
+      if (s.k === 'text') return [];
+      return [p];
+    }
+    function render() {
+      if (!cv || !ctx) return;
+      var r = box(); if (!r) return;
+      var dpr = window.devicePixelRatio || 1, k = Reveal.getScale() * dpr;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      ctx.setTransform(k, 0, 0, k, 0, 0);
+      ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      var all = live(); if (rcur) all = all.concat([rcur]); if (cur) all = all.concat([cur]);
+      all.forEach(function (s) {
+        if (!s.pts.length) return;
+        ctx.save();
+        if (s.k === 'text') {
+          ctx.globalAlpha = s.ghost ? 0.6 : 1;
+          ctx.fillStyle = s.c;
+          // italic serif, because that is how a curve is labelled on a board
+          ctx.font = 'italic 700 ' + (s.size || 22) + 'px Georgia,"Times New Roman",serif';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(s.txt || '', s.pts[0].x, s.pts[0].y);
+          ctx.restore(); return;
+        }
+        ctx.strokeStyle = s.c; ctx.lineWidth = s.w;
+        if (s.ghost) { ctx.globalAlpha = 0.6; ctx.setLineDash([9, 7]); }
+        else ctx.setLineDash(s.k === 'guide' ? [7, 6] : []);
+        if (s.k === 'shade') {
+          ctx.save(); ctx.globalAlpha = 0.22; ctx.fillStyle = s.c;
+          var q = s.pts[0], z = s.pts[s.pts.length - 1];
+          ctx.fillRect(Math.min(q.x, z.x), Math.min(q.y, z.y), Math.abs(z.x - q.x), Math.abs(z.y - q.y));
+          ctx.restore();
+        }
+        paths(s).forEach(function (seg) {
+          if (seg.length < 1) return;
+          ctx.beginPath(); ctx.moveTo(seg[0].x, seg[0].y);
+          for (var i = 1; i < seg.length; i++) ctx.lineTo(seg[i].x, seg[i].y);
+          if (seg.length === 1) ctx.lineTo(seg[0].x + 0.01, seg[0].y + 0.01);
+          ctx.stroke();
+        });
+        if (s.k === 'arrow') {
+          var a = s.pts[0], b = s.pts[s.pts.length - 1];
+          var ang = Math.atan2(b.y - a.y, b.x - a.x), L = 9 + s.w * 2.2;
+          ctx.beginPath();
+          ctx.moveTo(b.x, b.y);
+          ctx.lineTo(b.x - L * Math.cos(ang - 0.42), b.y - L * Math.sin(ang - 0.42));
+          ctx.moveTo(b.x, b.y);
+          ctx.lineTo(b.x - L * Math.cos(ang + 0.42), b.y - L * Math.sin(ang + 0.42));
+          ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        ctx.restore();
+      });
+    }
+    function at(ev) {
+      var r = box(), k = Reveal.getScale() || 1;
+      return { x: (ev.clientX - r.left) / k, y: (ev.clientY - r.top) / k };
+    }
+    function push(op) {
+      if (op.t === 'add' && op.s && !op.s.id) op.s.id = Math.random().toString(36).slice(2, 10);
+      var k = skey(); (ops[k] = ops[k] || []).push(op); undone[k] = [];
+    }
+    // v25: the WHOLE log of one slide, so the other window can replace its own -- the two
+    // can then never disagree about which stroke an undo or an erase meant
+    function snap() {
+      var k = skey();
+      send({ k: 'snap', key: k, ops: JSON.parse(JSON.stringify(ops[k] || [])), undone: JSON.parse(JSON.stringify(undone[k] || [])) });
+    }
+    function snapAll() {
+      Object.keys(ops).forEach(function (k) {
+        if ((ops[k] || []).length || (undone[k] || []).length)
+          send({ k: 'snap', key: k, ops: JSON.parse(JSON.stringify(ops[k] || [])), undone: JSON.parse(JSON.stringify(undone[k] || [])) });
+      });
+    }
+    function send(m) { if (relay) relay(m); }
+    function sendMode() { send({ k: 'mode', on: active, pen: pi, size: si, tool: tool, erasing: erasing }); }
+
+    // erase whole strokes, not pixels: one op to undo, and it never leaves
+    // half a rubbed-out line behind
+    function eraseAt(p) {
+      var hit = [], R = 14;
+      live().forEach(function (s) {
+        if (s.k === 'text') {
+          var half = (s.size || 22) * 0.6, wide = (s.txt || '').length * (s.size || 22) * 0.34;
+          if (p.x > s.pts[0].x - 8 && p.x < s.pts[0].x + wide + 8 &&
+              p.y > s.pts[0].y - half && p.y < s.pts[0].y + half) hit.push(s);
+          return;
+        }
+        var segs = paths(s), i, j, pts;
+        for (i = 0; i < segs.length; i++) {
+          pts = segs[i];
+          for (j = 0; j < pts.length; j++) {
+            var dx = pts[j].x - p.x, dy = pts[j].y - p.y;
+            if (dx * dx + dy * dy < (R + s.w) * (R + s.w)) { hit.push(s); return; }
+          }
+          // a long straight edge has few vertices: walk it
+          for (j = 1; j < pts.length; j++) {
+            var A = pts[j - 1], B = pts[j], L = Math.hypot(B.x - A.x, B.y - A.y);
+            if (L < 1) continue;
+            var t = ((p.x - A.x) * (B.x - A.x) + (p.y - A.y) * (B.y - A.y)) / (L * L);
+            if (t < 0 || t > 1) continue;
+            var cx = A.x + t * (B.x - A.x), cy = A.y + t * (B.y - A.y);
+            if (Math.hypot(p.x - cx, p.y - cy) < R + s.w) { hit.push(s); return; }
+          }
+        }
+      });
+      if (hit.length) { push({ t: 'del', ids: hit.map(function (s) { return s.id; }) }); render(); paintBar(); return true; }
+    }
+    // nearest live stroke to a point, by the same segment walk the eraser uses
+    function nearest(p) {
+      var best = null, bd = 1e9;
+      live().forEach(function (s) {
+        paths(s).forEach(function (pts) {
+          for (var j = 1; j < pts.length; j++) {
+            var A = pts[j - 1], B = pts[j], L = Math.hypot(B.x - A.x, B.y - A.y);
+            var cx, cy, tt;
+            if (L < 1) { cx = A.x; cy = A.y; }
+            else {
+              tt = Math.max(0, Math.min(1, ((p.x - A.x) * (B.x - A.x) + (p.y - A.y) * (B.y - A.y)) / (L * L)));
+              cx = A.x + tt * (B.x - A.x); cy = A.y + tt * (B.y - A.y);
+            }
+            var d = Math.hypot(p.x - cx, p.y - cy);
+            if (d < bd) { bd = d; best = s; }
+          }
+        });
+      });
+      return bd < 40 ? best : null;
+    }
+    // A label is typed, not drawn, so it gets a real input at the click point
+    // rather than a prompt() -- a modal dialog in front of a projected slide is
+    // worse than the thing it is trying to collect.
+    function labelAt(p, ev) {
+      var r = box(), k = Reveal.getScale() || 1, size = 16 + si * 6;
+      var inp = document.createElement('input');
+      inp.type = 'text'; inp.placeholder = 'D\u2032';
+      inp.style.cssText = 'position:fixed;z-index:10004;left:' + (r.left + p.x * k - 6) + 'px;top:' +
+        (r.top + p.y * k - size * k * 0.75) + 'px;width:130px;font:italic 700 ' + Math.round(size * k) +
+        'px Georgia,serif;color:' + PENS[pi].c + ';background:rgba(255,255,255,.92);border:2px solid ' +
+        PENS[pi].c + ';border-radius:6px;padding:1px 5px;outline:none';
+      document.body.appendChild(inp);
+      // v27: the box grows with the text. At 130px fixed, a large italic label scrolled its
+      // start out of sight after four characters and Ryan could not see what he typed.
+      var meas = document.createElement('canvas').getContext('2d');
+      meas.font = 'italic 700 ' + Math.round(size * k) + 'px Georgia,serif';
+      var grow = function () {
+        var w = meas.measureText(inp.value || inp.placeholder).width;
+        inp.style.width = Math.max(60, Math.ceil(w + size * k * 0.9 + 14)) + 'px';
+      };
+      inp.addEventListener('input', grow); grow();
+      inp.focus();
+      var done = function (commit) {
+        var txt = inp.value.trim();
+        inp.remove();
+        if (!commit || !txt) return;
+        var s = { k: 'text', c: PENS[pi].c, w: SIZES[si], size: size, txt: txt, pts: [p] };
+        push({ t: 'add', s: s }); snap();
+        render(); paintBar();
+      };
+      inp.addEventListener('keydown', function (e) {
+        e.stopPropagation();                       // Reveal and Ink both listen on document
+        if (e.key === 'Enter') { e.preventDefault(); done(true); }
+        if (e.key === 'Escape') { e.preventDefault(); done(false); }
+      });
+      inp.addEventListener('blur', function () { done(true); });
+    }
+
+    function down(ev) {
+      if (!active) return;
+      ev.preventDefault(); ev.stopPropagation();
+      var p = at(ev);
+      if (erasing) { if (eraseAt(p)) snap(); return; }
+      if (tool === 'label') { labelAt(p, ev); return; }
+      if (tool === 'ghost') {
+        // copy the curve you pressed on, then drag the copy to where it shifted
+        var src = nearest(p);
+        if (!src) return;
+        var base = src.pts.map(function (q) { return { x: q.x, y: q.y }; });
+        cur = { k: src.k, c: src.c, w: src.w, size: src.size, txt: src.txt,
+                ghost: true, base: base, from: p, pts: base };
+        render(); return;
+      }
+      cur = { c: PENS[pi].c, w: width(), k: tool, pts: [p, p] };
+      send({ k: 'down', x: p.x, y: p.y, c: cur.c, w: cur.w, tool: tool });
+      render();
+    }
+    function move(ev) {
+      if (!active) return;
+      var p = at(ev);
+      if (erasing) {
+        if (ev.buttons && eraseAt(p)) snap();
+        return;
+      }
+      if (!cur) return;
+      ev.preventDefault();
+      if (cur.ghost) {
+        var dx = p.x - cur.from.x, dy = p.y - cur.from.y;
+        cur.pts = cur.base.map(function (q) { return { x: q.x + dx, y: q.y + dy }; });
+        render(); return;                          // relayed whole, on release
+      }
+      if (cur.k === 'free') cur.pts.push(p); else cur.pts[1] = p;
+      send({ k: 'move', x: p.x, y: p.y }); render();
+    }
+    function up() {
+      if (!cur) return;
+      // a shape needs two distinct corners; a tap is not a rectangle
+      var a = cur.pts[0], b = cur.pts[cur.pts.length - 1];
+      var ok = cur.ghost ? Math.hypot(b.x - a.x, b.y - a.y) >= 0
+             : cur.k === 'free' ? cur.pts.length > 1
+             : Math.hypot(b.x - a.x, b.y - a.y) > 4;
+      if (cur.ghost) {
+        var moved = cur.pts.length && cur.base.length &&
+                    Math.hypot(cur.pts[0].x - cur.base[0].x, cur.pts[0].y - cur.base[0].y) > 4;
+        if (moved) {
+          var g = { k: cur.k, c: cur.c, w: cur.w, size: cur.size, txt: cur.txt, ghost: true, pts: cur.pts };
+          push({ t: 'add', s: g }); snap();
+        }
+        cur = null; render(); paintBar(); return;
+      }
+      if (ok) { push({ t: 'add', s: cur }); cur = null; snap(); }
+      else { cur = null; send({ k: 'cancel' }); }
+      render(); paintBar();
+    }
+    // the projected window rebuilds the same stroke from the relayed points
+    function apply(m) {
+      if (!m) return;
+      ensure();
+      // v25: the other window's stroke in progress lives in rcur, never in cur, so a stroke
+      // drawn on each screen at once cannot merge into one
+      if (m.k === 'down') { rcur = { c: m.c, w: m.w, k: m.tool || 'free', pts: [{ x: m.x, y: m.y }, { x: m.x, y: m.y }] }; render(); return; }
+      if (m.k === 'move') { if (rcur) { if (rcur.k === 'free') rcur.pts.push({ x: m.x, y: m.y }); else rcur.pts[1] = { x: m.x, y: m.y }; render(); } return; }
+      if (m.k === 'cancel') { rcur = null; render(); return; }
+      if (m.k === 'snap') {
+        ops[m.key] = m.ops || []; undone[m.key] = m.undone || []; rcur = null;
+        render(); paintBar(); return;
+      }
+      if (m.k === 'req')  { snapAll(); sendMode(); return; }
+      // a window still on v24 or older sends these; keep them working during a mixed reload
+      if (m.k === 'up')   { if (rcur) push({ t: 'add', s: rcur }); rcur = null; render(); return; }
+      if (m.k === 'full') { if (m.s) { push({ t: 'add', s: m.s }); render(); } return; }
+      if (m.k === 'erase'){ eraseAt({ x: m.x, y: m.y }); return; }
+      if (m.k === 'undo') { undo(true); return; }
+      if (m.k === 'redo') { redo(true); return; }
+      if (m.k === 'clear'){ clear(true); return; }
+      if (m.k === 'mode') {
+        // v28: take the other window's pen setting (a v27 window sends none, so keep ours)
+        if (PENS[m.pen]) pi = m.pen;
+        if (SIZES[m.size] != null) si = m.size;
+        if (TOOLS.some(function (t) { return t.k === m.tool; })) tool = m.tool;
+        if (typeof m.erasing === 'boolean') erasing = m.erasing;
+        setActive(m.on, true); return;
+      }
+    }
+    function undo(q) {
+      var k = skey(), o = ops[k] || [];
+      if (!o.length) return;
+      (undone[k] = undone[k] || []).push(o.pop());
+      render(); paintBar(); if (!q) snap();
+    }
+    function redo(q) {
+      var k = skey(), u = undone[k] || [];
+      if (!u.length) return;
+      (ops[k] = ops[k] || []).push(u.pop());
+      render(); paintBar(); if (!q) snap();
+    }
+    function clear(q) {
+      var k = skey();
+      if (!(ops[k] || []).length) return;
+      undone[k] = (undone[k] || []).concat(ops[k]); ops[k] = [];
+      render(); paintBar(); if (!q) snap();
+    }
+    function setActive(v, q) {
+      active = !!v; ensure();
+      cv.style.pointerEvents = active ? 'auto' : 'none';
+      cv.style.cursor = active ? (erasing ? 'cell' : 'crosshair') : '';
+      if (bar) bar.style.display = active ? 'flex' : 'none';
+      if (btn) btn.style.opacity = active ? '1' : (current ? '.55' : '.18');
+      // v28: the pen setting travels with it, so both toolbars always show the same pick
+      paintBar(); if (!q) sendMode();
+    }
+
+    /* ---------- save a picture of the board ---------- */
+    // The slide is DOM, not a canvas, so the page cannot screenshot itself
+    // without help. html2canvas is fetched only when this is first pressed --
+    // no cost to a lecture that never uses it -- and if the CDN is unreachable
+    // the ink alone is still saved rather than nothing.
+    function stamp() {
+      var m = location.pathname.match(/\/([^\/]+)\/[^\/]*$/);
+      var n = document.querySelector('.reveal .slide-number');
+      return (m ? m[1] : 'slide') + '-' + (n ? n.textContent.replace(/\s+/g, '') : skey());
+    }
+    function download(blob) {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = stamp() + '.png';
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    }
+    function inkOnly() {
+      var out = document.createElement('canvas');
+      out.width = cv.width; out.height = cv.height;
+      var c = out.getContext('2d');
+      c.fillStyle = '#fff'; c.fillRect(0, 0, out.width, out.height);
+      c.drawImage(cv, 0, 0);
+      out.toBlob(download);
+    }
+    function savePng() {
+      var reveal = document.querySelector('.reveal');
+      var go = function () {
+        window.html2canvas(reveal, { backgroundColor: '#ffffff', scale: 2, logging: false })
+          .then(function (base) {
+            var out = document.createElement('canvas');
+            out.width = base.width; out.height = base.height;
+            var c = out.getContext('2d');
+            c.drawImage(base, 0, 0);
+            var rr = reveal.getBoundingClientRect(), cr = cv.getBoundingClientRect();
+            var k = base.width / rr.width;
+            c.drawImage(cv, (cr.left - rr.left) * k, (cr.top - rr.top) * k, cr.width * k, cr.height * k);
+            out.toBlob(download);
+          })
+          .catch(inkOnly);
+      };
+      if (window.html2canvas) { go(); return; }
+      var s = document.createElement('script');
+      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+      s.onload = go; s.onerror = inkOnly;
+      document.head.appendChild(s);
+    }
+
+    /* ---------- toolbar ---------- */
+    function paintBar() {
+      if (!bar) return;
+      [].forEach.call(bar.querySelectorAll('[data-pen]'), function (b) {
+        b.style.outline = (!erasing && +b.getAttribute('data-pen') === pi) ? '2px solid #111827' : '2px solid transparent';
+      });
+      [].forEach.call(bar.querySelectorAll('[data-size]'), function (b) {
+        var on = +b.getAttribute('data-size') === si;
+        b.style.background = on ? '#111827' : '#e5e7eb';
+        b.firstChild.style.background = on ? '#fff' : '#374151';
+      });
+      [].forEach.call(bar.querySelectorAll('[data-tool]'), function (b) {
+        var on = !erasing && b.getAttribute('data-tool') === tool;
+        b.style.background = on ? '#111827' : '#e5e7eb';
+        b.style.color = on ? '#fff' : '#374151';
+      });
+      var er = bar.querySelector('[data-a="erase"]');
+      if (er) { er.style.background = erasing ? '#111827' : '#e5e7eb'; er.style.color = erasing ? '#fff' : '#374151'; }
+      var k = skey();
+      var u = bar.querySelector('[data-a="undo"]'), rd = bar.querySelector('[data-a="redo"]'),
+          cl = bar.querySelector('[data-a="clear"]'), sv = bar.querySelector('[data-a="save"]');
+      if (u)  u.disabled  = !(ops[k] || []).length;
+      if (rd) rd.disabled = !(undone[k] || []).length;
+      if (cl) cl.disabled = !(ops[k] || []).length;
+      if (sv) sv.disabled = false;
+    }
+    function mount() {
+      if (bar) return;
+      btn = document.createElement('button');
+      btn.id = 'ti-pen'; btn.type = 'button'; btn.title = 'Draw on the slide (d)';
+      btn.innerHTML = '<i class="fa-solid fa-pen"></i>';
+      var rest = current ? '.55' : '.18';
+      btn.style.cssText = 'position:fixed;left:' + (current ? 14 : 94) + 'px;bottom:12px;' +
+        'z-index:10001;width:34px;height:34px;' +
+        'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+        'background:rgba(255,255,255,.9);color:#6b8ba4;border:1px solid #e5e7eb;cursor:pointer;' +
+        'font-size:14px;padding:0;opacity:' + rest + ';transition:opacity .2s';
+      btn.addEventListener('mouseenter', function () { btn.style.opacity = '1'; });
+      btn.addEventListener('mouseleave', function () { if (!active) btn.style.opacity = rest; });
+      btn.addEventListener('click', function (e) { e.preventDefault(); setActive(!active); });
+      document.body.appendChild(btn);
+
+      bar = document.createElement('div');
+      bar.id = 'ti-ink-bar';
+      bar.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:10px;z-index:10003;' +
+        'display:none;gap:6px;align-items:center;padding:7px 10px;border-radius:11px;' +
+        'background:rgba(255,255,255,.97);box-shadow:0 2px 12px rgba(0,0,0,.22);' +
+        'font:600 12px system-ui,sans-serif;max-width:96vw;flex-wrap:wrap;justify-content:center';
+      var sep = '<span style="width:1px;height:20px;background:#e5e7eb"></span>';
+      var btnCss = 'border:0;border-radius:6px;padding:5px 8px;cursor:pointer;background:#e5e7eb;color:#374151;font:inherit';
+      var html = '';
+      PENS.forEach(function (p, i) {
+        html += '<button data-pen="' + i + '" type="button" title="' + p.n + '" style="width:22px;height:22px;' +
+                'border-radius:50%;border:0;cursor:pointer;padding:0;background:' + p.c + ';' +
+                'outline:2px solid transparent;outline-offset:2px"></button>';
+      });
+      html += sep;
+      SIZES.forEach(function (w, i) {
+        var d = 4 + i * 4;
+        html += '<button data-size="' + i + '" type="button" title="Tip ' + w + '" style="width:26px;height:22px;' +
+                'border:0;border-radius:6px;cursor:pointer;background:#e5e7eb;display:inline-flex;' +
+                'align-items:center;justify-content:center;padding:0">' +
+                '<span style="display:block;width:' + d + 'px;height:' + d + 'px;border-radius:50%;background:#374151"></span></button>';
+      });
+      html += sep;
+      TOOLS.forEach(function (t) {
+        html += '<button data-tool="' + t.k + '" type="button" title="' + t.t + '" style="' + btnCss + '">' +
+                '<i class="fa-solid ' + t.i + '"></i></button>';
+      });
+      html += sep +
+        '<button data-a="erase" type="button" title="Eraser (e)" style="' + btnCss + '">Erase</button>' +
+        '<button data-a="undo" type="button" title="Undo (z)" style="' + btnCss + '">Undo</button>' +
+        '<button data-a="redo" type="button" title="Redo (x)" style="' + btnCss + '">Redo</button>' +
+        '<button data-a="clear" type="button" title="Clear this slide (c)" style="' + btnCss + '">Clear</button>' +
+        '<button data-a="save" type="button" title="Save this slide as a PNG (p)" style="' + btnCss + '">' +
+        '<i class="fa-solid fa-camera"></i></button>' + sep +
+        '<button data-a="done" type="button" title="Stop drawing (d or Esc)" style="' + btnCss +
+        ';background:#111827;color:#fff">Done</button>';
+      bar.innerHTML = html;
+      bar.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+      bar.addEventListener('click', function (e) {
+        var t = e.target.closest('button'); if (!t) return;
+        e.preventDefault(); e.stopPropagation();
+        if (t.hasAttribute('data-pen'))  { pi = +t.getAttribute('data-pen'); erasing = false; setActive(true); return; }
+        if (t.hasAttribute('data-size')) { si = +t.getAttribute('data-size'); setActive(true); return; }
+        if (t.hasAttribute('data-tool')) { tool = t.getAttribute('data-tool'); erasing = false; setActive(true); return; }
+        var a = t.getAttribute('data-a');
+        if (a === 'erase') { erasing = !erasing; setActive(true); }
+        else if (a === 'undo') undo();
+        else if (a === 'redo') redo();
+        else if (a === 'clear') clear();
+        else if (a === 'save') savePng();
+        else if (a === 'done') setActive(false);
+      });
+      document.body.appendChild(bar);
+      ensure();
+      Reveal.on('resize', fit);
+      window.addEventListener('resize', fit);
+      Reveal.on('slidechanged', function () { cur = null; rcur = null; fit(); paintBar(); });
+      paintBar();
+    }
+
+    function keys(e) {
+      // v26: the system shortcuts too, while the pen is on -- Cmd/Ctrl-Z undo,
+      // Cmd/Ctrl-Shift-Z or Ctrl-Y redo. With the pen off they pass through untouched.
+      if (active && (e.metaKey || e.ctrlKey) && !e.altKey) {
+        var kk = (e.key || '').toLowerCase();
+        if (kk === 'z' || kk === 'y') {
+          e.preventDefault(); e.stopPropagation();
+          if (kk === 'y' || e.shiftKey) redo(); else undo();
+          return;
+        }
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var t = e.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      var k = e.key;
+      if (k === 'd' || k === 'D') { e.preventDefault(); e.stopPropagation(); setActive(!active); return; }
+      if (!active) return;                    // every other key is scoped to draw mode
+      var stop = function () { e.preventDefault(); e.stopPropagation(); };
+      if (k === 'Escape') { stop(); setActive(false); return; }
+      if (k === 'e' || k === 'E') { stop(); erasing = !erasing; setActive(true); return; }
+      if (k === 'z' || k === 'Z') { stop(); undo(); return; }
+      if (k === 'x' || k === 'X') { stop(); redo(); return; }
+      if (k === 'c' || k === 'C') { stop(); clear(); return; }
+      if (k === 'p' || k === 'P') { stop(); savePng(); return; }
+      if (k === '[') { stop(); si = Math.max(0, si - 1); setActive(true); return; }
+      if (k === ']') { stop(); si = Math.min(SIZES.length - 1, si + 1); setActive(true); return; }
+      // NOT "t": that is the poll open/close key, and it has to keep working
+      // while the pen is armed so a poll slide can be annotated and still
+      // opened for voting. Triangle takes "y" instead.
+      var map = { f: 'free', l: 'line', a: 'arrow', r: 'rect', s: 'shade', y: 'tri', g: 'guide',
+                  n: 'label', h: 'ghost' };
+      var want = map[k.toLowerCase && k.toLowerCase()];
+      if (want) { stop(); tool = want; erasing = false; setActive(true); }
+    }
+
+    return {
+      mount: mount, apply: apply, fit: fit, keys: keys, ask: function () { send({ k: 'req' }); },
+      on: function () { return active; },
+      relayTo: function (fn) { relay = fn; }
+    };
+  })();
+
+  // ---- full screen ----------------------------------------------------
+  // requestFullscreen needs TRANSIENT user activation IN THE WINDOW THAT GOES
+  // FULL SCREEN, so only a click (or "f") inside the projected window can do
+  // it. The speaker-view button and the click-anywhere target that used to work
+  // around that are GONE: they worked, but two windows and two clicks to reach
+  // full screen was never worth it. "m" then "f" does the same job from the
+  // keyboard -- see swapFocus below.
+  function goFull() {
+    var el = document.documentElement;
+    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    try {
+      var p = el.requestFullscreen();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+
+  function fsButton() {                 // projector window: the one-click path
+    if (document.getElementById('ti-fs')) return;
+    var b = document.createElement('button');
+    b.id = 'ti-fs'; b.type = 'button'; b.title = 'Full screen (f)';
+    b.innerHTML = '<i class="fa-solid fa-expand"></i>';
+    b.style.cssText = 'position:fixed;left:54px;bottom:12px;z-index:10001;width:34px;height:34px;' +
+      'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+      'background:rgba(255,255,255,.9);color:#6b8ba4;border:1px solid #e5e7eb;cursor:pointer;' +
+      'font-size:14px;padding:0;opacity:.18;transition:opacity .2s';
+    b.addEventListener('mouseenter', function () { b.style.opacity = '1'; });
+    b.addEventListener('mouseleave', function () { b.style.opacity = '.18'; });
+    b.addEventListener('click', function (e) { e.preventDefault(); goFull(); });
+    document.addEventListener('fullscreenchange', function () {
+      b.innerHTML = document.fullscreenElement ? '<i class="fa-solid fa-compress"></i>'
+                                               : '<i class="fa-solid fa-expand"></i>';
+    });
+    document.body.appendChild(b);
+  }
+
+  function homeLink() {            // presenter only: a faint way back to the chapter list
+    if (document.getElementById('ti-home')) return;
+    var a = document.createElement('a');
+    a.id = 'ti-home'; a.href = '../index.html'; a.title = 'Chapter list';
+    a.innerHTML = '<i class="fa-solid fa-house"></i>';
+    a.style.cssText = 'position:fixed;left:14px;bottom:12px;z-index:10001;width:34px;height:34px;' +
+      'border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.9);' +
+      'color:#6b8ba4;border:1px solid #e5e7eb;text-decoration:none;font-size:15px;opacity:.18;transition:opacity .2s';
+    a.addEventListener('mouseenter', function () { a.style.opacity = '1'; });
+    a.addEventListener('mouseleave', function () { a.style.opacity = '.18'; });
+    document.body.appendChild(a);
+  }
+  function start() {
+    homeLink(); fsButton(); Ink.mount();
+    document.addEventListener('keydown', Ink.keys, true);
+  }
+  if (Reveal.isReady()) start(); else Reveal.on('ready', start);
+})();
+</script>
+
+<script>
+/* meeting 3: the incidence slider (replaces the Fall Ch 3 slider, which needs that deck's scripts) */
+(function(){
+  function upd(){ var d=document.getElementById('m03-ed'), s=document.getElementById('m03-es'); if(!d||!s) return;
+    var ed=+d.value, es=+s.value, b=es/(es+ed), pb=Math.round(b*100);
+    document.getElementById('m03-ed-v').textContent=ed.toFixed(2); document.getElementById('m03-es-v').textContent=es.toFixed(2);
+    var B=document.getElementById('m03-buy'), S=document.getElementById('m03-sell');
+    B.style.width=pb+'%'; S.style.width=(100-pb)+'%'; B.textContent=pb>12?'buyers '+pb+'%':''; S.textContent=(100-pb)>12?'sellers '+(100-pb)+'%':''; }
+  function wire(){ ['m03-ed','m03-es'].forEach(function(id){ var el=document.getElementById(id); if(el){ el.addEventListener('input',upd);
+      el.addEventListener('keydown',function(e){ e.stopPropagation(); }); } }); upd(); }
+  if(document.readyState!=='loading') wire(); else document.addEventListener('DOMContentLoaded',wire);
+})();
+</script>
+</body>
+</html>

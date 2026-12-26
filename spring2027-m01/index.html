@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="deck-build" content="public; speaker notes removed by strip_notes.py; out=65c452c993bf1f5f3116756ac3a310dd">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Meeting 1: Scarcity, and the Egg Market &mdash; ECON 2316</title>
+  <link href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+      svg: { fontCache: 'global' },
+      startup: { ready: () => { MathJax.startup.defaultReady(); } }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    .timer-badge { display: inline-block; background: #f0f5f8; color: var(--secondary-color); padding: 6px 14px; border-radius: 16px; font-size: 12pt; font-weight: 600; }
+    .timer-badge i { margin-right: 6px; }
+    .stat-card { background: #f8f6f3; border-radius: 10px; padding: 16px 14px; text-align: center; border-left: 4px solid var(--secondary-color); }
+    .stat-card .num { font-size: 30pt; font-weight: 800; color: var(--secondary-color); margin: 0; line-height: 1; }
+    .stat-card .lbl { font-size: 12pt; color: var(--muted-color); margin-top: 6px; }
+    .stat-card.accent { border-left-color: var(--accent-color); }
+    .stat-card.accent .num { color: var(--accent-color); }
+    .stat-card.sage { border-left-color: var(--success-color); }
+    .stat-card.sage .num { color: var(--success-color); }
+    .stat-card.rose { border-left-color: var(--danger-color); }
+    .stat-card.rose .num { color: var(--danger-color); }
+  </style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section id="theme">
+
+<div style="display:flex;flex-direction:column;justify-content:center;height:600px;text-align:center"><p style="font-size:15pt;letter-spacing:3px;color:var(--muted-color);margin:0">ECON 2316 &middot; MICROECONOMIC THEORY</p><h1 style="font-size:46pt;margin:18px 0 10px">Work like an economic detective</h1><p style="font-size:20pt;margin:0 0 26px">Start from something in everyday life. Use a model to work out why it happens, and by how much.</p><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;max-width:860px;margin:0 auto;text-align:left"><b>As you arrive:</b> sit four to a table, at a letter stand. Scan the code on the stand and type your NUID.</div></div>
+</section>
+<section id="wtp-checkin">
+<h2>While you settle in: one honest number</h2>
+<p style="font-size:19pt;text-align:center;margin:8px 0 4px">What is the most you would pay for <b>a ticket to see your favorite artist live (one seat)</b>?</p><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin:0 0 10px">The most you would pay before walking away, not what you think it costs. $0 is a fine answer.</p><div class="poll-number" data-poll-id="s27m01-econ2316-poll-wtp" data-poll-voting data-min="0" data-max="2000" data-unit="$"></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14pt;line-height:1.5;max-width:760px;margin:16px auto">We come back to these numbers at the end of the meeting.</div>
+</section>
+<section id="who-i-am" data-term="2027-spring">
+<h2>Who I am, and how to reach me</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:10px;font-size:16pt;line-height:1.5"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Dr. Richeng Piao</b><br>Assistant Teaching Professor, Department of Economics</div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:14.5pt;line-height:1.5;">I teach from Principles to game theory and machine learning for economics. My research is on consumer demand and on how machine learning changes prices and competition.</div></div><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Email is best.</b> I reply within 24 hours on weekdays, 48 on weekends.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Office hours:</b> Tuesdays 5:15&ndash;6:15 pm, Lake Hall 312; Thursdays 11:00 am&ndash;noon on Teams. No appointment needed.</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Falling behind? Tell me early. It is much easier to fix in January than in April.</div></div></div>
+</section>
+<section id="how-a-meeting-runs" data-term="2027-spring">
+<h2>How a meeting runs</h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:14px;font-size:15pt;line-height:1.5"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Before</b><br>Watch the chapter video (about 6 minutes) and read the chapter. Three short questions on it come with the check-in.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>In the room</b><br>Short teaching blocks, each followed by something you do: a team poll, a pair problem, a card sort, a game.</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>After</b><br>The chapter quiz while it is fresh. Try each question before you look anything up.</div></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;margin-top:18px"><b>Team polls:</b> vote alone, talk with your table for two minutes, then vote again. A wrong first vote costs nothing.</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Which-way checks:</b> eight times, 10 minutes on paper, alone. Which way does something move, and why? Your best six count.</div>
+</section>
+<section id="graded" data-term="2027-spring">
+<h2>What is graded, and the three tests</h2>
+<table style="font-size:14.5pt;line-height:1.4;margin:8px auto;border-collapse:collapse;width:100%"><tr><td style="padding:7px 12px;font-weight:700">In class</td><td style="padding:7px 12px;font-weight:700;color:var(--accent-color)">20%</td><td style="padding:7px 12px">check-in and team polls (10%); eight which-way checks on paper (10%)</td></tr><tr><td style="padding:7px 12px;font-weight:700">Homework</td><td style="padding:7px 12px;font-weight:700;color:var(--accent-color)">30%</td><td style="padding:7px 12px">chapter quizzes (5%), unit problem sets (10%), unit data labs with AI Skill Checks (15%)</td></tr><tr><td style="padding:7px 12px;font-weight:700">Three tests</td><td style="padding:7px 12px;font-weight:700;color:var(--accent-color)">45%</td><td style="padding:7px 12px">in person, 15% each: 50 minutes alone, then 25 minutes with your table (the group part can only raise your mark)</td></tr><tr><td style="padding:7px 12px;font-weight:700">Presentation</td><td style="padding:7px 12px;font-weight:700;color:var(--accent-color)">5%</td><td style="padding:7px 12px">a 10-minute team talk near the end of the term</td></tr></table><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:6px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Test 1</b>, Chapters 1&ndash;6<br>Friday, February 19</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Test 2</b>, Chapters 7&ndash;12<br>Tuesday, March 23</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Test 3</b>, Chapters 13&ndash;16<br>finals week (registrar's schedule)</div></div><p style="font-size:13pt;color:var(--muted-color);text-align:center;margin:6px 0 0">Dropped: your four lowest poll days, your two lowest chapter quizzes, all but your best six which-way checks.</p>
+</section>
+<section id="ai-and-policies" data-term="2027-spring">
+<h2>AI, accommodations, and add/drop</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>AI:</b> do your homework on your own first. AI isn't banned on homework, but an answer you didn't work out yourself won't be there on test day. Tests and which-way checks are done in the room without AI.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Accommodations:</b> send your Disability Access Services letter in the first week, so we can plan the checks, polls and tests together.</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Missed a meeting?</b> No email needed for one. The dropped poll days and best six of eight checks cover it. A test missed for a documented reason is taken in office hours within a week.</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Last day to add or drop:</b> Tuesday, January 26.</div>
+</section>
+<section id="canvas-map" data-term="2027-spring">
+<h2>Where things are in Canvas</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:12px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Start Here</b> and the syllabus: everything on these slides, and more.</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>One module per chapter:</b> the video, the reading in the free online textbook, the chapter quiz. Each meeting's slides are linked there.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Problem sets and data labs</b> sit in the module where their unit ends.</div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Nothing to buy.</b> Bring a phone or laptop to every meeting for the check-in and polls.</div></div>
+</section>
+<section id="job-card-1" data-term="2027-spring" data-visibility="hidden">
+<h2>Job card 1: a pricing analyst</h2>
+<div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Content comes from the 2316 Reviewer (due 4 Jan). This slide stays hidden until then.</div>
+</section>
+<section id="job-card-2" data-term="2027-spring" data-visibility="hidden">
+<h2>Job card 2: an economic consulting analyst</h2>
+<div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Content comes from the 2316 Reviewer (due 4 Jan). This slide stays hidden until then.</div>
+</section>
+<section id="job-card-3" data-term="2027-spring" data-visibility="hidden">
+<h2>Job card 3: a policy analyst</h2>
+<div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Content comes from the 2316 Reviewer (due 4 Jan). This slide stays hidden until then.</div>
+</section>
+<section>
+<section id="practice-calc">
+<h2>Practice poll: how is your calculus feeling?</h2>
+<p style="font-size:16pt;text-align:center;margin:4px 0">Tap your answer. Not graded; it tells me where to spend the first weeks.</p><div class="poll-grid" data-poll-id="s27m01-econ2316-poll-calc" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Rock solid: bring on the Lagrangians.</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Comfortable with derivatives, fuzzy on the rest.</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Rusty: it's been a while.</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Nervous, but here for it.</div></div>
+</section>
+<section id="practice-calc-reveal">
+<h2>Where the room is</h2>
+<div class="poll-results-chart" data-poll-id="s27m01-econ2316-poll-calc" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:150px;margin:12px 60px 34px;"></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;"><b>Whatever the split, the plan is the same.</b> We rebuild the calculus we need, as we need it, in the chapters' calculus sidebars and the math appendix.</div>
+</section>
+</section>
+<section id="n1-scarcity">
+<h2>Scarcity is not rarity</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px"><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>Rare</b><br>A pink diamond is rare. If you don't own one, it never touches your day: it forces no choice.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>Scarce</b><br>An hour of your time is scarce. So is every worker and every machine: each one used here is not used somewhere else.</div></div></div><div class="fragment" data-fragment-index="2"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;margin-top:16px"><b>Labor (L)</b> and <b>capital (K)</b> are limited, and so is our <b>know-how (A)</b>. This course is about using L and K well. A, productivity, is what drives growth.</div></div>
+</section>
+<section>
+<section id="n1-problem">
+<h2>So every society faces the economic problem</h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:14px 0"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:20pt;line-height:1.5;text-align:center"><b>What</b> to make</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:20pt;line-height:1.5;text-align:center"><b>How</b> to make it</div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:20pt;line-height:1.5;text-align:center"><b>For whom</b></div></div><p style="font-size:17pt;text-align:center;margin:10px 0 0">Is that a question, or this course&#8217;s goal?</p><div class="poll-grid" data-poll-id="s27m01-econ2316-poll-problem" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) A question every economy answers</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) The thing this course measures</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Both</div></div>
+</section>
+<section id="n1-problem-reveal">
+<h2>Both</h2>
+<div class="poll-results-chart" data-poll-id="s27m01-econ2316-poll-problem" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:150px;margin:12px 60px 34px;"></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Every economy answers the three questions, and this course measures how well a market answers them: by how much, not only which way.</div>
+</section>
+</section>
+<section id="n1-specialization">
+<h2>How it has been solved: specialization and trade</h2>
+<div style="max-width:980px;margin:14px auto 0"><div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>One chicken sandwich, entirely from scratch:</b> about six months and $1,500 (Andy George, <i>How to Make Everything</i>, 2015).</div><div class="fragment" data-fragment-index="1"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">A deli sells one for a few dollars, because specialists trade: farmers, millers, bakers, toolmakers. None of them ever meet.</div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">From Adam Smith to today, mostly through <b>markets</b>, coordinated by prices.</div></div></div></div>
+</section>
+<section id="n1-circular-flow">
+<h2>The map: the circular flow</h2>
+<div style="display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:center"><img src="figures/fig-circular-flow.png" alt="Circular-flow diagram: households and firms trading in the goods market and the factor market" style="width:100%"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Households and firms meet in two markets: <b>goods</b> and <b>factors</b> (labor, capital).</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">This course zooms in on each box: consumers in Chapters 4&ndash;6, firms in Chapters 7&ndash;12, then strategy and market failure.</div></div></div></div>
+</section>
+<section id="n1-subway-map">
+<h2>How we study it: a model is a subway map</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>Three working assumptions</b><br>1. People and firms choose the best option they can afford.<br>2. They respond at the margin when a price or wage changes.<br>3. Each pursues its own goal, and prices still coordinate them.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>Then decide what to leave out.</b></div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;text-align:center">A model is a subway map, not a photograph: useless for walking, perfect for changing trains.</div></div>
+</section>
+<section>
+<section id="n1-pn-vote1">
+<h2>Team poll: positive or normative?</h2>
+<p style="font-size:22pt;text-align:center;margin:14px 0">&ldquo;A $9 toll will cut downtown traffic.&rdquo;</p><div class="poll-grid" data-poll-id="s27m01-econ2316-poll-pn1" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Positive: it can be checked with data</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Normative: it says what ought to be</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Both at once</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Neither one</div></div><p style="font-size:14pt;text-align:center;color:var(--muted-color);margin-top:12px">Vote alone first. No points.</p>
+</section>
+<section id="n1-pn-vote2">
+<h2>Vote again, after your table</h2>
+<p style="font-size:22pt;text-align:center;margin:14px 0">&ldquo;A $9 toll will cut downtown traffic.&rdquo;</p><div class="poll-grid" data-poll-id="s27m01-econ2316-poll-pn2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Positive: it can be checked with data</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Normative: it says what ought to be</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Both at once</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Neither one</div></div>
+</section>
+<section id="n1-pn-reveal">
+<h2>Answer: A, positive</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px"><div><p style="font-size:13pt;text-align:center;margin:0">Vote 1, alone</p><div class="poll-choice-tally" data-poll-id="s27m01-econ2316-poll-pn1" data-choices="A=Positive|B=Normative|C=Both|D=Neither"></div></div><div><p style="font-size:13pt;text-align:center;margin:0">Vote 2, after talking</p><div class="poll-choice-tally" data-poll-id="s27m01-econ2316-poll-pn2" data-choices="A=Positive|B=Normative|C=Both|D=Neither"></div></div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">It predicts something data can check, so it is positive, even if it turns out wrong. &ldquo;The toll <i>should</i> be $9&rdquo; would be normative.</div><div class="fragment" data-fragment-index="1"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Later, the fairness questions grade your reasoning, not which side you take.</div></div>
+</section>
+</section>
+<section id="ch2-scene">
+<h2>Chapter 2: the grocery manager</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-top:6px"><img src="figures/figure_003_egg_prices_fred.png" alt="US average retail price of a dozen grade A large eggs, monthly (FRED APU0000708111)" style="width:100%"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">A category manager at a supermarket chain prices her egg shelf.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Principles told her the <b>direction</b>. Her buyers want a <b>number</b>: what will a dozen cost, and how many will sell?</div></div><div class="fragment" data-fragment-index="2"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Today the room is the egg market.</div></div></div></div>
+</section>
+<section class="bg-video" data-background-color="#000000" id="ch2-market-clip">
+     <video autoplay data-autoplay="true" data-src="https://pub-fa3318ef831f4dbaa4ee4bef1dc209b6.r2.dev/lectures/ch02/ch02-market-h264.mp4" muted playsinline preload="auto" title="Section 2.1 lead-in: what is a market?">
+     </video>
+     
+</section>
+<section id="ch2-assumptions">
+     <h2><i class="fa-solid fa-sliders" style="color: var(--accent-color);"></i> What Does the Model Assume?</h2>
+  <div>
+       <p style="font-size: 13pt; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px;">
+        Three modeling assumptions
+       </p>
+       <div style="display: flex; flex-direction: column; gap: 6px;">
+        <div style="background: #fef9f3; padding: 10px 16px; border-radius: 8px; border-left: 4px solid var(--accent-color);">
+         <p style="font-size: 13pt; margin: 0;">
+          <strong>
+           1. Homogeneous good
+          </strong>
+          &mdash; every Grade A large dozen interchangeable. The good is a
+          <strong>
+           commodity
+          </strong>
+          (eggs, wheat, copper, crude). Not a Picasso.
+         </p>
+        </div>
+        <div style="background: #fef9f3; padding: 10px 16px; border-radius: 8px; border-left: 4px solid var(--accent-color);">
+         <p style="font-size: 13pt; margin: 0;">
+          <strong>
+           2. Single price + shared info
+          </strong>
+          &mdash; all participants pay/receive the same price; share info on prices, qualities, substitutes.
+         </p>
+        </div>
+        <div style="background: #fef9f3; padding: 10px 16px; border-radius: 8px; border-left: 4px solid var(--accent-color);">
+         <p style="font-size: 13pt; margin: 0;">
+          <strong>
+           3. Many buyers and sellers
+          </strong>
+          &mdash; none large enough to move price alone.
+          <span style="color: var(--muted-color);">
+           Chs 11&ndash;14 study what breaks when this fails.
+          </span>
+         </p>
+        </div>
+       </div>
+      </div>
+  <div class="key-result" style="margin-top: 8px;">
+      <p style="font-size: 13pt;">All three together = a <strong>perfectly competitive market</strong> &mdash; an approximation, not a literal claim.</p>
+     </div>
+  
+</section>
+<section id="n2-rules">
+<h2>The trading game: the rules</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>Your phone deals you a card</b> for one dozen eggs: a <b>buyer</b> card shows your value, a <b>seller</b> card shows your cost. Keep the same card all game.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;"><b>On the price board</b>, sellers post asks and buyers post bids. Tap the best price on the other side to trade. The first tap wins.</div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;margin-top:16px"><b>Your gain</b>: a buyer keeps <i>value &minus; price</i>; a seller keeps <i>price &minus; cost</i>. Never trade at a loss.</div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:15pt;line-height:1.5;">Stay seated. Talk at your table, no walking, no typed chat. One practice price first.</div>
+</section>
+<section id="n2-board">
+<h2>Trading rounds</h2>
+<div style="display:flex;flex-direction:column;justify-content:center;height:540px;text-align:center"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:20pt;line-height:1.5;max-width:900px;margin:0 auto"><b>Round 1:</b> 4 minutes &nbsp;&middot;&nbsp; <b>Round 2:</b> 3 minutes &nbsp;&middot;&nbsp; <b>Round 3:</b> 2 minutes, if there is time</div><p style="font-size:16pt;color:var(--muted-color);margin-top:18px">Each sale shows as a dot on the price board.</p></div>
+</section>
+<section id="n2-line-up">
+<h2>Line up the cards</h2>
+<div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 1040 380" width="1040" height="380" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="90" y1="320.0" x2="1010" y2="320.0" stroke="#3A3632" stroke-width="2"/><line x1="90" y1="320.0" x2="90" y2="20" stroke="#3A3632" stroke-width="2"/><text x="78" y="327.0" font-size="19" text-anchor="end" fill="#3A3632">$0</text><text x="78" y="277.0" font-size="19" text-anchor="end" fill="#3A3632">$1</text><text x="78" y="227.0" font-size="19" text-anchor="end" fill="#3A3632">$2</text><text x="78" y="177.0" font-size="19" text-anchor="end" fill="#3A3632">$3</text><text x="78" y="127.0" font-size="19" text-anchor="end" fill="#3A3632">$4</text><text x="78" y="77.0" font-size="19" text-anchor="end" fill="#3A3632">$5</text><text x="90.0" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">0</text><text x="243.33333333333334" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">3</text><text x="396.6666666666667" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">6</text><text x="550.0" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">9</text><text x="703.3333333333334" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">12</text><text x="856.6666666666666" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">15</text><text x="1010.0" y="348.0" font-size="19" text-anchor="middle" fill="#3A3632">18</text><text x="550.0" y="374" font-size="20" text-anchor="middle" fill="#3A3632">dozens traded (one card each)</text><text x="22" y="34" font-size="20" fill="#3A3632">price</text><g class="fragment" data-fragment-index="1"><polyline class="d" points="90.0,45.0 141.1,45.0 141.1,57.5 192.2,57.5 192.2,70.0 243.3,70.0 243.3,82.5 294.4,82.5 294.4,95.0 345.6,95.0 345.6,107.5 396.7,107.5 396.7,120.0 447.8,120.0 447.8,132.5 498.9,132.5 498.9,145.0 550.0,145.0 550.0,157.5 601.1,157.5 601.1,170.0 652.2,170.0 652.2,182.5 703.3,182.5 703.3,195.0 754.4,195.0 754.4,207.5 805.6,207.5 805.6,220.0 856.7,220.0 856.7,232.5 907.8,232.5 907.8,245.0 958.9,245.0 958.9,257.5 1010.0,257.5" fill="none" stroke="#2F6F8F" stroke-width="4"/><text x="141.11111111111111" y="35.0" font-size="21" fill="#2F6F8F" font-weight="700">buyers&#8217; values (demand)</text></g><g class="fragment" data-fragment-index="2"><polyline class="s" points="90.0,295.0 141.1,295.0 141.1,282.5 192.2,282.5 192.2,270.0 243.3,270.0 243.3,257.5 294.4,257.5 294.4,245.0 345.6,245.0 345.6,232.5 396.7,232.5 396.7,220.0 447.8,220.0 447.8,207.5 498.9,207.5 498.9,195.0 550.0,195.0 550.0,182.5 601.1,182.5 601.1,170.0 652.2,170.0 652.2,157.5 703.3,157.5 703.3,145.0 754.4,145.0 754.4,132.5 805.6,132.5 805.6,120.0 856.7,120.0 856.7,107.5 907.8,107.5 907.8,95.0 958.9,95.0 958.9,82.5 1010.0,82.5" fill="none" stroke="#C47B5A" stroke-width="4"/><text x="1010.0" y="68.5" font-size="21" text-anchor="end" fill="#C47B5A" font-weight="700">sellers&#8217; costs (supply)</text></g><g class="fragment" data-fragment-index="3"><line x1="90" y1="170.0" x2="1010" y2="170.0" stroke="#1F7A5A" stroke-width="3" stroke-dasharray="10 8"/><circle cx="652.2222222222222" cy="170.0" r="9" fill="#1F7A5A"/><text x="100" y="198.0" font-size="21" fill="#1F7A5A" font-weight="700">predicted price $3.00</text></g></svg></div><div class="fragment" data-fragment-index="3"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Values make the demand curve; costs make the supply curve. They cross at <b>$3.00</b>, with <b>10 or 11</b> trades. Compare with the room&#8217;s prices.</div></div>
+</section>
+<section id="ch2-strawberry-1" class="bg-video" data-background-color="#000000">
+     <video autoplay data-autoplay="true" data-src="https://pub-fa3318ef831f4dbaa4ee4bef1dc209b6.r2.dev/lectures/ch04/ch04-strawberry.mp4" muted playsinline preload="auto" title="Strawberry market B-roll &mdash; different buyers, different WTP">
+     </video>
+     
+</section>
+<section id="n2-surplus">
+<h2>Your gain is surplus</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;"><b>Work out your own gain</b> from your last trade: buyer, <i>value &minus; price</i>; seller, <i>price &minus; cost</i>.</div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">At $3.00, all the buyers who trade together keep <b>$13.75</b>: that is <b>consumer surplus</b>. The sellers keep <b>$13.75</b>: <b>producer surplus</b>.</div></div><div class="fragment" data-fragment-index="2"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">The dozens go to the buyers who value them most, from the sellers who make them most cheaply.</div></div>
+</section>
+<section id="ch2-strawberry-2" class="bg-video" data-background-color="#000000">
+     <video autoplay data-autoplay="true" data-src="https://pub-fa3318ef831f4dbaa4ee4bef1dc209b6.r2.dev/lectures/ch04/ch04-strawberry-allocative-efficiency.mp4" muted playsinline preload="auto" title="Strawberries and allocative efficiency &mdash; highest-WTP buyers get the pints">
+     </video>
+     
+</section>
+<section id="ch2-adjustment">
+     <h2>
+      <i class="fa-solid fa-hand-sparkles" style="color: var(--secondary-color);">
+      </i>
+      Why markets
+      <em>
+       move toward
+      </em>
+      equilibrium
+     </h2>
+     <p style="font-size: 13pt; color: var(--muted-color); margin: 0 0 6px;">
+      The condition \(Q^d(p^*) = Q^s(p^*)\) is just an equation.
+      <strong>
+       What forces the price toward \(p^*\)?
+      </strong>
+      Adam Smith's invisible hand.
+     </p>
+     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+      <div style="background: #fef2f2; padding: 16px 22px; border-radius: 10px; border-left: 4px solid var(--danger-color);">
+       <p style="font-size: 13pt; color: var(--danger-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+        Price above \(p^*\) &mdash; SURPLUS
+       </p>
+       <p style="font-size: 14pt; line-height: 1.55; margin-top: 6px;">
+        \(Q^s &gt; Q^d\). Inventories pile up &rarr; sellers discount &rarr; price falls. \(Q^s\) drops along supply, \(Q^d\) rises along demand &rarr; gap closes.
+       </p>
+      </div>
+      <div style="background: #f0fdf4; padding: 16px 22px; border-radius: 10px; border-left: 4px solid var(--success-color);">
+       <p style="font-size: 13pt; color: var(--success-color); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+        Price below \(p^*\) &mdash; SHORTAGE
+       </p>
+       <p style="font-size: 14pt; line-height: 1.55; margin-top: 6px;">
+        \(Q^d &gt; Q^s\). Buyers compete &rarr; price bid up. \(Q^d\) falls along demand, \(Q^s\) rises along supply &rarr; gap closes.
+       </p>
+      </div>
+     </div>
+     <div class="key-result" style="margin-top: 8px;">
+      <p style="font-size: 13pt;">
+       <strong>
+        Symmetric, decentralized, robust.
+       </strong>
+       No central planner needs to know each buyer's WTP or each seller's cost &mdash; price itself carries the info, like a wave carrying the shape of the sea floor.
+      </p>
+     </div>
+</section>
+<section>
+<section id="n2-shock-vote1">
+<h2>Shock round: predict first</h2>
+<div style="background:#fbf3f3;border-left:4px solid var(--danger-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">Bird flu: <b>one seller in three sits out</b> this round. Same cards for everyone else.</div><p style="font-size:17pt;text-align:center;margin:10px 0 0">What happens to the price, and to the number of trades?</p><div class="poll-grid" data-poll-id="s27m01-econ2316-poll-shock1" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Price up, trades down</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price up, trades up</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Price down, trades down</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Price down, trades up</div></div>
+</section>
+<section id="n2-shock-vote2">
+<h2>Vote again, after your table</h2>
+<div class="poll-grid" data-poll-id="s27m01-econ2316-poll-shock2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) Price up, trades down</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) Price up, trades up</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) Price down, trades down</div><div class="poll-option" data-choice="D" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">D) Price down, trades up</div></div>
+</section>
+<section id="n2-shock-reveal">
+<h2>Who did well out of the flu?</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px"><div><p style="font-size:13pt;text-align:center;margin:0">Your prediction, after talking</p><div class="poll-choice-tally" data-poll-id="s27m01-econ2316-poll-shock2" data-choices="A=Up, down|B=Up, up|C=Down, down|D=Down, up"></div></div><div><div class="mathjax_ignore tex2jax_ignore" style="text-align:center"><svg viewBox="0 0 560 300" width="560" height="300" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto"><line x1="90" y1="240.0" x2="530" y2="240.0" stroke="#3A3632" stroke-width="2"/><line x1="90" y1="240.0" x2="90" y2="20" stroke="#3A3632" stroke-width="2"/><text x="78" y="247.0" font-size="19" text-anchor="end" fill="#3A3632">$0</text><text x="78" y="210.33333333333334" font-size="19" text-anchor="end" fill="#3A3632">$1</text><text x="78" y="173.66666666666666" font-size="19" text-anchor="end" fill="#3A3632">$2</text><text x="78" y="137.0" font-size="19" text-anchor="end" fill="#3A3632">$3</text><text x="78" y="100.33333333333333" font-size="19" text-anchor="end" fill="#3A3632">$4</text><text x="78" y="63.666666666666664" font-size="19" text-anchor="end" fill="#3A3632">$5</text><text x="90.0" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">0</text><text x="163.33333333333331" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">3</text><text x="236.66666666666666" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">6</text><text x="310.0" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">9</text><text x="383.3333333333333" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">12</text><text x="456.6666666666667" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">15</text><text x="530.0" y="268.0" font-size="19" text-anchor="middle" fill="#3A3632">18</text><text x="310.0" y="294" font-size="20" text-anchor="middle" fill="#3A3632">dozens traded (one card each)</text><text x="22" y="34" font-size="20" fill="#3A3632">price</text><g class="fragment" data-fragment-index="1"><polyline class="d" points="90.0,38.3 114.4,38.3 114.4,47.5 138.9,47.5 138.9,56.7 163.3,56.7 163.3,65.8 187.8,65.8 187.8,75.0 212.2,75.0 212.2,84.2 236.7,84.2 236.7,93.3 261.1,93.3 261.1,102.5 285.6,102.5 285.6,111.7 310.0,111.7 310.0,120.8 334.4,120.8 334.4,130.0 358.9,130.0 358.9,139.2 383.3,139.2 383.3,148.3 407.8,148.3 407.8,157.5 432.2,157.5 432.2,166.7 456.7,166.7 456.7,175.8 481.1,175.8 481.1,185.0 505.6,185.0 505.6,194.2 530.0,194.2" fill="none" stroke="#2F6F8F" stroke-width="4"/><text x="114.44444444444444" y="28.33333333333333" font-size="21" fill="#2F6F8F" font-weight="700">buyers&#8217; values (demand)</text></g><g class="fragment" data-fragment-index="2"><polyline class="s" points="90.0,221.7 114.4,221.7 114.4,212.5 138.9,212.5 138.9,194.2 163.3,194.2 163.3,185.0 187.8,185.0 187.8,166.7 212.2,166.7 212.2,157.5 236.7,157.5 236.7,139.2 261.1,139.2 261.1,130.0 285.6,130.0 285.6,111.7 310.0,111.7 310.0,102.5 334.4,102.5 334.4,84.2 358.9,84.2 358.9,75.0 383.3,75.0" fill="none" stroke="#C47B5A" stroke-width="4"/><text x="393.3333333333333" y="82.0" font-size="21" fill="#C47B5A" font-weight="700">sellers&#8217; costs</text></g><g class="fragment" data-fragment-index="3"><line x1="90" y1="111.66666666666667" x2="530" y2="111.66666666666667" stroke="#1F7A5A" stroke-width="3" stroke-dasharray="10 8"/><circle cx="310.0" cy="111.66666666666667" r="9" fill="#1F7A5A"/></g></svg></div></div></div><div class="fragment" data-fragment-index="4"><table style="font-size:15pt;margin:4px auto;border-collapse:collapse"><tr><th style="padding:4px 14px"></th><th style="padding:4px 14px">Before</th><th style="padding:4px 14px">After the flu</th></tr><tr><td style="padding:4px 14px">Price</td><td style="padding:4px 14px">$3.00</td><td style="padding:4px 14px">$3.50</td></tr><tr><td style="padding:4px 14px">Trades</td><td style="padding:4px 14px">10 or 11</td><td style="padding:4px 14px">8 or 9</td></tr><tr><td style="padding:4px 14px">Buyers&#8217; gain</td><td style="padding:4px 14px">$13.75</td><td style="padding:4px 14px">$9.00</td></tr><tr><td style="padding:4px 14px">Remaining sellers&#8217; gain</td><td style="padding:4px 14px">$13.75</td><td style="padding:4px 14px"><b>$14.00</b></td></tr></table></div>
+</section>
+</section>
+<section>
+<section id="n2-detective">
+<h2>Economic detective: who gets the money from the coffee counter?</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>The scene.</b> A coffee counter right at a busy train-station exit.</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>The puzzle.</b> It is busy all day, and a cup costs far less to make than its price. So who ends up with the money?</div></div><div class="fragment" data-fragment-index="2"><div class="poll-grid" data-poll-id="s27m01-econ2316-poll-coffee" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;font-size:15pt;"><div class="poll-option" data-choice="A" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">A) The coffee company</div><div class="poll-option" data-choice="B" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">B) The customers</div><div class="poll-option" data-choice="C" style="background:#f0f5f8;padding:12px 14px;border-radius:8px;cursor:pointer;transition:all .2s;border:3px solid transparent;text-align:center;">C) The landlord</div></div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:10px">After Harford (2006)</p>
+</section>
+<section id="n2-detective-reveal">
+<h2>The scarce side gains</h2>
+<div class="poll-results-chart" data-poll-id="s27m01-econ2316-poll-coffee" style="display:flex;gap:20px;align-items:flex-end;justify-content:center;height:130px;margin:12px 60px 34px;"></div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>The idea.</b> Plenty of companies can make coffee. There is only one spot by the exit.</div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16.5pt;line-height:1.5;"><b>The answer.</b> Companies bid for that spot until the rent takes most of the profit: the <b>landlord</b> gets the money. Just like the sellers who stayed in the shock round.</div></div><p style="font-size:11pt;color:var(--muted-color);text-align:right;margin-top:6px">After Harford (2006)</p>
+</section>
+</section>
+<section id="n2-functions">
+<h2>From steps to functions</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:6px"><div><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">One more buyer for every 25 cents the price falls: <b>4 per dollar</b>.<br>\(Q^d(p) = 23 - 4p\)</div><div class="fragment" data-fragment-index="1"><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">One more seller for every 25 cents it rises:<br>\(Q^s(p) = 4p - 1\)</div></div></div><div><div class="fragment" data-fragment-index="2"><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">Set them equal:<br>\(23 - 4p = 4p - 1\)</div></div><div class="fragment" data-fragment-index="3"><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">\(24 = 8p\) &rArr; \(p^* = 3\)</div></div><div class="fragment" data-fragment-index="4"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;">\(Q^* = 23 - 4(3) = 11\): the cards&#8217; $3.00 and 11 trades.</div></div></div></div>
+</section>
+<section id="n2-headsup">
+<h2>Heads up: \(Q^d(p)\) is not \(p^d(Q)\)</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">\(Q^d(p) = 23 - 4p\)<br>Plug in \(p = 3\): \(Q = 11\).</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">\(p^d(Q) = (23 - Q)/4\)<br>Plug in \(Q = 11\): \(p = 3\).</div></div><div class="fragment" data-fragment-index="1"><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;margin-top:16px">Same curve, two functions. Solve for equilibrium with \(Q(p)\); measure surplus with \(p(Q)\).</div></div>
+</section>
+<section>
+<section id="n2-pair">
+<h2>Pair problem: one market, two versions</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>Partner A</b><br>\(Q^d = 23 - 4p\)<br>\(Q^s = 4p - 1\)</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>Partner B</b><br>\(Q^d = 27 - 4p\)<br>\(Q^s = 4p - 1\)</div></div><div style="background:#faf8f6;border-left:4px solid var(--line-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;margin-top:16px">On paper: solve your market for \(p^*\) and \(Q^*\). Then compare with your partner. Which way did the answer move, and which curve did it?</div>
+</section>
+<section id="n2-pair-answer">
+<h2>Both moved up: demand shifted out</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px"><div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>A:</b> \(p^* = 3\), \(Q^* = 11\)</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;"><b>B:</b> \(p^* = 3.5\), \(Q^* = 13\)</div></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:17pt;line-height:1.5;margin-top:14px">Price and quantity both went up: a demand shift. Opposite directions would mean supply moved.</div>
+</section>
+</section>
+<section id="n2-room-demand">
+<h2>Your answers are a demand curve</h2>
+<p style="font-size:15pt;text-align:center;margin:0 0 4px">The most you would pay for a ticket to see your favorite artist live (one seat), sorted from highest to lowest</p><div id="m01-room-demand" class="mathjax_ignore tex2jax_ignore" data-poll-src="s27m01-econ2316-poll-wtp" style="height:400px"></div><div class="poll-number-results" data-poll-id="s27m01-econ2316-poll-wtp" data-min="0" data-max="2000" data-unit="$" style="display:none"></div><div style="background:#f2f7f2;border-left:4px solid var(--success-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:16pt;line-height:1.5;">Each step is one of you. At a lower price, more of you would buy: that is \(Q^d(p)\).</div>
+</section>
+<section id="n2-close">
+<h2>One line before you go</h2>
+<div style="background:#f4f7f9;border-left:4px solid var(--secondary-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:19pt;line-height:1.5;">&ldquo;Name a price that jumped recently. Why, do you think?&rdquo; Tell your table, or write it on your paper.</div><div style="background:#fbf4f0;border-left:4px solid var(--accent-color);padding:12px 20px;border-radius:6px;margin:10px 0;font-size:18pt;line-height:1.5;">Watch the Chapter 2 video before we go on with Chapter 2.</div>
+</section>
+
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    keyboard: { 33: function(){ Reveal.prev(); }, 34: function(){ Reveal.next(); } },
+    hash: true,
+    controls: true,
+  controlsLayout: 'edges',
+    progress: true,
+    slideNumber: 'all',
+    showSlideNumber: 'all',
+    transition: 'slide',
+    width: 1280,
+    height: 720,
+    margin: 0.04,
+    minScale: 0.2,
+    maxScale: 2.0
+  });
+  // Mark section-divider slides so the CSS hook in styles.css can swap the bg
+  Reveal.on('slidechanged', e => {
+    const v = document.querySelector('.reveal-viewport') || document.body;
+    if (e.currentSlide.classList.contains('section-divider')) v.classList.add('is-section-divider');
+    else v.classList.remove('is-section-divider');
+  });
+</script>
+
+<style>
+ .cd-wrap{position:fixed;top:0;left:50%;transform:translateX(-50%) translateY(-100%);z-index:9999;transition:transform .4s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+ .cd-wrap.visible{transform:translateX(-50%) translateY(0)}
+ .cd-wrap.hiding{transform:translateX(-50%) translateY(-100%)}
+ .cd-pill{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#1e3a5f,#2a5a8a);color:#fff;padding:10px 24px;border-radius:0 0 16px 16px;box-shadow:0 4px 20px rgba(0,0,0,.3);font-family:'SF Mono',Menlo,monospace;pointer-events:auto}
+ .cd-pill .cd-time{font-size:32px;font-weight:700;letter-spacing:2px;min-width:80px;text-align:center}
+ .cd-pill .cd-label{font-size:11px;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1px}
+ .cd-pill .cd-bar{width:120px;height:4px;background:rgba(255,255,255,.15);border-radius:2px;overflow:hidden}
+ .cd-pill .cd-fill{height:100%;background:#4ade80;border-radius:2px;transition:width 1s linear,background-color .5s}
+ .cd-pill.cd-warn{background:linear-gradient(135deg,#854d0e,#a16207)}.cd-pill.cd-warn .cd-fill{background:#fbbf24}
+ .cd-pill.cd-danger{background:linear-gradient(135deg,#991b1b,#dc2626)}.cd-pill.cd-danger .cd-fill{background:#ef4444}
+ .cd-pill.cd-done{animation:cdF .5s ease 3;background:linear-gradient(135deg,#166534,#22c55e)}
+ @keyframes cdF{0%,100%{opacity:1}50%{opacity:.4}}
+</style>
+<div class="cd-wrap" id="cd-wrap">
+ <div class="cd-pill" id="cd-pill">
+  <div>
+   <div class="cd-label">Activity Timer</div>
+   <div class="cd-time" id="cd-time">0:00</div>
+  </div>
+  <div class="cd-bar"><div class="cd-fill" id="cd-fill"></div></div>
+ </div>
+</div>
+<script>
+ (function(){
+  var w=document.getElementById('cd-wrap'),p=document.getElementById('cd-pill'),t=document.getElementById('cd-time'),f=document.getElementById('cd-fill');
+  var iv=null,rem=0,total=0;
+  function upd(){var m=Math.floor(rem/60),s=rem%60;t.textContent=m+':'+(s<10?'0':'')+s;f.style.width=((rem/total)*100)+'%';}
+  function hide(){w.classList.remove('visible');w.classList.add('hiding');setTimeout(function(){w.classList.remove('hiding');p.classList.remove('cd-done','cd-warn','cd-danger');},500);}
+  function done(){p.classList.remove('cd-warn','cd-danger');p.classList.add('cd-done');t.textContent='0:00';f.style.width='100%';setTimeout(hide,4000);}
+  function start(min){if(iv){clearInterval(iv);iv=null;}total=min*60;rem=total;p.classList.remove('cd-done','cd-warn','cd-danger');w.classList.remove('hiding');w.classList.add('visible');upd();
+    iv=setInterval(function(){rem--;if(rem<=0){rem=0;clearInterval(iv);iv=null;upd();done();return;}upd();
+      var pct=rem/total;if(pct<=.15){p.classList.add('cd-danger');p.classList.remove('cd-warn');}else if(pct<=.33){p.classList.add('cd-warn');p.classList.remove('cd-danger');}},1000);}
+  document.addEventListener('keydown',function(e){
+    if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA')return;
+    if(e.key>='1'&&e.key<='9'&&!e.metaKey&&!e.ctrlKey&&!e.altKey){start(parseInt(e.key));}
+  });
+ })();
+</script>
+
+<style>
+ .poll-option:hover{background:#dbeafe!important;border-color:#3b82f6!important}
+ .poll-option.voted{background:#dbeafe!important;border-color:#2563eb!important;font-weight:600}
+ .poll-option.voted::after{content:" \2713";color:#2563eb}
+ .poll-option.disabled{pointer-events:none;opacity:.6}
+ .poll-bar-wrap{display:flex;flex-direction:column;align-items:center;flex:1}
+ .poll-bar{width:60px;border-radius:6px 6px 0 0;transition:height .5s ease;min-height:4px}
+ .poll-bar-label{font-size:13px;font-weight:700;margin-top:6px}
+ .poll-bar-count{font-size:20px;font-weight:700;margin-bottom:4px}
+ .poll-vote-count{text-align:center;font-size:13px;color:#888;margin-top:10px}
+ .reset-btn{display:none}body.instructor-mode .reset-btn{display:inline-block}
+</style>
+<script src="../poll.js" data-checkin></script>
+<script>
+ (function(){
+  var SU="https://dpntbrsorgbivmntwmod.supabase.co",SK="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRwbnRicnNvcmdiaXZtbnR3bW9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4NjY5NzksImV4cCI6MjA5MTQ0Mjk3OX0.7__ja5Sq2AB__iFXhj-CKZJ0l7SjUerf8mpGQlo2bxI";
+  var VID="v_"+Math.random().toString(36).slice(2,10),voted={},CL={A:"#3b82f6",B:"#22c55e",C:"#f97316",D:"#a855f7"};
+  var localCounts={};
+  var isLocal=window.location.protocol==="file:";
+  if(window.location.search.indexOf("instructor")!==-1)document.body.classList.add("instructor-mode");
+  function sf(m,p,b){var o={method:m,headers:{"apikey":SK,"Authorization":"Bearer "+SK,"Content-Type":"application/json","Cache-Control":"no-cache, no-store","Pragma":"no-cache"}};if(b)o.body=JSON.stringify(b);return fetch(SU+"/rest/v1/"+p,o);}
+  function vote(pid,ch){if(voted[pid])return;voted[pid]=ch;var g=document.querySelector('.poll-grid[data-poll-id="'+pid+'"]');if(g)g.querySelectorAll(".poll-option").forEach(function(o){o.classList.add("disabled");if(o.dataset.choice===ch)o.classList.add("voted");});
+    if(!localCounts[pid])localCounts[pid]={};localCounts[pid][ch]=(localCounts[pid][ch]||0)+1;render(pid,localCounts[pid]);
+    if(!isLocal){sf("POST","poll_votes",(window.Poll?Poll.stamp(pid,ch):{poll_id:pid,choice:ch,voter_id:VID})).then(function(){fetchR(pid);}).catch(function(){});}}
+  function render(pid,ct){var t=0,ch=["A","B","C","D"];ch.forEach(function(k){t+=(ct[k]||0);});var c=document.querySelector('.poll-results-chart[data-poll-id="'+pid+'"]');if(c){var mx=Math.max.apply(null,ch.map(function(k){return ct[k]||0;}));if(mx===0)mx=1;var avail=Math.max(28,(c.clientHeight||parseFloat(getComputedStyle(c).height)||110)-46);var h="";ch.forEach(function(k){var n=ct[k]||0,ht=Math.max(4,(n/mx)*avail);h+='<div class="poll-bar-wrap"><div class="poll-bar-count">'+n+'</div><div class="poll-bar" style="height:'+ht+'px;background:'+CL[k]+';"></div><div class="poll-bar-label">'+k+'</div></div>';});if(t>0)h+='<div style="position:absolute;bottom:-25px;width:100%;text-align:center;font-size:12px;color:#888;">'+t+' vote'+(t!==1?"s":"")+'</div>';c.style.position="relative";if((parseFloat(getComputedStyle(c).marginBottom)||0)<28)c.style.marginBottom="28px";c.innerHTML=h;}var ce=document.querySelector('.poll-vote-count[data-poll-id="'+pid+'"]');if(ce)ce.textContent=t>0?t+" vote"+(t!==1?"s":"")+" so far":"";}
+  function fetchR(pid){if(!pid)return;if(isLocal){if(localCounts[pid])render(pid,localCounts[pid]);return;}sf("GET","poll_votes?poll_id=eq."+pid+"&select=choice"+(window.Poll?Poll.q():"")).then(function(r){return r.json();}).then(function(rows){var ct={};rows.forEach(function(r){ct[r.choice]=(ct[r.choice]||0)+1;});localCounts[pid]=ct;render(pid,ct);}).catch(function(){if(localCounts[pid])render(pid,localCounts[pid]);});}
+  window.clearPoll=function(pid){if(!confirm("Clear TODAY's votes for this poll? Earlier meetings are not touched."))return;localCounts[pid]={};render(pid,{});delete voted[pid];var g=document.querySelector('.poll-grid[data-poll-id="'+pid+'"]');if(g)g.querySelectorAll(".poll-option").forEach(function(o){o.classList.remove("disabled","voted");});if(!isLocal)sf("DELETE","poll_votes?poll_id=eq."+pid+(window.Poll?Poll.q():"")+(function(){var f=new URLSearchParams(location.search).get("sec"),h=f?f.toLowerCase():(new Date().getHours()<12?"am":"pm"),s=new Date();s.setHours(h==="am"?0:12,0,0,0);var e=new Date(s.getTime()+12*36e5);return "&created_at=gte."+encodeURIComponent(s.toISOString())+"&created_at=lt."+encodeURIComponent(e.toISOString());})());};
+  document.querySelectorAll(".poll-grid").forEach(function(g){var pid=g.dataset.pollId;if(!pid)return;g.querySelectorAll(".poll-option").forEach(function(o){o.addEventListener("click",function(){var go=function(){vote(pid,o.dataset.choice);};if(window.Poll){Poll.ready(pid,go);}else{go();}});});if(!g.parentNode.querySelector(".poll-vote-count")){var ce=document.createElement("div");ce.className="poll-vote-count";ce.dataset.pollId=pid;g.parentNode.insertBefore(ce,g.nextSibling);}fetchR(pid);if(!isLocal)setInterval(function(){if(document.hidden)return;var s=g.closest("section");if(s&&!s.classList.contains("present"))return;fetchR(pid);},5000);});
+ })();
+</script>
+<script>
+(function(){
+  var svg = document.getElementById('acmc-svg');
+  if(!svg) return;
+  var NS = 'http://www.w3.org/2000/svg';
+
+  // Cubic total cost: TC(q) = 100 + 20q - 1.5q^2 + 0.05q^3
+  //   AC(q) = TC/q          (U-shaped)
+  //   MC(q) = 20 - 3q + 0.15q^2
+  // AC is minimised where MC = AC, at q* = 18.07 (AC = MC = 14.77).
+  function TC(q){ return 100 + 20*q - 1.5*q*q + 0.05*q*q*q; }
+  function AC(q){ return TC(q)/q; }
+  function MC(q){ return 20 - 3*q + 0.15*q*q; }
+
+  var QMIN = 4, QMAX = 25, VMAX = 42;
+  var L = 52, R = 546, T = 14, B = 292;           // plot frame in viewBox units
+  function X(q){ return L + (q-QMIN)/(QMAX-QMIN)*(R-L); }
+  function Y(v){ return B - Math.max(0,Math.min(v,VMAX))/VMAX*(B-T); }
+
+  // q* where MC = AC  (solve numerically once)
+  var QSTAR = (function(){ var lo=10, hi=25;
+    for(var i=0;i<80;i++){ var m=(lo+hi)/2; if(MC(m)-AC(m) < 0) lo=m; else hi=m; }
+    return (lo+hi)/2; })();
+
+  function el(name, attrs){ var e=document.createElementNS(NS,name);
+    for(var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function path(fn, color, width){
+    var d='', n=240;
+    for(var i=0;i<=n;i++){ var q=QMIN+(QMAX-QMIN)*i/n;
+      d += (i?' L ':'M ') + X(q).toFixed(2) + ' ' + Y(fn(q)).toFixed(2); }
+    return el('path',{d:d, fill:'none', stroke:color, 'stroke-width':width,
+                      'stroke-linejoin':'round', 'stroke-linecap':'round'});
+  }
+
+  // ---------- static layer ----------
+  var g = el('g',{});
+  [0,10,20,30,40].forEach(function(v){
+    g.appendChild(el('line',{x1:L,y1:Y(v),x2:R,y2:Y(v),stroke:'#E0DCD7','stroke-width':0.8}));
+    var tx=el('text',{x:L-7,y:Y(v)+3.5,'text-anchor':'end','font-size':9,fill:'#6b6b6b'});
+    tx.textContent='$'+v; g.appendChild(tx);
+  });
+  [5,10,15,20,25].forEach(function(q){
+    var tx=el('text',{x:X(q),y:B+15,'text-anchor':'middle','font-size':9,fill:'#6b6b6b'});
+    tx.textContent=q; g.appendChild(tx);
+  });
+  g.appendChild(el('line',{x1:L,y1:T,x2:L,y2:B,stroke:'#2D2D2D','stroke-width':1.2}));
+  g.appendChild(el('line',{x1:L,y1:B,x2:R,y2:B,stroke:'#2D2D2D','stroke-width':1.2}));
+  var xl=el('text',{x:(L+R)/2,y:B+30,'text-anchor':'middle','font-size':10,fill:'#2D2D2D','font-style':'italic'});
+  xl.textContent='Quantity  q'; g.appendChild(xl);
+
+  g.appendChild(path(MC,'#C72A2A',2.4));
+  g.appendChild(path(AC,'#C47B5A',2.4));
+
+  // minimum-AC marker
+  g.appendChild(el('line',{x1:X(QSTAR),y1:Y(AC(QSTAR)),x2:X(QSTAR),y2:B,
+                           stroke:'#6B8BA4','stroke-width':1,'stroke-dasharray':'3 3',opacity:0.7}));
+  g.appendChild(el('circle',{cx:X(QSTAR),cy:Y(AC(QSTAR)),r:5,fill:'none',stroke:'#1F7A3A','stroke-width':2}));
+  var st=el('text',{x:X(QSTAR),y:Y(AC(QSTAR))-11,'text-anchor':'middle','font-size':9,
+                    fill:'#1F7A3A','font-weight':'700'});
+  st.textContent='MC = AC  (AC min)'; g.appendChild(st);
+
+  // labels on the curves
+  var la=el('text',{x:X(24.2),y:Y(AC(24.2))-8,'text-anchor':'end','font-size':11,fill:'#C47B5A','font-weight':'800'});
+  la.textContent='AC'; g.appendChild(la);
+  var lm=el('text',{x:X(23.0),y:Y(MC(23.0))-8,'text-anchor':'end','font-size':11,fill:'#C72A2A','font-weight':'800'});
+  lm.textContent='MC'; g.appendChild(lm);
+  svg.appendChild(g);
+
+  // ---------- dynamic layer ----------
+  var dyn = el('g',{});
+  var vline = el('line',{stroke:'#2D2D2D','stroke-width':1,'stroke-dasharray':'4 3',opacity:0.55});
+  var gap   = el('line',{stroke:'#4A6B85','stroke-width':7,opacity:0.30,'stroke-linecap':'round'});
+  var dAC   = el('circle',{r:5.5,fill:'#C47B5A',stroke:'#fff','stroke-width':1.6});
+  var dMC   = el('circle',{r:5.5,fill:'#C72A2A',stroke:'#fff','stroke-width':1.6});
+  var gtxt  = el('text',{'text-anchor':'middle','font-size':9.5,fill:'#4A6B85','font-weight':'800'});
+  [vline,gap,dAC,dMC,gtxt].forEach(function(n){ dyn.appendChild(n); });
+  svg.appendChild(dyn);
+
+  var slider = document.getElementById('acmc-q');
+  var oQ = document.getElementById('acmc-qval'), oAC = document.getElementById('acmc-ac');
+  var oMC = document.getElementById('acmc-mc'), oGap = document.getElementById('acmc-gap');
+  var msg = document.getElementById('acmc-msg');
+
+  function render(){
+    var q = parseFloat(slider.value);
+    // Snap onto the exact crossing. q* = 18.0644 is not a multiple of the slider
+    // step, so without this the marker can only straddle it (gap +0.16 or -0.09)
+    // and the readout would contradict the "MC = AC" message.
+    if(Math.abs(q - QSTAR) <= 0.06) q = QSTAR;
+    var a = AC(q), m = MC(q), d = a - m;
+    var xq = X(q), ya = Y(a), ym = Y(m);
+    vline.setAttribute('x1',xq); vline.setAttribute('x2',xq);
+    vline.setAttribute('y1',T);  vline.setAttribute('y2',B);
+    gap.setAttribute('x1',xq); gap.setAttribute('x2',xq);
+    gap.setAttribute('y1',ya); gap.setAttribute('y2',ym);
+    dAC.setAttribute('cx',xq); dAC.setAttribute('cy',ya);
+    dMC.setAttribute('cx',xq); dMC.setAttribute('cy',ym);
+    gtxt.setAttribute('x', xq + (q > 21 ? -26 : 26));
+    gtxt.setAttribute('y', (ya+ym)/2 + 3);
+    gtxt.textContent = (Math.abs(d) < 0.005 ? '' : 'gap ' + d.toFixed(2));
+
+    oQ.textContent  = q.toFixed(2);
+    oAC.textContent = '$' + a.toFixed(2);
+    oMC.textContent = '$' + m.toFixed(2);
+    oGap.textContent= (Math.abs(d) < 0.005 ? '' : (d > 0 ? '+' : '\u2212')) + '$' + Math.abs(d).toFixed(2);
+
+    if(Math.abs(d) < 0.005){
+      msg.style.color = '#1F7A3A';
+      msg.innerHTML = 'MC = AC \u2192 AC is flat &mdash; this is <strong>AC\u2019s minimum</strong>.';
+    } else if(d > 0){
+      msg.style.color = '#C47B5A';
+      msg.innerHTML = 'MC &lt; AC \u2192 the next unit costs less than the running average, so <strong>AC is falling</strong>.';
+    } else {
+      msg.style.color = '#C72A2A';
+      msg.innerHTML = 'MC &gt; AC \u2192 the next unit costs more than the running average, so <strong>AC is rising</strong>.';
+    }
+  }
+  slider.addEventListener('input', render);
+  render();
+})();
+</script>
+
+<script>
+(function(){
+  document.addEventListener('keydown', function(e){
+    if(typeof Reveal==='undefined') return;
+    if(!e.ctrlKey || e.metaKey || e.altKey) return;
+    var tag=((e.target&&e.target.tagName)||'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||tag==='select') return;
+    if(e.code==='KeyH' || e.keyCode===72){ Reveal.prev();  e.preventDefault(); }
+    else if(e.code==='KeyL' || e.keyCode===76){ Reveal.next(); e.preventDefault(); }
+  }, true);
+})();
+</script>
+
+<style>
+ #lb-ov{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.92);display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:2vh 2vw;}
+ #lb-ov.open{display:flex;}
+ #lb-ov img{max-width:96vw;max-height:92vh;background:#fff;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,0.6);}
+ #lb-hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;color:rgba(255,255,255,0.65);font-size:13px;letter-spacing:0.04em;}
+ #lb-btn{position:fixed;z-index:9999;display:none;padding:5px 11px;border:0;border-radius:6px;background:rgba(31,41,55,0.85);color:#fff;font:600 13px/1.2 "Source Sans 3",system-ui,sans-serif;cursor:zoom-in;box-shadow:0 2px 8px rgba(0,0,0,.25);}
+ #lb-btn:hover{background:rgba(37,99,235,0.95);}
+ #lb-btn.on{display:block;}
+</style>
+<div id="lb-ov"><img id="lb-img" alt="Enlarged image"><div id="lb-hint">Click anywhere (or press Esc) to close</div></div>
+<button id="lb-btn" type="button" aria-label="Enlarge image">&#128269; Enlarge</button>
+<script>
+(function(){
+  if(/[?&](receiver|print-pdf|export)/.test(location.search)) return;   // speaker-view previews, PDF export
+  var ov=document.getElementById('lb-ov'), im=document.getElementById('lb-img'), btn=document.getElementById('lb-btn');
+  if(!ov||!btn) return;
+  var cur=null, hideT=null, idleT=null;
+  function skip(z){ return z.closest('#title,.yt-facade,.poll-option,a,button,[data-no-zoom]'); }
+  function hide(){ clearTimeout(hideT); clearTimeout(idleT); btn.classList.remove('on'); cur=null; }
+  function open(z){ im.src=z.currentSrc||z.src; im.alt=z.alt||'Enlarged image'; ov.classList.add('open'); hide(); }
+  function close(){ ov.classList.remove('open'); }
+  function shown(z){                           // the visible picture, not the box: object-fit:contain letterboxes it
+    var b=z.getBoundingClientRect(), fit=getComputedStyle(z).objectFit, nw=z.naturalWidth, nh=z.naturalHeight;
+    if(!(fit==='contain'||fit==='scale-down')||!nw||!nh||!b.width||!b.height) return b;
+    var s=Math.min(b.width/nw,b.height/nh); if(fit==='scale-down') s=Math.min(s,1);
+    var w=nw*s, hh=nh*s;
+    return {left:b.left+(b.width-w)/2, top:b.top+(b.height-hh)/2, right:b.left+(b.width+w)/2, width:w, height:hh};
+  }
+  function show(z){
+    if(ov.classList.contains('open')) return;
+    var r=shown(z);
+    if(r.width<120||r.height<80) return;       // icons and emoji are not worth enlarging
+    clearTimeout(hideT); clearTimeout(idleT); cur=z;
+    btn.classList.add('on');
+    btn.style.top=Math.max(4,r.top+6)+'px';
+    btn.style.left=Math.max(4,r.right-btn.offsetWidth-6)+'px';
+    idleT=setTimeout(hide,2500);               // a resting pointer does not leave a button on the projector
+  }
+  document.querySelectorAll('.reveal .slides section img').forEach(function(z){
+    if(skip(z)) return;
+    z.addEventListener('mouseenter',function(){ show(z); });
+    z.addEventListener('mousemove',function(){ if(cur!==z||!btn.classList.contains('on')) show(z); else { clearTimeout(idleT); idleT=setTimeout(hide,2500); } });
+    z.addEventListener('mouseleave',function(){ hideT=setTimeout(hide,400); });
+    z.addEventListener('dblclick',function(e){ e.preventDefault(); e.stopPropagation(); open(z); });
+  });
+  btn.addEventListener('mouseenter',function(){ clearTimeout(hideT); clearTimeout(idleT); });
+  btn.addEventListener('mouseleave',function(){ hideT=setTimeout(hide,400); });
+  btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); if(cur) open(cur); });
+  ov.addEventListener('click', close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&ov.classList.contains('open')){ close(); e.stopPropagation(); } },true);
+  if(window.Reveal&&Reveal.on){ Reveal.on('slidechanged',function(){ hide(); close(); }); Reveal.on('fragmentshown',hide); Reveal.on('fragmenthidden',hide); }
+  window.addEventListener('resize',hide);
+})();
+</script>
+
+<script>
+(function () {
+  // 29 Sep 2026, Ryan: reveal's "?" panel only knew reveal's own keys. Every
+  // key the decks add (pen, timers, poll, speaker-view relays) is registered
+  // here so the panel is the one place to look. Rows depend on the window: the
+  // projector and speaker view get the instructor keys; a student's copy gets
+  // only what works for a student. Rows for features a deck lacks are skipped.
+  var q = location.search;
+  var receiver = /[?&]receiver(&|$)/.test(q), current = receiver && /postMessageEvents=true/.test(q);
+  var projector = /[?&]presenter(&|=|$)/.test(q) && !receiver;
+  if (receiver && !current) return;                         // the Upcoming pane is view-only
+  var inst = projector || current || /[?&]instructor(&|=|$)/.test(q);
+  // twice as many rows as reveal's own list: wider and tighter so it fits one screen
+  var css = document.createElement('style');
+  var H = '.reveal .overlay.overlay-help .viewport .viewport-inner';
+  css.textContent = H + '{width:min(1000px,94vw)!important;max-width:none!important;}' +
+    H + ' table{width:100%!important;}' +
+    H + ' table th,' + H + ' table td{padding:4px 12px!important;font-size:13px!important;line-height:1.3!important;}' +
+    H + ' table td:last-child{text-align:left!important;}' +
+    H + ' table th:first-child,' + H + ' table td:first-child{width:24%!important;}' +
+    H + ' .title{margin:0!important;}' + H + ' br{display:none;}' +
+    '.reveal .overlay.overlay-help .viewport{padding-top:0!important;}' + H + '{padding-top:18px!important;}';
+  document.head.appendChild(css);
+  function go() {
+    if (!Reveal.registerKeyboardShortcut) return;
+    var K = function (k, d) { Reveal.registerKeyboardShortcut(k, d); };
+    var hasTimer = !!document.getElementById('cd-wrap');
+    var hasPoll = !!document.querySelector('.poll-grid, [data-poll-voting]');
+    if (inst) {
+      K('F', 'Fullscreen &mdash; pressed in speaker view, it full-screens the <b>projector</b>');
+      K('ESC, O', 'Slide overview &mdash; from speaker view, on <b>both</b> screens (Enter or a click picks a slide)');
+      K('M', 'Move keyboard focus between the projector and speaker view (Cmd-` brings a window forward)');
+      if (hasTimer) K('1 &ndash; 9', 'Countdown timer for that many minutes (same number again hides it); starts on both screens');
+      if (hasPoll) K('T', 'Poll slide: open / close voting. In speaker view, clicking an option votes on the projector');
+    }
+    K('D', 'Pen on / off (Esc also leaves it)');
+    K('Pen: F L A R S Y', 'Free draw &middot; line &middot; arrow &middot; box &middot; shade &middot; triangle');
+    K('Pen: G N H E', 'Axis guides &middot; curve label &middot; shifted copy &middot; eraser');
+    K('Pen: [ ] Z X C P', 'Thinner &middot; thicker &middot; undo &middot; redo &middot; clear slide &middot; save as PNG');
+    K('?', 'This list');
+    // S is registered by reveal's notes plugin as a key BINDING ("Speaker notes
+    // view"), which the panel lists after these rows; a second S row would be a
+    // duplicate. Its description is not reachable through the API, so the row is
+    // amended when the panel is drawn.
+    if (inst) {
+      var wrap = document.querySelector('.reveal');
+      if (wrap && window.MutationObserver) new MutationObserver(function () {
+        var o = wrap.querySelector('.overlay-help');
+        if (!o || o.__tiS) return; o.__tiS = 1;
+        [].forEach.call(o.querySelectorAll('td'), function (td) {
+          if (td.textContent === 'Speaker notes view' && td.parentNode) td.parentNode.remove();   // v3: Ryan does not want the S row
+        });
+      }).observe(wrap, { childList: true });
+    }
+  }
+  if (window.Reveal && Reveal.isReady && Reveal.isReady()) go();
+  else if (window.Reveal && Reveal.on) Reveal.on('ready', go);
+})();
+</script>
+<script>
+(function () {
+  // public controls, cut from the presenter gate (v32) by strip_notes.py:
+  // what a student's copy of the deck always had (pen, full screen, home link). No speaker view in this build.
+  var current = false;
+  // ---- annotation: temporary marks on the slide -------------------------
+  // A whiteboard, not a document. Strokes live in memory only, keyed by
+  // slide, and are gone when the deck is closed -- asked for explicitly, so
+  // there is no storage anywhere in here.
+  //
+  // Points are kept in SLIDE units, the same 1280x720 space the laser dot
+  // uses. Canvas pixels would be wrong the moment the window is resized or
+  // the deck is thrown at a projector with a different aspect: the marks
+  // have to sit on the WORDS they were drawn on.
+  //
+  // The shape set is chosen for an economics board, not for drawing in
+  // general: a straight LINE for a budget line or a tangent, an ARROW for
+  // "demand shifts right", a RECT and a translucent SHADE for tax revenue and
+  // surplus boxes, a right TRIANGLE for deadweight loss, and GUIDES -- the
+  // dashed pair dropped from a point to the two axes, which is the single
+  // most-drawn mark in a micro lecture.
+  var Ink = (function () {
+    var PENS = [
+      { n: 'Red',    c: '#e11d48' },
+      { n: 'Blue',   c: '#2563eb' },
+      { n: 'Green',  c: '#059669' },
+      { n: 'Orange', c: '#ea580c' },
+      { n: 'Black',  c: '#111827' },
+      { n: 'Highlighter', c: 'rgba(250,204,21,.45)', hi: true }
+    ];
+    var SIZES = [2, 4, 8];            // thin / medium / thick, in slide units
+    var TOOLS = [
+      { k: 'free',  i: 'fa-pencil',           t: 'Freehand (f)' },
+      { k: 'line',  i: 'fa-slash',            t: 'Straight line (l)' },
+      { k: 'arrow', i: 'fa-arrow-right-long', t: 'Arrow — a shift (a)' },
+      { k: 'rect',  i: 'fa-square',           t: 'Rectangle (r)' },
+      { k: 'shade', i: 'fa-fill-drip',        t: 'Shaded area — revenue, surplus (s)' },
+      { k: 'tri',   i: 'fa-play',             t: 'Right triangle — deadweight loss (y)' },
+      { k: 'guide', i: 'fa-crosshairs',       t: 'Dashed guides to the axes (g)' },
+      { k: 'label', i: 'fa-font',             t: 'Curve label \u2014 D, S, MC, D\u2032 (n)' },
+      { k: 'ghost', i: 'fa-clone',            t: 'Shifted ghost of a curve \u2014 drag it across (h)' }
+    ];
+    var cv, ctx, active = false, erasing = false, pi = 0, si = 1, tool = 'free';
+    var ops = {}, undone = {}, cur = null, rcur = null, relay = null, bar = null, btn = null;
+
+    function skey() { var i = Reveal.getIndices(); return i.h + '.' + (i.v || 0); }
+    function box() { var s = document.querySelector('.reveal .slides'); return s ? s.getBoundingClientRect() : null; }
+    function width() { return PENS[pi].hi ? 24 : SIZES[si]; }
+
+    function ensure() {
+      if (cv) return;
+      cv = document.createElement('canvas');
+      cv.id = 'ti-ink';
+      cv.style.cssText = 'position:fixed;z-index:9990;pointer-events:none;touch-action:none';
+      document.body.appendChild(cv);
+      cv.addEventListener('pointerdown', down);
+      cv.addEventListener('pointermove', move);
+      window.addEventListener('pointerup', up);
+      window.addEventListener('pointercancel', up);
+      fit();
+    }
+    function fit() {
+      var r = box(); if (!r || !cv) return;
+      var dpr = window.devicePixelRatio || 1;
+      cv.style.left = r.left + 'px'; cv.style.top = r.top + 'px';
+      cv.style.width = r.width + 'px'; cv.style.height = r.height + 'px';
+      cv.width = Math.max(1, Math.round(r.width * dpr));
+      cv.height = Math.max(1, Math.round(r.height * dpr));
+      ctx = cv.getContext('2d');
+      render();
+    }
+    // Live strokes are DERIVED by replaying this slide's op log, so undo and
+    // redo are a cursor into that log and never have to reverse a partially
+    // erased stroke by hand.
+    function live() {
+      var list = [], o = ops[skey()] || [];
+      o.forEach(function (op) {
+        if (op.t === 'add') list.push(op.s);
+        else if (op.t === 'del' && op.ids) list = list.filter(function (s) { return op.ids.indexOf(s.id) < 0; });
+        else if (op.t === 'del') op.ss.forEach(function (s) {
+          var i = list.indexOf(s); if (i >= 0) list.splice(i, 1);
+        });
+      });
+      return list;
+    }
+    // One description of every shape, used for BOTH drawing and erasing, so
+    // the two can never disagree about where a mark is.
+    function paths(s) {
+      var p = s.pts, a = p[0], b = p[p.length - 1];
+      if (s.k === 'free' || !s.k) return [p];
+      if (s.k === 'line' || s.k === 'arrow') return [[a, b]];
+      if (s.k === 'rect' || s.k === 'shade')
+        return [[a, { x: b.x, y: a.y }, b, { x: a.x, y: b.y }, a]];
+      if (s.k === 'tri') return [[a, b, { x: b.x, y: a.y }, a]];
+      if (s.k === 'guide') return [[a, { x: b.x, y: a.y }], [a, { x: a.x, y: b.y }]];
+      if (s.k === 'text') return [];
+      return [p];
+    }
+    function render() {
+      if (!cv || !ctx) return;
+      var r = box(); if (!r) return;
+      var dpr = window.devicePixelRatio || 1, k = Reveal.getScale() * dpr;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      ctx.setTransform(k, 0, 0, k, 0, 0);
+      ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      var all = live(); if (rcur) all = all.concat([rcur]); if (cur) all = all.concat([cur]);
+      all.forEach(function (s) {
+        if (!s.pts.length) return;
+        ctx.save();
+        if (s.k === 'text') {
+          ctx.globalAlpha = s.ghost ? 0.6 : 1;
+          ctx.fillStyle = s.c;
+          // italic serif, because that is how a curve is labelled on a board
+          ctx.font = 'italic 700 ' + (s.size || 22) + 'px Georgia,"Times New Roman",serif';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(s.txt || '', s.pts[0].x, s.pts[0].y);
+          ctx.restore(); return;
+        }
+        ctx.strokeStyle = s.c; ctx.lineWidth = s.w;
+        if (s.ghost) { ctx.globalAlpha = 0.6; ctx.setLineDash([9, 7]); }
+        else ctx.setLineDash(s.k === 'guide' ? [7, 6] : []);
+        if (s.k === 'shade') {
+          ctx.save(); ctx.globalAlpha = 0.22; ctx.fillStyle = s.c;
+          var q = s.pts[0], z = s.pts[s.pts.length - 1];
+          ctx.fillRect(Math.min(q.x, z.x), Math.min(q.y, z.y), Math.abs(z.x - q.x), Math.abs(z.y - q.y));
+          ctx.restore();
+        }
+        paths(s).forEach(function (seg) {
+          if (seg.length < 1) return;
+          ctx.beginPath(); ctx.moveTo(seg[0].x, seg[0].y);
+          for (var i = 1; i < seg.length; i++) ctx.lineTo(seg[i].x, seg[i].y);
+          if (seg.length === 1) ctx.lineTo(seg[0].x + 0.01, seg[0].y + 0.01);
+          ctx.stroke();
+        });
+        if (s.k === 'arrow') {
+          var a = s.pts[0], b = s.pts[s.pts.length - 1];
+          var ang = Math.atan2(b.y - a.y, b.x - a.x), L = 9 + s.w * 2.2;
+          ctx.beginPath();
+          ctx.moveTo(b.x, b.y);
+          ctx.lineTo(b.x - L * Math.cos(ang - 0.42), b.y - L * Math.sin(ang - 0.42));
+          ctx.moveTo(b.x, b.y);
+          ctx.lineTo(b.x - L * Math.cos(ang + 0.42), b.y - L * Math.sin(ang + 0.42));
+          ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        ctx.restore();
+      });
+    }
+    function at(ev) {
+      var r = box(), k = Reveal.getScale() || 1;
+      return { x: (ev.clientX - r.left) / k, y: (ev.clientY - r.top) / k };
+    }
+    function push(op) {
+      if (op.t === 'add' && op.s && !op.s.id) op.s.id = Math.random().toString(36).slice(2, 10);
+      var k = skey(); (ops[k] = ops[k] || []).push(op); undone[k] = [];
+    }
+    // v25: the WHOLE log of one slide, so the other window can replace its own -- the two
+    // can then never disagree about which stroke an undo or an erase meant
+    function snap() {
+      var k = skey();
+      send({ k: 'snap', key: k, ops: JSON.parse(JSON.stringify(ops[k] || [])), undone: JSON.parse(JSON.stringify(undone[k] || [])) });
+    }
+    function snapAll() {
+      Object.keys(ops).forEach(function (k) {
+        if ((ops[k] || []).length || (undone[k] || []).length)
+          send({ k: 'snap', key: k, ops: JSON.parse(JSON.stringify(ops[k] || [])), undone: JSON.parse(JSON.stringify(undone[k] || [])) });
+      });
+    }
+    function send(m) { if (relay) relay(m); }
+    function sendMode() { send({ k: 'mode', on: active, pen: pi, size: si, tool: tool, erasing: erasing }); }
+
+    // erase whole strokes, not pixels: one op to undo, and it never leaves
+    // half a rubbed-out line behind
+    function eraseAt(p) {
+      var hit = [], R = 14;
+      live().forEach(function (s) {
+        if (s.k === 'text') {
+          var half = (s.size || 22) * 0.6, wide = (s.txt || '').length * (s.size || 22) * 0.34;
+          if (p.x > s.pts[0].x - 8 && p.x < s.pts[0].x + wide + 8 &&
+              p.y > s.pts[0].y - half && p.y < s.pts[0].y + half) hit.push(s);
+          return;
+        }
+        var segs = paths(s), i, j, pts;
+        for (i = 0; i < segs.length; i++) {
+          pts = segs[i];
+          for (j = 0; j < pts.length; j++) {
+            var dx = pts[j].x - p.x, dy = pts[j].y - p.y;
+            if (dx * dx + dy * dy < (R + s.w) * (R + s.w)) { hit.push(s); return; }
+          }
+          // a long straight edge has few vertices: walk it
+          for (j = 1; j < pts.length; j++) {
+            var A = pts[j - 1], B = pts[j], L = Math.hypot(B.x - A.x, B.y - A.y);
+            if (L < 1) continue;
+            var t = ((p.x - A.x) * (B.x - A.x) + (p.y - A.y) * (B.y - A.y)) / (L * L);
+            if (t < 0 || t > 1) continue;
+            var cx = A.x + t * (B.x - A.x), cy = A.y + t * (B.y - A.y);
+            if (Math.hypot(p.x - cx, p.y - cy) < R + s.w) { hit.push(s); return; }
+          }
+        }
+      });
+      if (hit.length) { push({ t: 'del', ids: hit.map(function (s) { return s.id; }) }); render(); paintBar(); return true; }
+    }
+    // nearest live stroke to a point, by the same segment walk the eraser uses
+    function nearest(p) {
+      var best = null, bd = 1e9;
+      live().forEach(function (s) {
+        paths(s).forEach(function (pts) {
+          for (var j = 1; j < pts.length; j++) {
+            var A = pts[j - 1], B = pts[j], L = Math.hypot(B.x - A.x, B.y - A.y);
+            var cx, cy, tt;
+            if (L < 1) { cx = A.x; cy = A.y; }
+            else {
+              tt = Math.max(0, Math.min(1, ((p.x - A.x) * (B.x - A.x) + (p.y - A.y) * (B.y - A.y)) / (L * L)));
+              cx = A.x + tt * (B.x - A.x); cy = A.y + tt * (B.y - A.y);
+            }
+            var d = Math.hypot(p.x - cx, p.y - cy);
+            if (d < bd) { bd = d; best = s; }
+          }
+        });
+      });
+      return bd < 40 ? best : null;
+    }
+    // A label is typed, not drawn, so it gets a real input at the click point
+    // rather than a prompt() -- a modal dialog in front of a projected slide is
+    // worse than the thing it is trying to collect.
+    function labelAt(p, ev) {
+      var r = box(), k = Reveal.getScale() || 1, size = 16 + si * 6;
+      var inp = document.createElement('input');
+      inp.type = 'text'; inp.placeholder = 'D\u2032';
+      inp.style.cssText = 'position:fixed;z-index:10004;left:' + (r.left + p.x * k - 6) + 'px;top:' +
+        (r.top + p.y * k - size * k * 0.75) + 'px;width:130px;font:italic 700 ' + Math.round(size * k) +
+        'px Georgia,serif;color:' + PENS[pi].c + ';background:rgba(255,255,255,.92);border:2px solid ' +
+        PENS[pi].c + ';border-radius:6px;padding:1px 5px;outline:none';
+      document.body.appendChild(inp);
+      // v27: the box grows with the text. At 130px fixed, a large italic label scrolled its
+      // start out of sight after four characters and Ryan could not see what he typed.
+      var meas = document.createElement('canvas').getContext('2d');
+      meas.font = 'italic 700 ' + Math.round(size * k) + 'px Georgia,serif';
+      var grow = function () {
+        var w = meas.measureText(inp.value || inp.placeholder).width;
+        inp.style.width = Math.max(60, Math.ceil(w + size * k * 0.9 + 14)) + 'px';
+      };
+      inp.addEventListener('input', grow); grow();
+      inp.focus();
+      var done = function (commit) {
+        var txt = inp.value.trim();
+        inp.remove();
+        if (!commit || !txt) return;
+        var s = { k: 'text', c: PENS[pi].c, w: SIZES[si], size: size, txt: txt, pts: [p] };
+        push({ t: 'add', s: s }); snap();
+        render(); paintBar();
+      };
+      inp.addEventListener('keydown', function (e) {
+        e.stopPropagation();                       // Reveal and Ink both listen on document
+        if (e.key === 'Enter') { e.preventDefault(); done(true); }
+        if (e.key === 'Escape') { e.preventDefault(); done(false); }
+      });
+      inp.addEventListener('blur', function () { done(true); });
+    }
+
+    function down(ev) {
+      if (!active) return;
+      ev.preventDefault(); ev.stopPropagation();
+      var p = at(ev);
+      if (erasing) { if (eraseAt(p)) snap(); return; }
+      if (tool === 'label') { labelAt(p, ev); return; }
+      if (tool === 'ghost') {
+        // copy the curve you pressed on, then drag the copy to where it shifted
+        var src = nearest(p);
+        if (!src) return;
+        var base = src.pts.map(function (q) { return { x: q.x, y: q.y }; });
+        cur = { k: src.k, c: src.c, w: src.w, size: src.size, txt: src.txt,
+                ghost: true, base: base, from: p, pts: base };
+        render(); return;
+      }
+      cur = { c: PENS[pi].c, w: width(), k: tool, pts: [p, p] };
+      send({ k: 'down', x: p.x, y: p.y, c: cur.c, w: cur.w, tool: tool });
+      render();
+    }
+    function move(ev) {
+      if (!active) return;
+      var p = at(ev);
+      if (erasing) {
+        if (ev.buttons && eraseAt(p)) snap();
+        return;
+      }
+      if (!cur) return;
+      ev.preventDefault();
+      if (cur.ghost) {
+        var dx = p.x - cur.from.x, dy = p.y - cur.from.y;
+        cur.pts = cur.base.map(function (q) { return { x: q.x + dx, y: q.y + dy }; });
+        render(); return;                          // relayed whole, on release
+      }
+      if (cur.k === 'free') cur.pts.push(p); else cur.pts[1] = p;
+      send({ k: 'move', x: p.x, y: p.y }); render();
+    }
+    function up() {
+      if (!cur) return;
+      // a shape needs two distinct corners; a tap is not a rectangle
+      var a = cur.pts[0], b = cur.pts[cur.pts.length - 1];
+      var ok = cur.ghost ? Math.hypot(b.x - a.x, b.y - a.y) >= 0
+             : cur.k === 'free' ? cur.pts.length > 1
+             : Math.hypot(b.x - a.x, b.y - a.y) > 4;
+      if (cur.ghost) {
+        var moved = cur.pts.length && cur.base.length &&
+                    Math.hypot(cur.pts[0].x - cur.base[0].x, cur.pts[0].y - cur.base[0].y) > 4;
+        if (moved) {
+          var g = { k: cur.k, c: cur.c, w: cur.w, size: cur.size, txt: cur.txt, ghost: true, pts: cur.pts };
+          push({ t: 'add', s: g }); snap();
+        }
+        cur = null; render(); paintBar(); return;
+      }
+      if (ok) { push({ t: 'add', s: cur }); cur = null; snap(); }
+      else { cur = null; send({ k: 'cancel' }); }
+      render(); paintBar();
+    }
+    // the projected window rebuilds the same stroke from the relayed points
+    function apply(m) {
+      if (!m) return;
+      ensure();
+      // v25: the other window's stroke in progress lives in rcur, never in cur, so a stroke
+      // drawn on each screen at once cannot merge into one
+      if (m.k === 'down') { rcur = { c: m.c, w: m.w, k: m.tool || 'free', pts: [{ x: m.x, y: m.y }, { x: m.x, y: m.y }] }; render(); return; }
+      if (m.k === 'move') { if (rcur) { if (rcur.k === 'free') rcur.pts.push({ x: m.x, y: m.y }); else rcur.pts[1] = { x: m.x, y: m.y }; render(); } return; }
+      if (m.k === 'cancel') { rcur = null; render(); return; }
+      if (m.k === 'snap') {
+        ops[m.key] = m.ops || []; undone[m.key] = m.undone || []; rcur = null;
+        render(); paintBar(); return;
+      }
+      if (m.k === 'req')  { snapAll(); sendMode(); return; }
+      // a window still on v24 or older sends these; keep them working during a mixed reload
+      if (m.k === 'up')   { if (rcur) push({ t: 'add', s: rcur }); rcur = null; render(); return; }
+      if (m.k === 'full') { if (m.s) { push({ t: 'add', s: m.s }); render(); } return; }
+      if (m.k === 'erase'){ eraseAt({ x: m.x, y: m.y }); return; }
+      if (m.k === 'undo') { undo(true); return; }
+      if (m.k === 'redo') { redo(true); return; }
+      if (m.k === 'clear'){ clear(true); return; }
+      if (m.k === 'mode') {
+        // v28: take the other window's pen setting (a v27 window sends none, so keep ours)
+        if (PENS[m.pen]) pi = m.pen;
+        if (SIZES[m.size] != null) si = m.size;
+        if (TOOLS.some(function (t) { return t.k === m.tool; })) tool = m.tool;
+        if (typeof m.erasing === 'boolean') erasing = m.erasing;
+        setActive(m.on, true); return;
+      }
+    }
+    function undo(q) {
+      var k = skey(), o = ops[k] || [];
+      if (!o.length) return;
+      (undone[k] = undone[k] || []).push(o.pop());
+      render(); paintBar(); if (!q) snap();
+    }
+    function redo(q) {
+      var k = skey(), u = undone[k] || [];
+      if (!u.length) return;
+      (ops[k] = ops[k] || []).push(u.pop());
+      render(); paintBar(); if (!q) snap();
+    }
+    function clear(q) {
+      var k = skey();
+      if (!(ops[k] || []).length) return;
+      undone[k] = (undone[k] || []).concat(ops[k]); ops[k] = [];
+      render(); paintBar(); if (!q) snap();
+    }
+    function setActive(v, q) {
+      active = !!v; ensure();
+      cv.style.pointerEvents = active ? 'auto' : 'none';
+      cv.style.cursor = active ? (erasing ? 'cell' : 'crosshair') : '';
+      if (bar) bar.style.display = active ? 'flex' : 'none';
+      if (btn) btn.style.opacity = active ? '1' : (current ? '.55' : '.18');
+      // v28: the pen setting travels with it, so both toolbars always show the same pick
+      paintBar(); if (!q) sendMode();
+    }
+
+    /* ---------- save a picture of the board ---------- */
+    // The slide is DOM, not a canvas, so the page cannot screenshot itself
+    // without help. html2canvas is fetched only when this is first pressed --
+    // no cost to a lecture that never uses it -- and if the CDN is unreachable
+    // the ink alone is still saved rather than nothing.
+    function stamp() {
+      var m = location.pathname.match(/\/([^\/]+)\/[^\/]*$/);
+      var n = document.querySelector('.reveal .slide-number');
+      return (m ? m[1] : 'slide') + '-' + (n ? n.textContent.replace(/\s+/g, '') : skey());
+    }
+    function download(blob) {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = stamp() + '.png';
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    }
+    function inkOnly() {
+      var out = document.createElement('canvas');
+      out.width = cv.width; out.height = cv.height;
+      var c = out.getContext('2d');
+      c.fillStyle = '#fff'; c.fillRect(0, 0, out.width, out.height);
+      c.drawImage(cv, 0, 0);
+      out.toBlob(download);
+    }
+    function savePng() {
+      var reveal = document.querySelector('.reveal');
+      var go = function () {
+        window.html2canvas(reveal, { backgroundColor: '#ffffff', scale: 2, logging: false })
+          .then(function (base) {
+            var out = document.createElement('canvas');
+            out.width = base.width; out.height = base.height;
+            var c = out.getContext('2d');
+            c.drawImage(base, 0, 0);
+            var rr = reveal.getBoundingClientRect(), cr = cv.getBoundingClientRect();
+            var k = base.width / rr.width;
+            c.drawImage(cv, (cr.left - rr.left) * k, (cr.top - rr.top) * k, cr.width * k, cr.height * k);
+            out.toBlob(download);
+          })
+          .catch(inkOnly);
+      };
+      if (window.html2canvas) { go(); return; }
+      var s = document.createElement('script');
+      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+      s.onload = go; s.onerror = inkOnly;
+      document.head.appendChild(s);
+    }
+
+    /* ---------- toolbar ---------- */
+    function paintBar() {
+      if (!bar) return;
+      [].forEach.call(bar.querySelectorAll('[data-pen]'), function (b) {
+        b.style.outline = (!erasing && +b.getAttribute('data-pen') === pi) ? '2px solid #111827' : '2px solid transparent';
+      });
+      [].forEach.call(bar.querySelectorAll('[data-size]'), function (b) {
+        var on = +b.getAttribute('data-size') === si;
+        b.style.background = on ? '#111827' : '#e5e7eb';
+        b.firstChild.style.background = on ? '#fff' : '#374151';
+      });
+      [].forEach.call(bar.querySelectorAll('[data-tool]'), function (b) {
+        var on = !erasing && b.getAttribute('data-tool') === tool;
+        b.style.background = on ? '#111827' : '#e5e7eb';
+        b.style.color = on ? '#fff' : '#374151';
+      });
+      var er = bar.querySelector('[data-a="erase"]');
+      if (er) { er.style.background = erasing ? '#111827' : '#e5e7eb'; er.style.color = erasing ? '#fff' : '#374151'; }
+      var k = skey();
+      var u = bar.querySelector('[data-a="undo"]'), rd = bar.querySelector('[data-a="redo"]'),
+          cl = bar.querySelector('[data-a="clear"]'), sv = bar.querySelector('[data-a="save"]');
+      if (u)  u.disabled  = !(ops[k] || []).length;
+      if (rd) rd.disabled = !(undone[k] || []).length;
+      if (cl) cl.disabled = !(ops[k] || []).length;
+      if (sv) sv.disabled = false;
+    }
+    function mount() {
+      if (bar) return;
+      btn = document.createElement('button');
+      btn.id = 'ti-pen'; btn.type = 'button'; btn.title = 'Draw on the slide (d)';
+      btn.innerHTML = '<i class="fa-solid fa-pen"></i>';
+      var rest = current ? '.55' : '.18';
+      btn.style.cssText = 'position:fixed;left:' + (current ? 14 : 94) + 'px;bottom:12px;' +
+        'z-index:10001;width:34px;height:34px;' +
+        'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+        'background:rgba(255,255,255,.9);color:#6b8ba4;border:1px solid #e5e7eb;cursor:pointer;' +
+        'font-size:14px;padding:0;opacity:' + rest + ';transition:opacity .2s';
+      btn.addEventListener('mouseenter', function () { btn.style.opacity = '1'; });
+      btn.addEventListener('mouseleave', function () { if (!active) btn.style.opacity = rest; });
+      btn.addEventListener('click', function (e) { e.preventDefault(); setActive(!active); });
+      document.body.appendChild(btn);
+
+      bar = document.createElement('div');
+      bar.id = 'ti-ink-bar';
+      bar.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:10px;z-index:10003;' +
+        'display:none;gap:6px;align-items:center;padding:7px 10px;border-radius:11px;' +
+        'background:rgba(255,255,255,.97);box-shadow:0 2px 12px rgba(0,0,0,.22);' +
+        'font:600 12px system-ui,sans-serif;max-width:96vw;flex-wrap:wrap;justify-content:center';
+      var sep = '<span style="width:1px;height:20px;background:#e5e7eb"></span>';
+      var btnCss = 'border:0;border-radius:6px;padding:5px 8px;cursor:pointer;background:#e5e7eb;color:#374151;font:inherit';
+      var html = '';
+      PENS.forEach(function (p, i) {
+        html += '<button data-pen="' + i + '" type="button" title="' + p.n + '" style="width:22px;height:22px;' +
+                'border-radius:50%;border:0;cursor:pointer;padding:0;background:' + p.c + ';' +
+                'outline:2px solid transparent;outline-offset:2px"></button>';
+      });
+      html += sep;
+      SIZES.forEach(function (w, i) {
+        var d = 4 + i * 4;
+        html += '<button data-size="' + i + '" type="button" title="Tip ' + w + '" style="width:26px;height:22px;' +
+                'border:0;border-radius:6px;cursor:pointer;background:#e5e7eb;display:inline-flex;' +
+                'align-items:center;justify-content:center;padding:0">' +
+                '<span style="display:block;width:' + d + 'px;height:' + d + 'px;border-radius:50%;background:#374151"></span></button>';
+      });
+      html += sep;
+      TOOLS.forEach(function (t) {
+        html += '<button data-tool="' + t.k + '" type="button" title="' + t.t + '" style="' + btnCss + '">' +
+                '<i class="fa-solid ' + t.i + '"></i></button>';
+      });
+      html += sep +
+        '<button data-a="erase" type="button" title="Eraser (e)" style="' + btnCss + '">Erase</button>' +
+        '<button data-a="undo" type="button" title="Undo (z)" style="' + btnCss + '">Undo</button>' +
+        '<button data-a="redo" type="button" title="Redo (x)" style="' + btnCss + '">Redo</button>' +
+        '<button data-a="clear" type="button" title="Clear this slide (c)" style="' + btnCss + '">Clear</button>' +
+        '<button data-a="save" type="button" title="Save this slide as a PNG (p)" style="' + btnCss + '">' +
+        '<i class="fa-solid fa-camera"></i></button>' + sep +
+        '<button data-a="done" type="button" title="Stop drawing (d or Esc)" style="' + btnCss +
+        ';background:#111827;color:#fff">Done</button>';
+      bar.innerHTML = html;
+      bar.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+      bar.addEventListener('click', function (e) {
+        var t = e.target.closest('button'); if (!t) return;
+        e.preventDefault(); e.stopPropagation();
+        if (t.hasAttribute('data-pen'))  { pi = +t.getAttribute('data-pen'); erasing = false; setActive(true); return; }
+        if (t.hasAttribute('data-size')) { si = +t.getAttribute('data-size'); setActive(true); return; }
+        if (t.hasAttribute('data-tool')) { tool = t.getAttribute('data-tool'); erasing = false; setActive(true); return; }
+        var a = t.getAttribute('data-a');
+        if (a === 'erase') { erasing = !erasing; setActive(true); }
+        else if (a === 'undo') undo();
+        else if (a === 'redo') redo();
+        else if (a === 'clear') clear();
+        else if (a === 'save') savePng();
+        else if (a === 'done') setActive(false);
+      });
+      document.body.appendChild(bar);
+      ensure();
+      Reveal.on('resize', fit);
+      window.addEventListener('resize', fit);
+      Reveal.on('slidechanged', function () { cur = null; rcur = null; fit(); paintBar(); });
+      paintBar();
+    }
+
+    function keys(e) {
+      // v26: the system shortcuts too, while the pen is on -- Cmd/Ctrl-Z undo,
+      // Cmd/Ctrl-Shift-Z or Ctrl-Y redo. With the pen off they pass through untouched.
+      if (active && (e.metaKey || e.ctrlKey) && !e.altKey) {
+        var kk = (e.key || '').toLowerCase();
+        if (kk === 'z' || kk === 'y') {
+          e.preventDefault(); e.stopPropagation();
+          if (kk === 'y' || e.shiftKey) redo(); else undo();
+          return;
+        }
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var t = e.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      var k = e.key;
+      if (k === 'd' || k === 'D') { e.preventDefault(); e.stopPropagation(); setActive(!active); return; }
+      if (!active) return;                    // every other key is scoped to draw mode
+      var stop = function () { e.preventDefault(); e.stopPropagation(); };
+      if (k === 'Escape') { stop(); setActive(false); return; }
+      if (k === 'e' || k === 'E') { stop(); erasing = !erasing; setActive(true); return; }
+      if (k === 'z' || k === 'Z') { stop(); undo(); return; }
+      if (k === 'x' || k === 'X') { stop(); redo(); return; }
+      if (k === 'c' || k === 'C') { stop(); clear(); return; }
+      if (k === 'p' || k === 'P') { stop(); savePng(); return; }
+      if (k === '[') { stop(); si = Math.max(0, si - 1); setActive(true); return; }
+      if (k === ']') { stop(); si = Math.min(SIZES.length - 1, si + 1); setActive(true); return; }
+      // NOT "t": that is the poll open/close key, and it has to keep working
+      // while the pen is armed so a poll slide can be annotated and still
+      // opened for voting. Triangle takes "y" instead.
+      var map = { f: 'free', l: 'line', a: 'arrow', r: 'rect', s: 'shade', y: 'tri', g: 'guide',
+                  n: 'label', h: 'ghost' };
+      var want = map[k.toLowerCase && k.toLowerCase()];
+      if (want) { stop(); tool = want; erasing = false; setActive(true); }
+    }
+
+    return {
+      mount: mount, apply: apply, fit: fit, keys: keys, ask: function () { send({ k: 'req' }); },
+      on: function () { return active; },
+      relayTo: function (fn) { relay = fn; }
+    };
+  })();
+
+  // ---- full screen ----------------------------------------------------
+  // requestFullscreen needs TRANSIENT user activation IN THE WINDOW THAT GOES
+  // FULL SCREEN, so only a click (or "f") inside the projected window can do
+  // it. The speaker-view button and the click-anywhere target that used to work
+  // around that are GONE: they worked, but two windows and two clicks to reach
+  // full screen was never worth it. "m" then "f" does the same job from the
+  // keyboard -- see swapFocus below.
+  function goFull() {
+    var el = document.documentElement;
+    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    try {
+      var p = el.requestFullscreen();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+
+  function fsButton() {                 // projector window: the one-click path
+    if (document.getElementById('ti-fs')) return;
+    var b = document.createElement('button');
+    b.id = 'ti-fs'; b.type = 'button'; b.title = 'Full screen (f)';
+    b.innerHTML = '<i class="fa-solid fa-expand"></i>';
+    b.style.cssText = 'position:fixed;left:54px;bottom:12px;z-index:10001;width:34px;height:34px;' +
+      'border-radius:50%;display:flex;align-items:center;justify-content:center;' +
+      'background:rgba(255,255,255,.9);color:#6b8ba4;border:1px solid #e5e7eb;cursor:pointer;' +
+      'font-size:14px;padding:0;opacity:.18;transition:opacity .2s';
+    b.addEventListener('mouseenter', function () { b.style.opacity = '1'; });
+    b.addEventListener('mouseleave', function () { b.style.opacity = '.18'; });
+    b.addEventListener('click', function (e) { e.preventDefault(); goFull(); });
+    document.addEventListener('fullscreenchange', function () {
+      b.innerHTML = document.fullscreenElement ? '<i class="fa-solid fa-compress"></i>'
+                                               : '<i class="fa-solid fa-expand"></i>';
+    });
+    document.body.appendChild(b);
+  }
+
+  function homeLink() {            // presenter only: a faint way back to the chapter list
+    if (document.getElementById('ti-home')) return;
+    var a = document.createElement('a');
+    a.id = 'ti-home'; a.href = '../index.html'; a.title = 'Chapter list';
+    a.innerHTML = '<i class="fa-solid fa-house"></i>';
+    a.style.cssText = 'position:fixed;left:14px;bottom:12px;z-index:10001;width:34px;height:34px;' +
+      'border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.9);' +
+      'color:#6b8ba4;border:1px solid #e5e7eb;text-decoration:none;font-size:15px;opacity:.18;transition:opacity .2s';
+    a.addEventListener('mouseenter', function () { a.style.opacity = '1'; });
+    a.addEventListener('mouseleave', function () { a.style.opacity = '.18'; });
+    document.body.appendChild(a);
+  }
+  function start() {
+    homeLink(); fsButton(); Ink.mount();
+    document.addEventListener('keydown', Ink.keys, true);
+  }
+  if (Reveal.isReady()) start(); else Reveal.on('ready', start);
+})();
+</script>
+
+<script>
+/* meeting 1 close: the room's willingness-to-pay answers drawn as a demand staircase (reads poll.js "pollnumbers") */
+(function(){
+  function draw(vals){
+    var el=document.getElementById('m01-room-demand'); if(!el) return;
+    var v=vals.slice().sort(function(a,b){return b-a;});
+    if(!v.length){ el.innerHTML='<p style="text-align:center;font-size:16pt;color:#8C8580;margin-top:120px">Waiting for the room&rsquo;s answers.</p>'; return; }
+    var W=1000,H=400,L=90,R=20,T=16,B=56,n=v.length,top=Math.max(10,v[0])*1.08;
+    function X(q){return L+q*(W-L-R)/n;} function Y(p){return T+(top-p)*(H-T-B)/top;}
+    var s='<svg viewBox="0 0 '+W+' '+H+'" width="100%" height="400" xmlns="http://www.w3.org/2000/svg">';
+    s+='<line x1="'+L+'" y1="'+Y(0)+'" x2="'+(W-R)+'" y2="'+Y(0)+'" stroke="#3A3632" stroke-width="2"/><line x1="'+L+'" y1="'+Y(0)+'" x2="'+L+'" y2="'+T+'" stroke="#3A3632" stroke-width="2"/>';
+    var raw=top/4, mag=Math.pow(10,Math.floor(Math.log10(raw))), st=[1,2,2.5,5,10].map(function(f){return f*mag;}).filter(function(x){return x>=raw;})[0];
+    for(var p=0;p<=top;p+=st){ s+='<text x="'+(L-10)+'" y="'+(Y(p)+6)+'" font-size="19" text-anchor="end" fill="#3A3632">$'+Math.round(p).toLocaleString()+'</text>';}
+    var pts=[]; for(var i=0;i<n;i++){pts.push(X(i).toFixed(1)+','+Y(v[i]).toFixed(1)); pts.push(X(i+1).toFixed(1)+','+Y(v[i]).toFixed(1));}
+    s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#2F6F8F" stroke-width="4"/>';
+    s+='<text x="'+((L+W-R)/2)+'" y="'+(H-8)+'" font-size="20" text-anchor="middle" fill="#3A3632">number of you who would buy ('+n+' answers)</text></svg>';
+    el.innerHTML=s;
+  }
+  document.addEventListener('pollnumbers',function(ev){ if(ev.detail&&ev.detail.pollId==='s27m01-econ2316-poll-wtp') draw(ev.detail.data.all||[]); });
+  if(window.Reveal) Reveal.on('slidechanged',function(e){ if(e.currentSlide&&e.currentSlide.id==='n2-room-demand'){ var d=window.Poll&&Poll.numberData('s27m01-econ2316-poll-wtp'); if(d) draw(d.data.all||[]); else draw([]); } });
+})();
+</script>
+</body>
+</html>

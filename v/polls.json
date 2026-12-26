@@ -72,7 +72,62 @@
   "ch18-econ2316-poll-1": "18-1",
   "ch18-econ2316-poll-2": "18-2",
   "ch19-econ2316-poll-1": "19-1",
-  "ch19-econ2316-poll-2": "19-2"
+  "ch19-econ2316-poll-2": "19-2",
+  "s27m01-econ2316-poll-calc": "spring2027m01-2",
+  "s27m01-econ2316-poll-coffee": "spring2027m01-8",
+  "s27m01-econ2316-poll-pn1": "spring2027m01-4",
+  "s27m01-econ2316-poll-pn2": "spring2027m01-5",
+  "s27m01-econ2316-poll-problem": "spring2027m01-3",
+  "s27m01-econ2316-poll-shock1": "spring2027m01-6",
+  "s27m01-econ2316-poll-shock2": "spring2027m01-7",
+  "s27m01-econ2316-poll-wtp": "spring2027m01-1",
+  "s27m02-econ2316-poll-card1": "spring2027m02-14",
+  "s27m02-econ2316-poll-card2": "spring2027m02-15",
+  "s27m02-econ2316-poll-card3": "spring2027m02-16",
+  "s27m02-econ2316-poll-card4": "spring2027m02-17",
+  "s27m02-econ2316-poll-card5": "spring2027m02-18",
+  "s27m02-econ2316-poll-card6": "spring2027m02-19",
+  "s27m02-econ2316-poll-fuzzy": "spring2027m02-4",
+  "s27m02-econ2316-poll-n2-hotels1": "spring2027m02-21",
+  "s27m02-econ2316-poll-n2-hotels2": "spring2027m02-22",
+  "s27m02-econ2316-poll-n2-tp11": "spring2027m02-12",
+  "s27m02-econ2316-poll-n2-tp12": "spring2027m02-13",
+  "s27m02-econ2316-poll-n2-tp21": "spring2027m02-23",
+  "s27m02-econ2316-poll-n2-tp22": "spring2027m02-24",
+  "s27m02-econ2316-poll-n3-tp31": "spring2027m02-26",
+  "s27m02-econ2316-poll-n3-tp32": "spring2027m02-27",
+  "s27m02-econ2316-poll-oj": "spring2027m02-25",
+  "s27m02-econ2316-poll-rank-least": "spring2027m02-6",
+  "s27m02-econ2316-poll-rank-most": "spring2027m02-5",
+  "s27m02-econ2316-poll-rr1": "spring2027m02-7",
+  "s27m02-econ2316-poll-rr2": "spring2027m02-8",
+  "s27m02-econ2316-poll-rr3": "spring2027m02-9",
+  "s27m02-econ2316-poll-rr4": "spring2027m02-10",
+  "s27m02-econ2316-poll-rr5": "spring2027m02-11",
+  "s27m02-econ2316-poll-signs": "spring2027m02-20",
+  "s27m02-econ2316-poll-slope": "spring2027m02-28",
+  "s27m02-econ2316-poll-video1": "spring2027m02-1",
+  "s27m02-econ2316-poll-video2": "spring2027m02-2",
+  "s27m02-econ2316-poll-video3": "spring2027m02-3",
+  "s27m03-econ2316-ch04-completeness": "spring2027m03-14",
+  "s27m03-econ2316-ch04-convexity": "spring2027m03-15",
+  "s27m03-econ2316-poll-minutes": "spring2027m03-4",
+  "s27m03-econ2316-poll-n3-qr11": "spring2027m03-5",
+  "s27m03-econ2316-poll-n3-qr12": "spring2027m03-6",
+  "s27m03-econ2316-poll-n3-qr21": "spring2027m03-7",
+  "s27m03-econ2316-poll-n3-qr22": "spring2027m03-8",
+  "s27m03-econ2316-poll-n3-tp-cig1": "spring2027m03-11",
+  "s27m03-econ2316-poll-n3-tp-cig2": "spring2027m03-12",
+  "s27m03-econ2316-poll-n3-tp11": "spring2027m03-9",
+  "s27m03-econ2316-poll-n3-tp12": "spring2027m03-10",
+  "s27m03-econ2316-poll-n4-tp11": "spring2027m03-16",
+  "s27m03-econ2316-poll-n4-tp12": "spring2027m03-17",
+  "s27m03-econ2316-poll-n4-tp21": "spring2027m03-18",
+  "s27m03-econ2316-poll-n4-tp22": "spring2027m03-19",
+  "s27m03-econ2316-poll-taste": "spring2027m03-13",
+  "s27m03-econ2316-poll-video1": "spring2027m03-1",
+  "s27m03-econ2316-poll-video2": "spring2027m03-2",
+  "s27m03-econ2316-poll-video3": "spring2027m03-3"
  },
  "codes": {
   "0-1": [
@@ -366,6 +421,226 @@
   "9-4": [
    "ch09-profit-max-supply",
    "ch09-econ2316-poll-3"
+  ],
+  "spring2027m01-1": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-wtp"
+  ],
+  "spring2027m01-2": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-calc"
+  ],
+  "spring2027m01-3": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-problem"
+  ],
+  "spring2027m01-4": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-pn1"
+  ],
+  "spring2027m01-5": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-pn2"
+  ],
+  "spring2027m01-6": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-shock1"
+  ],
+  "spring2027m01-7": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-shock2"
+  ],
+  "spring2027m01-8": [
+   "spring2027-m01",
+   "s27m01-econ2316-poll-coffee"
+  ],
+  "spring2027m02-1": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-video1"
+  ],
+  "spring2027m02-10": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rr4"
+  ],
+  "spring2027m02-11": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rr5"
+  ],
+  "spring2027m02-12": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n2-tp11"
+  ],
+  "spring2027m02-13": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n2-tp12"
+  ],
+  "spring2027m02-14": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-card1"
+  ],
+  "spring2027m02-15": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-card2"
+  ],
+  "spring2027m02-16": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-card3"
+  ],
+  "spring2027m02-17": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-card4"
+  ],
+  "spring2027m02-18": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-card5"
+  ],
+  "spring2027m02-19": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-card6"
+  ],
+  "spring2027m02-2": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-video2"
+  ],
+  "spring2027m02-20": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-signs"
+  ],
+  "spring2027m02-21": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n2-hotels1"
+  ],
+  "spring2027m02-22": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n2-hotels2"
+  ],
+  "spring2027m02-23": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n2-tp21"
+  ],
+  "spring2027m02-24": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n2-tp22"
+  ],
+  "spring2027m02-25": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-oj"
+  ],
+  "spring2027m02-26": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n3-tp31"
+  ],
+  "spring2027m02-27": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-n3-tp32"
+  ],
+  "spring2027m02-28": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-slope"
+  ],
+  "spring2027m02-3": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-video3"
+  ],
+  "spring2027m02-4": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-fuzzy"
+  ],
+  "spring2027m02-5": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rank-most"
+  ],
+  "spring2027m02-6": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rank-least"
+  ],
+  "spring2027m02-7": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rr1"
+  ],
+  "spring2027m02-8": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rr2"
+  ],
+  "spring2027m02-9": [
+   "spring2027-m02",
+   "s27m02-econ2316-poll-rr3"
+  ],
+  "spring2027m03-1": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-video1"
+  ],
+  "spring2027m03-10": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-tp12"
+  ],
+  "spring2027m03-11": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-tp-cig1"
+  ],
+  "spring2027m03-12": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-tp-cig2"
+  ],
+  "spring2027m03-13": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-taste"
+  ],
+  "spring2027m03-14": [
+   "spring2027-m03",
+   "s27m03-econ2316-ch04-completeness"
+  ],
+  "spring2027m03-15": [
+   "spring2027-m03",
+   "s27m03-econ2316-ch04-convexity"
+  ],
+  "spring2027m03-16": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n4-tp11"
+  ],
+  "spring2027m03-17": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n4-tp12"
+  ],
+  "spring2027m03-18": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n4-tp21"
+  ],
+  "spring2027m03-19": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n4-tp22"
+  ],
+  "spring2027m03-2": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-video2"
+  ],
+  "spring2027m03-3": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-video3"
+  ],
+  "spring2027m03-4": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-minutes"
+  ],
+  "spring2027m03-5": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-qr11"
+  ],
+  "spring2027m03-6": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-qr12"
+  ],
+  "spring2027m03-7": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-qr21"
+  ],
+  "spring2027m03-8": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-qr22"
+  ],
+  "spring2027m03-9": [
+   "spring2027-m03",
+   "s27m03-econ2316-poll-n3-tp11"
   ]
  },
  "course": "econ2316",
